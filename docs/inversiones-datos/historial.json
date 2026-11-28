@@ -8222,7 +8222,7 @@
   "fecha": "2026-11-28",
   "yahoo": "BTC-USD",
   "nombre": "Bitcoin",
-  "precio": 59448,
+  "precio": 59375.51953125,
   "tecnico": "ESPERAR",
   "senales": [
    "tendencia_alcista",
@@ -8240,7 +8240,7 @@
   "fecha": "2026-11-28",
   "yahoo": "ETH-USD",
   "nombre": "Ethereum",
-  "precio": 1649.3699951171875,
+  "precio": 1644.8399658203125,
   "tecnico": "ESPERAR",
   "senales": [
    "tendencia_alcista",
@@ -8255,7 +8255,7 @@
   "fecha": "2026-11-28",
   "yahoo": "SOL-USD",
   "nombre": "Solana",
-  "precio": 70.44000244140625,
+  "precio": 70.3499984741211,
   "tecnico": "ESPERAR",
   "senales": [
    "tendencia_alcista",
@@ -8269,7 +8269,7 @@
   "fecha": "2026-11-28",
   "yahoo": "BNB-USD",
   "nombre": "BNB",
-  "precio": 552.489990234375,
+  "precio": 551.3800048828125,
   "tecnico": "ESPERAR",
   "senales": [
    "tendencia_alcista",
@@ -8284,7 +8284,7 @@
   "fecha": "2026-11-28",
   "yahoo": "XRP-USD",
   "nombre": "XRP",
-  "precio": 0.9384999871253967,
+  "precio": 0.9366000294685364,
   "tecnico": "ESPERAR",
   "senales": [
    "tendencia_bajista",
@@ -8298,7 +8298,7 @@
   "fecha": "2026-11-28",
   "yahoo": "ADA-USD",
   "nombre": "Cardano",
-  "precio": 0.14520999789237976,
+  "precio": 0.14469000697135925,
   "tecnico": "ESPERAR",
   "senales": [
    "tendencia_bajista",
