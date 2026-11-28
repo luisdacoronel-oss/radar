@@ -1,78 +1,86 @@
 {
- "fecha": "2026-11-28T15:01:46.797Z",
+ "fecha": "2026-11-28T15:52:49.438Z",
  "fuentes": {
   "pagina articulo.mercadolibre.com.ar": {
-   "200": 158
+   "200": 161,
+   "404": 4
   },
   "foto en articulo.mercadolibre.com.ar": {
-   "sin foto": 158
+   "sin foto": 161
   },
   "api mercadolibre": {
-   "401": 231,
-   "403": 231
+   "401": 227,
+   "403": 227
   },
   "lector jina": {
-   "200": 20,
-   "error": 5
-  },
-  "pagina alibaba.com": {
-   "200": 71
-  },
-  "foto en alibaba.com": {
-   "sin foto": 71
+   "200": 21,
+   "422": 1,
+   "error": 3
   },
   "pagina detail.1688.com": {
-   "200": 24
-  },
-  "foto en detail.1688.com": {
-   "sin foto": 24
-  },
-  "listado mercadolibre": {
-   "200": 82
-  },
-  "listado por jina": {
-   "200": 82
-  },
-  "pagina es.aliexpress.com": {
    "200": 15
   },
-  "foto en es.aliexpress.com": {
+  "foto en detail.1688.com": {
    "sin foto": 15
+  },
+  "pagina alibaba.com": {
+   "200": 67
+  },
+  "foto en alibaba.com": {
+   "sin foto": 67
+  },
+  "listado mercadolibre": {
+   "200": 84
+  },
+  "listado por jina": {
+   "200": 84
+  },
+  "pagina spanish.alibaba.com": {
+   "200": 2
+  },
+  "foto en spanish.alibaba.com": {
+   "sin foto": 2
+  },
+  "pagina made-in-china.com": {
+   "404": 3
+  },
+  "pagina aliexpress.com": {
+   "200": 6
+  },
+  "foto en aliexpress.com": {
+   "sin foto": 6
   },
   "imagenes duckduckgo": {
    "200": 6,
-   "202": 228,
+   "202": 229,
    "403": 6
   },
   "imagenes bing": {
    "200": 240
   },
-  "pagina amazon.com": {
+  "pagina mercadolibre.com.ar": {
+   "200": 10,
+   "404": 9
+  },
+  "foto en mercadolibre.com.ar": {
+   "sin foto": 10
+  },
+  "pagina mayoristaonce.com.ar": {
    "404": 1
   },
-  "pagina made-in-china.com": {
-   "404": 3
+  "pagina es.aliexpress.com": {
+   "200": 25
   },
-  "pagina maxiconsumo.com": {
-   "404": 2
-  },
-  "pagina aliexpress.com": {
-   "200": 9
-  },
-  "foto en aliexpress.com": {
-   "sin foto": 9
+  "foto en es.aliexpress.com": {
+   "sin foto": 25
   },
   "pagina globalsources.com": {
    "429": 2
   },
-  "pagina mercadolibre.com.ar": {
-   "200": 12,
-   "404": 5
-  },
-  "foto en mercadolibre.com.ar": {
-   "sin foto": 12
+  "pagina bazarmayorista.com.ar": {
+   "404": 1
   }
  },
- "con_foto": 342,
+ "con_foto": 343,
  "aprobados_sin_foto": 192
 }
