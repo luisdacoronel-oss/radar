@@ -1,54 +1,19 @@
 {
- "fecha": "2026-11-28T15:52:49.438Z",
+ "fecha": "2026-11-28T16:50:46.932Z",
  "fuentes": {
   "pagina articulo.mercadolibre.com.ar": {
-   "200": 161,
-   "404": 4
-  },
-  "foto en articulo.mercadolibre.com.ar": {
-   "sin foto": 161
-  },
-  "api mercadolibre": {
-   "401": 227,
-   "403": 227
-  },
-  "lector jina": {
-   "200": 21,
-   "422": 1,
-   "error": 3
-  },
-  "pagina detail.1688.com": {
-   "200": 15
-  },
-  "foto en detail.1688.com": {
-   "sin foto": 15
-  },
-  "pagina alibaba.com": {
-   "200": 67
-  },
-  "foto en alibaba.com": {
-   "sin foto": 67
-  },
-  "listado mercadolibre": {
-   "200": 84
-  },
-  "listado por jina": {
-   "200": 84
-  },
-  "pagina spanish.alibaba.com": {
-   "200": 2
-  },
-  "foto en spanish.alibaba.com": {
-   "sin foto": 2
-  },
-  "pagina made-in-china.com": {
+   "200": 150,
    "404": 3
   },
-  "pagina aliexpress.com": {
-   "200": 6
+  "foto en articulo.mercadolibre.com.ar": {
+   "sin foto": 150
   },
-  "foto en aliexpress.com": {
-   "sin foto": 6
+  "api mercadolibre": {
+   "401": 217,
+   "403": 217
+  },
+  "lector jina": {
+   "401": 25
   },
   "imagenes duckduckgo": {
    "200": 6,
@@ -56,28 +21,49 @@
    "403": 6
   },
   "imagenes bing": {
-   "200": 240
+   "200": 241
+  },
+  "pagina alibaba.com": {
+   "200": 62
+  },
+  "foto en alibaba.com": {
+   "sin foto": 62
+  },
+  "pagina detail.1688.com": {
+   "200": 25
+  },
+  "foto en detail.1688.com": {
+   "sin foto": 25
+  },
+  "listado mercadolibre": {
+   "200": 77
+  },
+  "listado por jina": {
+   "401": 77
   },
   "pagina mercadolibre.com.ar": {
-   "200": 10,
-   "404": 9
+   "200": 12,
+   "404": 7
   },
   "foto en mercadolibre.com.ar": {
-   "sin foto": 10
+   "sin foto": 11
   },
-  "pagina mayoristaonce.com.ar": {
+  "pagina aliexpress.com": {
+   "200": 11
+  },
+  "foto en aliexpress.com": {
+   "sin foto": 11
+  },
+  "pagina sinoage.en.made-in-china.com": {
    "404": 1
   },
   "pagina es.aliexpress.com": {
-   "200": 25
+   "200": 13
   },
   "foto en es.aliexpress.com": {
-   "sin foto": 25
+   "sin foto": 13
   },
-  "pagina globalsources.com": {
-   "429": 2
-  },
-  "pagina bazarmayorista.com.ar": {
+  "pagina mayoristaonce.com.ar": {
    "404": 1
   }
  },
