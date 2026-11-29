@@ -1,79 +1,91 @@
 {
- "fecha": "2026-11-29T06:33:52.005Z",
+ "fecha": "2026-11-29T07:56:31.145Z",
  "fuentes": {
   "pagina articulo.mercadolibre.com.ar": {
-   "200": 163,
+   "200": 114,
    "404": 3
   },
   "foto en articulo.mercadolibre.com.ar": {
-   "sin foto": 163
+   "sin foto": 114
   },
   "api mercadolibre": {
-   "401": 234,
-   "403": 234
+   "401": 182,
+   "403": 182
   },
   "lector jina": {
    "200": 23,
    "error": 2
   },
   "pagina alibaba.com": {
-   "200": 66
+   "200": 73
   },
   "foto en alibaba.com": {
-   "sin foto": 66
+   "sin foto": 73
   },
   "pagina detail.1688.com": {
-   "200": 25
+   "200": 22
   },
   "foto en detail.1688.com": {
-   "sin foto": 25
+   "sin foto": 22
   },
   "listado mercadolibre": {
-   "200": 82
+   "200": 80
   },
   "listado por jina": {
-   "200": 82
+   "200": 80
   },
-  "pagina mercadolibre.com.ar": {
-   "200": 12,
-   "404": 7
+  "pagina es.aliexpress.com": {
+   "200": 16
   },
-  "foto en mercadolibre.com.ar": {
-   "sin foto": 11
-  },
-  "pagina aliexpress.com": {
-   "200": 11
-  },
-  "foto en aliexpress.com": {
-   "sin foto": 11
+  "foto en es.aliexpress.com": {
+   "sin foto": 16
   },
   "imagenes duckduckgo": {
    "200": 6,
-   "202": 230,
+   "202": 190,
    "403": 6
   },
   "imagenes bing": {
-   "200": 242
+   "200": 202
   },
-  "pagina sinoage.en.made-in-china.com": {
+  "pagina mestek.en.made-in-china.com": {
    "404": 1
   },
-  "pagina es.aliexpress.com": {
-   "200": 13
-  },
-  "foto en es.aliexpress.com": {
-   "sin foto": 13
-  },
-  "pagina mayoristaonce.com.ar": {
-   "404": 1
-  },
-  "pagina mayoristabazar.com.ar": {
+  "pagina mayoristaelectronica.com.ar": {
    "200": 1
   },
   "pagina de otro producto": {
-   "1": 1
+   "1": 2
+  },
+  "pagina vicamtech.en.made-in-china.com": {
+   "404": 1
+  },
+  "pagina mercadolibre.com.ar": {
+   "200": 16,
+   "404": 4
+  },
+  "foto en mercadolibre.com.ar": {
+   "sin foto": 16
+  },
+  "pagina aliexpress.com": {
+   "200": 15
+  },
+  "foto en aliexpress.com": {
+   "sin foto": 15
+  },
+  "pagina made-in-china.com": {
+   "404": 3
+  },
+  "pagina amazon.com": {
+   "200": 4
+  },
+  "foto en amazon.com": {
+   "sin foto": 3
+  },
+  "pagina globalsources.com": {
+   "429": 1
   }
  },
- "con_foto": 351,
- "aprobados_sin_foto": 191
+ "con_foto": 357,
+ "aprobados_sin_foto": 185
 }
