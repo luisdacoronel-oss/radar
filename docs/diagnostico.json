@@ -1,100 +1,65 @@
 {
- "fecha": "2026-11-29T22:55:38.582Z",
+ "fecha": "2026-11-29T23:51:22.468Z",
  "fuentes": {
   "pagina articulo.mercadolibre.com.ar": {
-   "200": 148
+   "200": 160,
+   "404": 4
   },
   "foto en articulo.mercadolibre.com.ar": {
-   "sin foto": 148
+   "sin foto": 160
   },
   "api mercadolibre": {
-   "401": 210,
-   "403": 210
+   "401": 215,
+   "403": 215
   },
   "lector jina": {
-   "200": 21,
-   "error": 4
+   "200": 23,
+   "error": 2
   },
   "pagina alibaba.com": {
-   "200": 81
-  },
-  "pagina no disponible": {
-   "1": 1
-  },
-  "listado mercadolibre": {
-   "200": 80
-  },
-  "listado por jina": {
-   "200": 80
+   "200": 60
   },
   "foto en alibaba.com": {
-   "sin foto": 80
+   "sin foto": 60
   },
   "pagina detail.1688.com": {
-   "200": 32
+   "200": 19
   },
   "foto en detail.1688.com": {
-   "sin foto": 32
+   "sin foto": 19
   },
-  "pagina es.aliexpress.com": {
-   "200": 12
+  "listado mercadolibre": {
+   "200": 90
   },
-  "foto en es.aliexpress.com": {
-   "sin foto": 12
+  "listado por jina": {
+   "200": 90
   },
   "imagenes duckduckgo": {
    "200": 6,
-   "202": 208,
+   "202": 207,
    "403": 6
   },
   "imagenes bing": {
-   "200": 220
-  },
-  "pagina aliexpress.com": {
-   "200": 11
-  },
-  "foto en aliexpress.com": {
-   "sin foto": 11
-  },
-  "pagina dhgate.com": {
-   "403": 1
-  },
-  "pagina globalsources.com": {
-   "429": 3
-  },
-  "pagina spanish.alibaba.com": {
-   "200": 1
-  },
-  "foto en spanish.alibaba.com": {
-   "sin foto": 1
-  },
-  "pagina sanhetools.en.made-in-china.com": {
-   "404": 1
-  },
-  "pagina made-in-china.com": {
-   "404": 4
-  },
-  "pagina unitweld.en.made-in-china.com": {
-   "404": 1
-  },
-  "pagina amazon.com": {
-   "200": 1
-  },
-  "foto en amazon.com": {
-   "sin foto": 1
-  },
-  "pagina visbella.en.made-in-china.com": {
-   "404": 1
-  },
-  "pagina hongsenmachinery.en.made-in-china.com": {
-   "404": 1
+   "200": 219
   },
   "pagina mercadolibre.com.ar": {
-   "200": 4,
-   "404": 1
+   "200": 1,
+   "404": 9
+  },
+  "pagina made-in-china.com": {
+   "404": 3
   },
   "foto en mercadolibre.com.ar": {
-   "sin foto": 4
+   "sin foto": 1
+  },
+  "pagina wellele.en.made-in-china.com": {
+   "404": 1
+  },
+  "pagina es.aliexpress.com": {
+   "200": 10
+  },
+  "foto en es.aliexpress.com": {
+   "sin foto": 10
   }
  },
  "con_foto": 366,
