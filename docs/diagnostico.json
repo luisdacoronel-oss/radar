@@ -1,91 +1,80 @@
 {
- "fecha": "2026-11-29T11:56:18.413Z",
+ "fecha": "2026-11-29T13:14:26.807Z",
  "fuentes": {
   "pagina articulo.mercadolibre.com.ar": {
    "200": 161,
-   "404": 4
+   "404": 3,
+   "429": 6
   },
   "foto en articulo.mercadolibre.com.ar": {
-   "sin foto": 160
+   "sin foto": 161
   },
   "api mercadolibre": {
-   "401": 223,
-   "403": 223
+   "401": 242,
+   "403": 242
   },
   "lector jina": {
-   "200": 18,
-   "403": 4,
-   "422": 1,
-   "error": 2
-  },
-  "pagina detail.1688.com": {
-   "200": 12
-  },
-  "foto en detail.1688.com": {
-   "sin foto": 12
+   "200": 21,
+   "error": 4
   },
   "pagina alibaba.com": {
-   "200": 60,
-   "502": 1
+   "200": 80
   },
   "foto en alibaba.com": {
-   "sin foto": 60
+   "sin foto": 80
+  },
+  "pagina detail.1688.com": {
+   "200": 31
+  },
+  "foto en detail.1688.com": {
+   "sin foto": 31
   },
   "listado mercadolibre": {
-   "200": 82
+   "200": 89
   },
   "listado por jina": {
-   "200": 82
+   "200": 89
   },
-  "pagina spanish.alibaba.com": {
-   "200": 2
+  "pagina mercadolibre.com.ar": {
+   "200": 16,
+   "404": 7
   },
-  "foto en spanish.alibaba.com": {
-   "sin foto": 2
-  },
-  "pagina made-in-china.com": {
-   "404": 3
+  "foto en mercadolibre.com.ar": {
+   "sin foto": 15
   },
   "pagina aliexpress.com": {
-   "200": 7
+   "200": 15
   },
   "foto en aliexpress.com": {
-   "sin foto": 7
+   "sin foto": 15
   },
   "imagenes duckduckgo": {
-   "200": 6,
-   "202": 225,
+   "200": 10,
+   "202": 239,
    "403": 6
   },
   "imagenes bing": {
-   "200": 237
+   "200": 253
+  },
+  "pagina sinoage.en.made-in-china.com": {
+   "404": 1
   },
   "pagina es.aliexpress.com": {
-   "200": 24
+   "200": 14
   },
   "foto en es.aliexpress.com": {
-   "sin foto": 24
+   "sin foto": 14
   },
-  "pagina mercadolibre.com.ar": {
-   "200": 7,
-   "404": 6
+  "pagina feiyuesports.en.made-in-china.com": {
+   "404": 1
   },
-  "foto en mercadolibre.com.ar": {
-   "sin foto": 7
-  },
-  "pagina no disponible": {
-   "1": 1
+  "pagina mayoristaonce.com.ar": {
+   "404": 1
   },
   "pagina globalsources.com": {
    "429": 1
-  },
-  "pagina bazarmayorista.com.ar": {
-   "200": 1
-  },
-  "pagina de otro producto": {
-   "1": 1
   }
  },
- "con_foto": 362,
- "aprobados_sin_foto": 189
+ "con_foto": 363,
+ "aprobados_sin_foto": 192
 }
