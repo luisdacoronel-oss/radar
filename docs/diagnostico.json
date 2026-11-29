@@ -1,26 +1,26 @@
 {
- "fecha": "2026-11-29T20:02:10.485Z",
+ "fecha": "2026-11-29T20:54:51.585Z",
  "fuentes": {
   "pagina articulo.mercadolibre.com.ar": {
-   "200": 154,
+   "200": 126,
    "404": 3
   },
   "foto en articulo.mercadolibre.com.ar": {
-   "sin foto": 154
+   "sin foto": 126
   },
   "api mercadolibre": {
-   "401": 222,
-   "403": 222
+   "401": 188,
+   "403": 188
   },
   "lector jina": {
    "200": 24,
    "error": 1
   },
   "pagina alibaba.com": {
-   "200": 65
+   "200": 72
   },
   "foto en alibaba.com": {
-   "sin foto": 65
+   "sin foto": 72
   },
   "pagina detail.1688.com": {
    "200": 26
@@ -29,29 +29,36 @@
    "sin foto": 26
   },
   "listado mercadolibre": {
-   "200": 76
+   "200": 85
   },
   "listado por jina": {
-   "200": 76
-  },
-  "pagina mercadolibre.com.ar": {
-   "200": 12,
-   "404": 7
-  },
-  "foto en mercadolibre.com.ar": {
-   "sin foto": 11
+   "200": 85
   },
   "imagenes duckduckgo": {
    "200": 6,
-   "202": 219,
-   "403": 6,
-   "error": 1
+   "202": 198,
+   "403": 6
   },
   "imagenes bing": {
-   "200": 232
+   "200": 210
   },
-  "pagina sinoage.en.made-in-china.com": {
+  "pagina mestek.en.made-in-china.com": {
    "404": 1
+  },
+  "pagina mayoristaelectronica.com.ar": {
+   "404": 1
+  },
+  "pagina vicamtech.en.made-in-china.com": {
+   "404": 1
+  },
+  "pagina aliexpress.com": {
+   "200": 14
+  },
+  "foto en aliexpress.com": {
+   "sin foto": 14
+  },
+  "pagina made-in-china.com": {
+   "404": 3
   },
   "pagina es.aliexpress.com": {
    "200": 12
@@ -59,17 +66,21 @@
   "foto en es.aliexpress.com": {
    "sin foto": 12
   },
-  "pagina aliexpress.com": {
-   "200": 5
+  "pagina mercadolibre.com.ar": {
+   "200": 9,
+   "404": 3
   },
-  "foto en aliexpress.com": {
-   "sin foto": 5
+  "pagina amazon.com": {
+   "200": 4
   },
-  "pagina mayoristaonce.com.ar": {
-   "404": 1
+  "foto en amazon.com": {
+   "sin foto": 4
   },
   "pagina globalsources.com": {
    "429": 1
+  },
+  "foto en mercadolibre.com.ar": {
+   "sin foto": 9
   }
  },
  "con_foto": 365,
