@@ -1,46 +1,79 @@
 {
- "fecha": "2026-11-29T14:56:31.300Z",
+ "fecha": "2026-11-29T15:52:39.339Z",
  "fuentes": {
   "pagina articulo.mercadolibre.com.ar": {
-   "200": 136
+   "200": 157
   },
   "foto en articulo.mercadolibre.com.ar": {
-   "sin foto": 136
+   "sin foto": 157
   },
   "api mercadolibre": {
-   "401": 234,
-   "403": 234
+   "401": 222,
+   "403": 222
   },
   "lector jina": {
-   "200": 23,
-   "error": 2
+   "200": 16,
+   "403": 5,
+   "error": 4
   },
   "pagina alibaba.com": {
-   "200": 64
+   "200": 88
   },
   "foto en alibaba.com": {
-   "sin foto": 64
+   "sin foto": 88
+  },
+  "pagina detail.1688.com": {
+   "200": 33
+  },
+  "foto en detail.1688.com": {
+   "sin foto": 33
+  },
+  "listado mercadolibre": {
+   "200": 80
+  },
+  "listado por jina": {
+   "200": 80
   },
   "imagenes duckduckgo": {
    "200": 6,
-   "202": 218,
+   "202": 222,
    "403": 6
   },
   "imagenes bing": {
-   "200": 229
+   "200": 234
   },
-  "listado mercadolibre": {
-   "200": 87
+  "pagina aliexpress.com": {
+   "200": 8
   },
-  "listado por jina": {
-   "200": 87
+  "foto en aliexpress.com": {
+   "sin foto": 8
   },
-  "pagina mercadolibre.com.ar": {
-   "200": 38,
-   "404": 10
+  "pagina es.aliexpress.com": {
+   "200": 8
   },
-  "foto en mercadolibre.com.ar": {
-   "sin foto": 38
+  "foto en es.aliexpress.com": {
+   "sin foto": 8
+  },
+  "pagina dhgate.com": {
+   "403": 1
+  },
+  "pagina globalsources.com": {
+   "429": 2
+  },
+  "pagina spanish.alibaba.com": {
+   "200": 1
+  },
+  "foto en spanish.alibaba.com": {
+   "sin foto": 1
+  },
+  "pagina sanhetools.en.made-in-china.com": {
+   "404": 1
+  },
+  "pagina made-in-china.com": {
+   "404": 3
+  },
+  "pagina unitweld.en.made-in-china.com": {
+   "404": 1
   },
   "pagina amazon.com": {
    "200": 1
@@ -48,36 +81,17 @@
   "foto en amazon.com": {
    "sin foto": 1
   },
-  "pagina mayoristaonce.com.ar": {
+  "pagina visbella.en.made-in-china.com": {
    "404": 1
   },
-  "pagina globalsources.com": {
-   "429": 2
-  },
-  "pagina detail.1688.com": {
-   "200": 30
-  },
-  "foto en detail.1688.com": {
-   "sin foto": 30
-  },
-  "pagina aobang.en.made-in-china.com": {
+  "pagina hongsenmachinery.en.made-in-china.com": {
    "404": 1
   },
-  "pagina es.aliexpress.com": {
-   "200": 5,
-   "404": 1
+  "pagina mercadolibre.com.ar": {
+   "200": 5
   },
-  "foto en es.aliexpress.com": {
+  "foto en mercadolibre.com.ar": {
    "sin foto": 5
-  },
-  "pagina mayoristas.com.ar": {
-   "404": 1
-  },
-  "pagina dhgate.com": {
-   "403": 1
-  },
-  "pagina made-in-china.com": {
-   "404": 1
   }
  },
  "con_foto": 364,
