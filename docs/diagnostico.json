@@ -1,92 +1,106 @@
 {
- "fecha": "2026-12-01T07:22:21.039Z",
+ "fecha": "2026-12-01T10:25:04.948Z",
  "fuentes": {
   "pagina articulo.mercadolibre.com.ar": {
-   "200": 142,
+   "200": 159,
    "404": 3
   },
   "foto en articulo.mercadolibre.com.ar": {
-   "sin foto": 142
+   "sin foto": 159
   },
   "api mercadolibre": {
-   "401": 210,
-   "403": 210
+   "401": 223,
+   "403": 223
   },
   "lector jina": {
-   "200": 24,
-   "error": 1
+   "200": 23,
+   "error": 2
   },
   "pagina alibaba.com": {
-   "200": 80
-  },
-  "pagina no disponible": {
-   "1": 1
-  },
-  "listado mercadolibre": {
-   "200": 92
-  },
-  "listado por jina": {
-   "200": 92
-  },
-  "pagina detail.1688.com": {
-   "200": 31
-  },
-  "foto en detail.1688.com": {
-   "sin foto": 31
-  },
-  "pagina mercadolibre.com.ar": {
-   "200": 10,
-   "404": 3
-  },
-  "foto en mercadolibre.com.ar": {
-   "sin foto": 10
+   "200": 87
   },
   "foto en alibaba.com": {
-   "sin foto": 79
+   "sin foto": 87
+  },
+  "pagina detail.1688.com": {
+   "200": 35
+  },
+  "foto en detail.1688.com": {
+   "sin foto": 35
+  },
+  "listado mercadolibre": {
+   "200": 90
+  },
+  "listado por jina": {
+   "200": 90
   },
   "imagenes duckduckgo": {
    "200": 6,
-   "202": 222,
+   "202": 223,
    "403": 6
   },
   "imagenes bing": {
-   "200": 234
+   "200": 235
   },
-  "pagina mestek.en.made-in-china.com": {
+  "pagina es.aliexpress.com": {
+   "200": 8
+  },
+  "foto en es.aliexpress.com": {
+   "sin foto": 8
+  },
+  "pagina dhgate.com": {
+   "403": 1
+  },
+  "pagina globalsources.com": {
+   "429": 1
+  },
+  "pagina spanish.alibaba.com": {
+   "200": 1
+  },
+  "foto en spanish.alibaba.com": {
+   "sin foto": 1
+  },
+  "pagina sanhetools.en.made-in-china.com": {
    "404": 1
   },
-  "pagina mayoristaelectronica.com.ar": {
+  "pagina aliexpress.com": {
+   "200": 10
+  },
+  "foto en aliexpress.com": {
+   "sin foto": 10
+  },
+  "pagina mercadolibre.com.ar": {
+   "200": 4,
    "404": 1
   },
-  "pagina vicamtech.en.made-in-china.com": {
+  "pagina sinoage.en.made-in-china.com": {
    "404": 1
   },
   "pagina made-in-china.com": {
    "404": 3
   },
-  "pagina aliexpress.com": {
-   "200": 14
-  },
-  "foto en aliexpress.com": {
-   "sin foto": 14
-  },
-  "pagina es.aliexpress.com": {
-   "200": 14
-  },
-  "foto en es.aliexpress.com": {
-   "sin foto": 14
+  "pagina unitweld.en.made-in-china.com": {
+   "404": 1
   },
   "pagina amazon.com": {
-   "200": 3,
    "404": 2
   },
-  "foto en amazon.com": {
+  "pagina visbella.en.made-in-china.com": {
+   "404": 1
+  },
+  "pagina hongsenmachinery.en.made-in-china.com": {
+   "404": 1
+  },
+  "pagina durowelder.en.made-in-china.com": {
+   "404": 1
+  },
+  "foto en mercadolibre.com.ar": {
    "sin foto": 3
   },
-  "pagina globalsources.com": {
-   "429": 1
+  "pagina samsung.com": {
+   "404": 2
   }
  },
- "con_foto": 383,
- "aprobados_sin_foto": 193
+ "con_foto": 384,
+ "aprobados_sin_foto": 195
 }
