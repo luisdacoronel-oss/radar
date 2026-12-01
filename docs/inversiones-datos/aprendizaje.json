@@ -11,16 +11,16 @@
  },
  "senales": {
   "tendencia_alcista": {
-   "aciertos": 48,
-   "total": 148
+   "aciertos": 52,
+   "total": 152
   },
   "bajo_m20": {
    "aciertos": 132,
-   "total": 227
+   "total": 233
   },
   "rsi_sobreventa": {
-   "aciertos": 49,
-   "total": 116
+   "aciertos": 52,
+   "total": 119
   },
   "fib_soporte": {
    "aciertos": 9,
@@ -28,11 +28,11 @@
   },
   "tendencia_bajista": {
    "aciertos": 37,
-   "total": 76
+   "total": 77
   },
   "cruce_muerte": {
    "aciertos": 8,
-   "total": 22
+   "total": 23
   },
   "sobre_m20": {
    "aciertos": 6,
@@ -48,8 +48,8 @@
   }
  },
  "tecnico": {
-  "aciertos": 112,
-  "total": 246
+  "aciertos": 116,
+  "total": 252
  },
- "actualizado": "2026-12-01T06:42:30.031Z"
+ "actualizado": "2026-12-01T09:16:54.919Z"
 }

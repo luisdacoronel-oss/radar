@@ -7328,7 +7328,11 @@
    "rsi_sobreventa"
   ],
   "votos": {},
-  "evaluado": {}
+  "evaluado": {
+   "5": {
+    "rendimiento": 0.008626233733820543
+   }
+  }
  },
  {
   "id": "2026-11-26|ETH-USD",
@@ -7343,7 +7347,11 @@
    "rsi_sobreventa"
   ],
   "votos": {},
-  "evaluado": {}
+  "evaluado": {
+   "5": {
+    "rendimiento": 0.011540983939375637
+   }
+  }
  },
  {
   "id": "2026-11-26|SOL-USD",
@@ -7357,7 +7365,11 @@
    "bajo_m20"
   ],
   "votos": {},
-  "evaluado": {}
+  "evaluado": {
+   "5": {
+    "rendimiento": 0.033996384297631854
+   }
+  }
  },
  {
   "id": "2026-11-26|BNB-USD",
@@ -7372,7 +7384,11 @@
    "rsi_sobreventa"
   ],
   "votos": {},
-  "evaluado": {}
+  "evaluado": {
+   "5": {
+    "rendimiento": 0.024464866930482776
+   }
+  }
  },
  {
   "id": "2026-11-26|XRP-USD",
@@ -7386,7 +7402,11 @@
    "bajo_m20"
   ],
   "votos": {},
-  "evaluado": {}
+  "evaluado": {
+   "5": {
+    "rendimiento": 0.017104057630784597
+   }
+  }
  },
  {
   "id": "2026-11-26|ADA-USD",
@@ -7400,7 +7420,11 @@
    "bajo_m20"
   ],
   "votos": {},
-  "evaluado": {}
+  "evaluado": {
+   "5": {
+    "rendimiento": 0.019816656256142595
+   }
+  }
  },
  {
   "id": "2026-11-26|GLD",
@@ -9616,7 +9640,7 @@
   "fecha": "2026-12-01",
   "yahoo": "GGAL.BA",
   "nombre": "Grupo Galicia",
-  "precio": 4982.5,
+  "precio": 5135,
   "tecnico": "ESPERAR",
   "senales": [
    "tendencia_bajista",
@@ -9644,7 +9668,53 @@
   "fecha": "2026-12-01",
   "yahoo": "PAMP.BA",
   "nombre": "Pampa Energía",
-  "precio": 4500,
+  "precio": 4545,
+  "tecnico": "ESPERAR",
+  "senales": [
+   "tendencia_bajista",
+   "sobre_m20"
+  ],
+  "votos": {},
+  "evaluado": {}
+ },
+ {
+  "id": "2026-12-01|BMA.BA",
+  "fecha": "2026-12-01",
+  "yahoo": "BMA.BA",
+  "nombre": "Banco Macro",
+  "precio": 9690,
+  "tecnico": "ESPERAR",
+  "senales": [
+   "tendencia_bajista",
+   "sobre_m20"
+  ],
+  "votos": {},
+  "evaluado": {}
+ },
+ {
+  "id": "2026-12-01|TXAR.BA",
+  "fecha": "2026-12-01",
+  "yahoo": "TXAR.BA",
+  "nombre": "Ternium Argentina",
+  "precio": 690,
+  "tecnico": "ESPERAR",
+  "senales": [
+   "tendencia_alcista",
+   "bajo_m20",
+   "fib_soporte"
+  ],
+  "votos": {
+   "gemini": "COMPRAR",
+   "groq": "COMPRAR"
+  },
+  "evaluado": {}
+ },
+ {
+  "id": "2026-12-01|CEPU.BA",
+  "fecha": "2026-12-01",
+  "yahoo": "CEPU.BA",
+  "nombre": "Central Puerto",
+  "precio": 1954,
   "tecnico": "ESPERAR",
   "senales": [
    "tendencia_bajista",
@@ -9655,56 +9725,11 @@
   "evaluado": {}
  },
  {
-  "id": "2026-12-01|BMA.BA",
-  "fecha": "2026-12-01",
-  "yahoo": "BMA.BA",
-  "nombre": "Banco Macro",
-  "precio": 9225,
-  "tecnico": "ESPERAR",
-  "senales": [
-   "tendencia_bajista",
-   "bajo_m20"
-  ],
-  "votos": {},
-  "evaluado": {}
- },
- {
-  "id": "2026-12-01|TXAR.BA",
-  "fecha": "2026-12-01",
-  "yahoo": "TXAR.BA",
-  "nombre": "Ternium Argentina",
-  "precio": 705.5,
-  "tecnico": "ESPERAR",
-  "senales": [
-   "tendencia_alcista",
-   "bajo_m20",
-   "fib_soporte"
-  ],
-  "votos": {
-   "gemini": "COMPRAR"
-  },
-  "evaluado": {}
- },
- {
-  "id": "2026-12-01|CEPU.BA",
-  "fecha": "2026-12-01",
-  "yahoo": "CEPU.BA",
-  "nombre": "Central Puerto",
-  "precio": 1876,
-  "tecnico": "ESPERAR",
-  "senales": [
-   "tendencia_bajista",
-   "sobre_m20"
-  ],
-  "votos": {},
-  "evaluado": {}
- },
- {
   "id": "2026-12-01|TGSU2.BA",
   "fecha": "2026-12-01",
   "yahoo": "TGSU2.BA",
   "nombre": "TGS",
-  "precio": 7385,
+  "precio": 7370,
   "tecnico": "ESPERAR",
   "senales": [
    "tendencia_bajista",
@@ -9719,7 +9744,7 @@
   "fecha": "2026-12-01",
   "yahoo": "ALUA.BA",
   "nombre": "Aluar",
-  "precio": 852,
+  "precio": 853.5,
   "tecnico": "ESPERAR",
   "senales": [
    "tendencia_bajista",
@@ -9734,7 +9759,7 @@
   "fecha": "2026-12-01",
   "yahoo": "BBAR.BA",
   "nombre": "BBVA Argentina",
-  "precio": 5385,
+  "precio": 5625,
   "tecnico": "ESPERAR",
   "senales": [
    "tendencia_bajista",
@@ -9748,7 +9773,7 @@
   "fecha": "2026-12-01",
   "yahoo": "LOMA.BA",
   "nombre": "Loma Negra",
-  "precio": 3070,
+  "precio": 3090,
   "tecnico": "ESPERAR",
   "senales": [
    "tendencia_bajista",
@@ -9798,7 +9823,7 @@
    "sobre_m20"
   ],
   "votos": {
-   "groq": "COMPRAR"
+   "groq": "ESPERAR"
   },
   "evaluado": {}
  },
@@ -9828,7 +9853,9 @@
    "bajo_m20",
    "fib_resistencia"
   ],
-  "votos": {},
+  "votos": {
+   "gemini": "VENDER"
+  },
   "evaluado": {}
  },
  {
@@ -9859,6 +9886,7 @@
    "fib_soporte"
   ],
   "votos": {
+   "gemini": "COMPRAR",
    "groq": "COMPRAR"
   },
   "evaluado": {}
@@ -9985,7 +10013,7 @@
   "fecha": "2026-12-01",
   "yahoo": "BTC-USD",
   "nombre": "Bitcoin",
-  "precio": 60181.16015625,
+  "precio": 60871.5703125,
   "tecnico": "ESPERAR",
   "senales": [
    "tendencia_alcista",
@@ -9999,10 +10027,10 @@
   "fecha": "2026-12-01",
   "yahoo": "ETH-USD",
   "nombre": "Ethereum",
-  "precio": 1689.3499755859375,
+  "precio": 1703,
   "tecnico": "ESPERAR",
   "senales": [
-   "tendencia_alcista",
+   "cruce_muerte",
    "bajo_m20"
   ],
   "votos": {},
@@ -10013,11 +10041,11 @@
   "fecha": "2026-12-01",
   "yahoo": "SOL-USD",
   "nombre": "Solana",
-  "precio": 72.87000274658203,
+  "precio": 73.30000305175781,
   "tecnico": "ESPERAR",
   "senales": [
    "tendencia_alcista",
-   "bajo_m20"
+   "sobre_m20"
   ],
   "votos": {},
   "evaluado": {}
@@ -10027,7 +10055,7 @@
   "fecha": "2026-12-01",
   "yahoo": "BNB-USD",
   "nombre": "BNB",
-  "precio": 559.5,
+  "precio": 566.1500244140625,
   "tecnico": "ESPERAR",
   "senales": [
    "tendencia_alcista",
@@ -10041,11 +10069,11 @@
   "fecha": "2026-12-01",
   "yahoo": "XRP-USD",
   "nombre": "XRP",
-  "precio": 0.9480000138282776,
+  "precio": 0.9574000239372253,
   "tecnico": "ESPERAR",
   "senales": [
    "tendencia_bajista",
-   "bajo_m20"
+   "sobre_m20"
   ],
   "votos": {},
   "evaluado": {}
@@ -10055,11 +10083,11 @@
   "fecha": "2026-12-01",
   "yahoo": "ADA-USD",
   "nombre": "Cardano",
-  "precio": 0.14991000294685364,
+  "precio": 0.15129999816417694,
   "tecnico": "ESPERAR",
   "senales": [
    "tendencia_bajista",
-   "bajo_m20"
+   "sobre_m20"
   ],
   "votos": {},
   "evaluado": {}
