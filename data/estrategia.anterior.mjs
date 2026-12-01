@@ -1,5 +1,5 @@
-// CAMBIOS: Incrementé la versión a 18, diversifiqué las categorías priorizando kits de ferretería avanzada, equipamiento de audio profesional y accesorios automotrices de alta rotación, y ajusté los umbrales de costos y márgenes para potenciar la rentabilidad neta en el mercado argentino.
-export const VERSION = 18;
+// CAMBIOS: Incrementé la versión a 19, diversifiqué las categorías priorizando kits de ferretería avanzada, equipamiento de audio profesional y accesorios automotrices de alta rotación, y ajusté los umbrales de costos y márgenes para potenciar la rentabilidad neta en el mercado argentino.
+export const VERSION = 19;
 
 export const categorias = [
   'kits de herramientas avanzadas para taller mecánico y diagnóstico electrónico',

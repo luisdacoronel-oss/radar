@@ -1,84 +1,92 @@
 {
- "fecha": "2026-12-01T13:11:30.306Z",
+ "fecha": "2026-12-01T15:23:39.132Z",
  "fuentes": {
   "pagina articulo.mercadolibre.com.ar": {
-   "200": 169,
-   "429": 1
+   "200": 148,
+   "404": 3
   },
   "foto en articulo.mercadolibre.com.ar": {
-   "sin foto": 169
+   "sin foto": 148
   },
   "api mercadolibre": {
-   "401": 235,
-   "403": 235
+   "401": 217,
+   "403": 217
   },
   "lector jina": {
-   "200": 25
+   "200": 24,
+   "error": 1
   },
   "pagina alibaba.com": {
-   "200": 92,
+   "200": 80,
    "502": 1
   },
   "foto en alibaba.com": {
-   "sin foto": 92
+   "sin foto": 80
   },
   "pagina detail.1688.com": {
-   "200": 44
+   "200": 30
   },
   "foto en detail.1688.com": {
-   "sin foto": 44
+   "sin foto": 30
   },
   "listado mercadolibre": {
-   "200": 80
+   "200": 101
   },
   "listado por jina": {
-   "200": 80
+   "200": 100,
+   "error": 1
   },
-  "pagina amazon.com": {
-   "404": 2
+  "pagina mercadolibre.com.ar": {
+   "200": 11,
+   "404": 6
   },
-  "pagina es.aliexpress.com": {
-   "200": 5
-  },
-  "foto en es.aliexpress.com": {
-   "sin foto": 5
+  "foto en mercadolibre.com.ar": {
+   "sin foto": 11
   },
   "imagenes duckduckgo": {
-   "200": 12,
-   "202": 214,
-   "403": 12
+   "200": 6,
+   "202": 227,
+   "403": 6
   },
   "imagenes bing": {
-   "200": 238
+   "200": 239
+  },
+  "pagina mestek.en.made-in-china.com": {
+   "404": 1
+  },
+  "pagina mayoristaelectronica.com.ar": {
+   "404": 1
+  },
+  "pagina vicamtech.en.made-in-china.com": {
+   "404": 1
   },
   "pagina made-in-china.com": {
-   "404": 3
-  },
-  "pagina maxiconsumo.com": {
-   "404": 2
+   "404": 4
   },
   "pagina aliexpress.com": {
-   "200": 15
+   "200": 14
   },
   "foto en aliexpress.com": {
-   "sin foto": 15
+   "sin foto": 14
+  },
+  "pagina es.aliexpress.com": {
+   "200": 14,
+   "404": 1
+  },
+  "foto en es.aliexpress.com": {
+   "sin foto": 14
+  },
+  "pagina amazon.com": {
+   "200": 1,
+   "404": 4
   },
   "pagina globalsources.com": {
    "429": 2
   },
-  "pagina spanish.alibaba.com": {
-   "200": 1
-  },
-  "foto en spanish.alibaba.com": {
-   "sin foto": 1
-  },
-  "pagina mercadolibre.com.ar": {
-   "200": 1
-  },
-  "foto en mercadolibre.com.ar": {
-   "sin foto": 1
+  "pagina de otro producto": {
+   "1": 1
   }
  },
- "con_foto": 386,
- "aprobados_sin_foto": 196
+ "con_foto": 387,
+ "aprobados_sin_foto": 195
 }
