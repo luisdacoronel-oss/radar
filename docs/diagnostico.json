@@ -1,65 +1,66 @@
 {
- "fecha": "2026-12-02T00:47:44.545Z",
+ "fecha": "2026-12-02T03:30:21.812Z",
  "fuentes": {
   "pagina articulo.mercadolibre.com.ar": {
-   "200": 157,
-   "404": 3
+   "200": 166,
+   "404": 1
   },
   "foto en articulo.mercadolibre.com.ar": {
-   "sin foto": 157
+   "sin foto": 166
   },
   "api mercadolibre": {
-   "401": 216,
-   "403": 216
+   "401": 229,
+   "403": 229
   },
   "lector jina": {
-   "200": 23,
-   "error": 2
+   "200": 25
   },
   "pagina alibaba.com": {
-   "200": 86,
-   "502": 1
+   "200": 79
   },
-  "foto en alibaba.com": {
-   "sin foto": 86
-  },
-  "pagina detail.1688.com": {
-   "200": 29
-  },
-  "foto en detail.1688.com": {
-   "sin foto": 29
+  "pagina no disponible": {
+   "1": 1
   },
   "listado mercadolibre": {
-   "200": 85
+   "200": 77
   },
   "listado por jina": {
-   "200": 85
+   "200": 77
   },
-  "pagina es.aliexpress.com": {
-   "200": 12
+  "pagina detail.1688.com": {
+   "200": 39
   },
-  "foto en es.aliexpress.com": {
-   "sin foto": 12
+  "foto en detail.1688.com": {
+   "sin foto": 39
+  },
+  "foto en alibaba.com": {
+   "sin foto": 78
+  },
+  "pagina amazon.com": {
+   "404": 1
   },
   "imagenes duckduckgo": {
    "200": 6,
-   "202": 214,
+   "202": 219,
    "403": 6
   },
   "imagenes bing": {
-   "200": 226
+   "200": 231
+  },
+  "pagina made-in-china.com": {
+   "404": 3
+  },
+  "pagina maxiconsumo.com": {
+   "404": 2
   },
   "pagina aliexpress.com": {
-   "200": 12
+   "200": 10
   },
   "foto en aliexpress.com": {
-   "sin foto": 12
-  },
-  "pagina dhgate.com": {
-   "403": 1
+   "sin foto": 10
   },
   "pagina globalsources.com": {
-   "429": 1
+   "429": 2
   },
   "pagina spanish.alibaba.com": {
    "200": 1
@@ -67,31 +68,20 @@
   "foto en spanish.alibaba.com": {
    "sin foto": 1
   },
-  "pagina sanhetools.en.made-in-china.com": {
-   "404": 1
-  },
-  "pagina mercadolibre.com.ar": {
+  "pagina es.aliexpress.com": {
    "200": 1
   },
-  "pagina sinoage.en.made-in-china.com": {
+  "foto en es.aliexpress.com": {
+   "sin foto": 1
+  },
+  "pagina mercadolibre.com.ar": {
+   "200": 2,
    "404": 1
   },
-  "pagina made-in-china.com": {
-   "404": 3
-  },
-  "pagina unitweld.en.made-in-china.com": {
-   "404": 1
-  },
-  "pagina amazon.com": {
-   "404": 2
-  },
-  "pagina visbella.en.made-in-china.com": {
-   "404": 1
-  },
-  "pagina hongsenmachinery.en.made-in-china.com": {
-   "404": 1
+  "foto en mercadolibre.com.ar": {
+   "sin foto": 2
   }
  },
- "con_foto": 391,
+ "con_foto": 393,
  "aprobados_sin_foto": 196
 }
