@@ -11282,7 +11282,9 @@
    "tendencia_bajista",
    "bajo_m20"
   ],
-  "votos": {},
+  "votos": {
+   "gemini": "ESPERAR"
+  },
   "evaluado": {}
  },
  {
@@ -11341,7 +11343,7 @@
    "fib_soporte"
   ],
   "votos": {
-   "gemini": "COMPRAR"
+   "groq": "COMPRAR"
   },
   "evaluado": {}
  },
@@ -11458,7 +11460,9 @@
    "tendencia_alcista",
    "bajo_m20"
   ],
-  "votos": {},
+  "votos": {
+   "groq": "COMPRAR"
+  },
   "evaluado": {}
  },
  {
@@ -11473,9 +11477,7 @@
    "bajo_m20",
    "fib_soporte"
   ],
-  "votos": {
-   "groq": "COMPRAR"
-  },
+  "votos": {},
   "evaluado": {}
  },
  {
@@ -11649,7 +11651,7 @@
   "fecha": "2026-12-03",
   "yahoo": "BTC-USD",
   "nombre": "Bitcoin",
-  "precio": 52838.609375,
+  "precio": 51732.46875,
   "tecnico": "ESPERAR",
   "senales": [
    "tendencia_alcista",
@@ -11657,7 +11659,8 @@
    "rsi_sobreventa"
   ],
   "votos": {
-   "gemini": "ESPERAR"
+   "gemini": "ESPERAR",
+   "groq": "ESPERAR"
   },
   "evaluado": {}
  },
@@ -11666,7 +11669,7 @@
   "fecha": "2026-12-03",
   "yahoo": "ETH-USD",
   "nombre": "Ethereum",
-  "precio": 1521.3599853515625,
+  "precio": 1525.9300537109375,
   "tecnico": "ESPERAR",
   "senales": [
    "cruce_muerte",
@@ -11681,7 +11684,7 @@
   "fecha": "2026-12-03",
   "yahoo": "SOL-USD",
   "nombre": "Solana",
-  "precio": 64.56999969482422,
+  "precio": 63.72999954223633,
   "tecnico": "ESPERAR",
   "senales": [
    "cruce_muerte",
@@ -11696,7 +11699,7 @@
   "fecha": "2026-12-03",
   "yahoo": "BNB-USD",
   "nombre": "BNB",
-  "precio": 512.0399780273438,
+  "precio": 506.20001220703125,
   "tecnico": "ESPERAR",
   "senales": [
    "tendencia_alcista",
@@ -11711,7 +11714,7 @@
   "fecha": "2026-12-03",
   "yahoo": "XRP-USD",
   "nombre": "XRP",
-  "precio": 0.8776999711990356,
+  "precio": 0.8589000105857849,
   "tecnico": "ESPERAR",
   "senales": [
    "tendencia_bajista",
@@ -11726,7 +11729,7 @@
   "fecha": "2026-12-03",
   "yahoo": "ADA-USD",
   "nombre": "Cardano",
-  "precio": 0.1361600011587143,
+  "precio": 0.13590000569820404,
   "tecnico": "ESPERAR",
   "senales": [
    "tendencia_bajista",
