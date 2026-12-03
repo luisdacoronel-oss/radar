@@ -1,82 +1,100 @@
 {
- "fecha": "2026-12-02T23:31:03.672Z",
+ "fecha": "2026-12-03T01:38:09.296Z",
  "fuentes": {
   "pagina articulo.mercadolibre.com.ar": {
-   "200": 168,
-   "404": 1
+   "200": 170
   },
   "foto en articulo.mercadolibre.com.ar": {
-   "sin foto": 168
+   "sin foto": 170
   },
   "api mercadolibre": {
-   "401": 228,
-   "403": 228
+   "401": 241,
+   "403": 241
   },
   "lector jina": {
-   "200": 25
+   "200": 24,
+   "error": 1
   },
   "pagina alibaba.com": {
-   "200": 66
+   "200": 93,
+   "502": 1
   },
   "foto en alibaba.com": {
-   "sin foto": 66
+   "sin foto": 93
   },
   "pagina detail.1688.com": {
-   "200": 21
+   "200": 39
   },
   "foto en detail.1688.com": {
-   "sin foto": 21
+   "sin foto": 39
   },
   "listado mercadolibre": {
-   "200": 85
+   "200": 86
   },
   "listado por jina": {
-   "200": 85
+   "200": 86
+  },
+  "pagina mercadolibre.com.ar": {
+   "200": 4,
+   "404": 1
+  },
+  "foto en mercadolibre.com.ar": {
+   "sin foto": 4
   },
   "imagenes duckduckgo": {
    "200": 6,
-   "202": 221,
+   "202": 235,
    "403": 6
   },
   "imagenes bing": {
-   "200": 232
+   "200": 247
   },
-  "pagina mercadolibre.com.ar": {
-   "200": 2,
-   "404": 2
+  "pagina mestek.en.made-in-china.com": {
+   "404": 1
   },
-  "foto en mercadolibre.com.ar": {
-   "sin foto": 2
+  "pagina mayoristaelectronica.com.ar": {
+   "404": 1
+  },
+  "pagina vicamtech.en.made-in-china.com": {
+   "404": 1
+  },
+  "pagina made-in-china.com": {
+   "404": 3
   },
   "pagina amazon.com": {
    "404": 1
   },
-  "pagina durowelder.en.made-in-china.com": {
-   "404": 1
-  },
   "pagina es.aliexpress.com": {
-   "200": 10,
-   "404": 1
+   "200": 6
   },
   "foto en es.aliexpress.com": {
-   "sin foto": 10
+   "sin foto": 6
   },
-  "pagina zencar.en.made-in-china.com": {
-   "404": 1
+  "pagina maxiconsumo.com": {
+   "404": 2
   },
   "pagina aliexpress.com": {
-   "200": 4
+   "200": 8
   },
   "foto en aliexpress.com": {
-   "sin foto": 4
+   "sin foto": 8
   },
-  "pagina made-in-china.com": {
+  "pagina globalsources.com": {
+   "429": 4
+  },
+  "pagina wopson.en.made-in-china.com": {
    "404": 1
   },
-  "pagina wellele.en.made-in-china.com": {
+  "pagina nexastech.en.made-in-china.com": {
    "404": 1
+  },
+  "pagina telecom.com.ar": {
+   "200": 1
+  },
+  "pagina de otro producto": {
+   "1": 1
   }
  },
  "con_foto": 402,
- "aprobados_sin_foto": 208
+ "aprobados_sin_foto": 209
 }
