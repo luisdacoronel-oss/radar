@@ -211,6 +211,9 @@
   "evaluado": {
    "5": {
     "rendimiento": -0.044837666081519956
+   },
+   "20": {
+    "rendimiento": -0.1743703764909561
    }
   }
  },
@@ -230,6 +233,9 @@
   "evaluado": {
    "5": {
     "rendimiento": -0.05284832964330555
+   },
+   "20": {
+    "rendimiento": -0.17959981487605658
    }
   }
  },
@@ -8962,7 +8968,11 @@
    "gemini": "ESPERAR",
    "groq": "COMPRAR"
   },
-  "evaluado": {}
+  "evaluado": {
+   "5": {
+    "rendimiento": -0.05574251190940527
+   }
+  }
  },
  {
   "id": "2026-11-28|ETH-USD",
@@ -8977,7 +8987,11 @@
    "rsi_sobreventa"
   ],
   "votos": {},
-  "evaluado": {}
+  "evaluado": {
+   "5": {
+    "rendimiento": -0.04388740724568274
+   }
+  }
  },
  {
   "id": "2026-11-28|SOL-USD",
@@ -8991,7 +9005,11 @@
    "bajo_m20"
   ],
   "votos": {},
-  "evaluado": {}
+  "evaluado": {
+   "5": {
+    "rendimiento": -0.05141639280273591
+   }
+  }
  },
  {
   "id": "2026-11-28|BNB-USD",
@@ -9006,7 +9024,11 @@
    "rsi_sobreventa"
   ],
   "votos": {},
-  "evaluado": {}
+  "evaluado": {
+   "5": {
+    "rendimiento": -0.030340354987194784
+   }
+  }
  },
  {
   "id": "2026-11-28|XRP-USD",
@@ -9020,7 +9042,11 @@
    "bajo_m20"
   ],
   "votos": {},
-  "evaluado": {}
+  "evaluado": {
+   "5": {
+    "rendimiento": -0.0442053401648842
+   }
+  }
  },
  {
   "id": "2026-11-28|ADA-USD",
@@ -9034,7 +9060,11 @@
    "bajo_m20"
   ],
   "votos": {},
-  "evaluado": {}
+  "evaluado": {
+   "5": {
+    "rendimiento": -0.03704469528918497
+   }
+  }
  },
  {
   "id": "2026-11-28|GLD",
@@ -11252,9 +11282,7 @@
    "tendencia_bajista",
    "bajo_m20"
   ],
-  "votos": {
-   "gemini": "ESPERAR"
-  },
+  "votos": {},
   "evaluado": {}
  },
  {
@@ -11312,7 +11340,9 @@
    "bajo_m20",
    "fib_soporte"
   ],
-  "votos": {},
+  "votos": {
+   "gemini": "COMPRAR"
+  },
   "evaluado": {}
  },
  {
@@ -11326,9 +11356,7 @@
    "tendencia_bajista",
    "sobre_m20"
   ],
-  "votos": {
-   "groq": "ESPERAR"
-  },
+  "votos": {},
   "evaluado": {}
  },
  {
@@ -11429,7 +11457,9 @@
    "tendencia_alcista",
    "bajo_m20"
   ],
-  "votos": {},
+  "votos": {
+   "groq": "ESPERAR"
+  },
   "evaluado": {}
  },
  {
@@ -11506,9 +11536,7 @@
    "tendencia_bajista",
    "sobre_m20"
   ],
-  "votos": {
-   "groq": "VENDER"
-  },
+  "votos": {},
   "evaluado": {}
  },
  {
@@ -11620,7 +11648,7 @@
   "fecha": "2026-12-03",
   "yahoo": "BTC-USD",
   "nombre": "Bitcoin",
-  "precio": 57603.7890625,
+  "precio": 56049.66015625,
   "tecnico": "ESPERAR",
   "senales": [
    "tendencia_alcista",
@@ -11628,7 +11656,7 @@
    "rsi_sobreventa"
   ],
   "votos": {
-   "groq": "ESPERAR"
+   "gemini": "ESPERAR"
   },
   "evaluado": {}
  },
@@ -11637,7 +11665,7 @@
   "fecha": "2026-12-03",
   "yahoo": "ETH-USD",
   "nombre": "Ethereum",
-  "precio": 1616.760009765625,
+  "precio": 1573.7900390625,
   "tecnico": "ESPERAR",
   "senales": [
    "cruce_muerte",
@@ -11652,11 +11680,12 @@
   "fecha": "2026-12-03",
   "yahoo": "SOL-USD",
   "nombre": "Solana",
-  "precio": 68.86000061035156,
+  "precio": 66.97000122070312,
   "tecnico": "ESPERAR",
   "senales": [
    "cruce_muerte",
-   "bajo_m20"
+   "bajo_m20",
+   "rsi_sobreventa"
   ],
   "votos": {},
   "evaluado": {}
@@ -11666,11 +11695,12 @@
   "fecha": "2026-12-03",
   "yahoo": "BNB-USD",
   "nombre": "BNB",
-  "precio": 549.3800048828125,
+  "precio": 535.3200073242188,
   "tecnico": "ESPERAR",
   "senales": [
    "tendencia_alcista",
-   "bajo_m20"
+   "bajo_m20",
+   "rsi_sobreventa"
   ],
   "votos": {},
   "evaluado": {}
@@ -11680,11 +11710,12 @@
   "fecha": "2026-12-03",
   "yahoo": "XRP-USD",
   "nombre": "XRP",
-  "precio": 0.9071000218391418,
+  "precio": 0.8973000049591064,
   "tecnico": "ESPERAR",
   "senales": [
    "tendencia_bajista",
-   "bajo_m20"
+   "bajo_m20",
+   "rsi_sobreventa"
   ],
   "votos": {},
   "evaluado": {}
@@ -11694,7 +11725,7 @@
   "fecha": "2026-12-03",
   "yahoo": "ADA-USD",
   "nombre": "Cardano",
-  "precio": 0.14187000691890717,
+  "precio": 0.14011000096797943,
   "tecnico": "ESPERAR",
   "senales": [
    "tendencia_bajista",
@@ -11743,9 +11774,7 @@
    "sobre_m20",
    "fib_soporte"
   ],
-  "votos": {
-   "gemini": "COMPRAR"
-  },
+  "votos": {},
   "evaluado": {}
  },
  {
