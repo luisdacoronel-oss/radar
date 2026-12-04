@@ -8162,7 +8162,11 @@
    "sobre_m20"
   ],
   "votos": {},
-  "evaluado": {}
+  "evaluado": {
+   "5": {
+    "rendimiento": -0.07425990968389362
+   }
+  }
  },
  {
   "id": "2026-11-27|YPFD.BA",
@@ -8178,7 +8182,11 @@
   "votos": {
    "gemini": "ESPERAR"
   },
-  "evaluado": {}
+  "evaluado": {
+   "5": {
+    "rendimiento": -0.026495726495726513
+   }
+  }
  },
  {
   "id": "2026-11-27|PAMP.BA",
@@ -8193,7 +8201,11 @@
    "fib_resistencia"
   ],
   "votos": {},
-  "evaluado": {}
+  "evaluado": {
+   "5": {
+    "rendimiento": -0.0444444444444444
+   }
+  }
  },
  {
   "id": "2026-11-27|BMA.BA",
@@ -8207,7 +8219,11 @@
    "bajo_m20"
   ],
   "votos": {},
-  "evaluado": {}
+  "evaluado": {
+   "5": {
+    "rendimiento": -0.0536585365853659
+   }
+  }
  },
  {
   "id": "2026-11-27|TXAR.BA",
@@ -8225,7 +8241,11 @@
    "gemini": "COMPRAR",
    "groq": "COMPRAR"
   },
-  "evaluado": {}
+  "evaluado": {
+   "5": {
+    "rendimiento": -0.01275690999291279
+   }
+  }
  },
  {
   "id": "2026-11-27|CEPU.BA",
@@ -8239,7 +8259,11 @@
    "sobre_m20"
   ],
   "votos": {},
-  "evaluado": {}
+  "evaluado": {
+   "5": {
+    "rendimiento": -0.024520255863539453
+   }
+  }
  },
  {
   "id": "2026-11-27|TGSU2.BA",
@@ -8254,7 +8278,11 @@
    "fib_resistencia"
   ],
   "votos": {},
-  "evaluado": {}
+  "evaluado": {
+   "5": {
+    "rendimiento": -0.03520649966147593
+   }
+  }
  },
  {
   "id": "2026-11-27|ALUA.BA",
@@ -8269,7 +8297,11 @@
    "fib_resistencia"
   ],
   "votos": {},
-  "evaluado": {}
+  "evaluado": {
+   "5": {
+    "rendimiento": 0
+   }
+  }
  },
  {
   "id": "2026-11-27|BBAR.BA",
@@ -8283,7 +8315,11 @@
    "bajo_m20"
   ],
   "votos": {},
-  "evaluado": {}
+  "evaluado": {
+   "5": {
+    "rendimiento": -0.09702878365831014
+   }
+  }
  },
  {
   "id": "2026-11-27|LOMA.BA",
@@ -8298,7 +8334,11 @@
    "fib_resistencia"
   ],
   "votos": {},
-  "evaluado": {}
+  "evaluado": {
+   "5": {
+    "rendimiento": 0.027687296416938123
+   }
+  }
  },
  {
   "id": "2026-11-27|VIST",
@@ -12338,7 +12378,7 @@
   "fecha": "2026-12-04",
   "yahoo": "BTC-USD",
   "nombre": "Bitcoin",
-  "precio": 52000.01171875,
+  "precio": 51830.359375,
   "tecnico": "ESPERAR",
   "senales": [
    "cruce_muerte",
@@ -12353,7 +12393,7 @@
   "fecha": "2026-12-04",
   "yahoo": "ETH-USD",
   "nombre": "Ethereum",
-  "precio": 1580.0999755859375,
+  "precio": 1576.199951171875,
   "tecnico": "ESPERAR",
   "senales": [
    "cruce_muerte",
@@ -12368,7 +12408,7 @@
   "fecha": "2026-12-04",
   "yahoo": "SOL-USD",
   "nombre": "Solana",
-  "precio": 66.02999877929688,
+  "precio": 65.76000213623047,
   "tecnico": "ESPERAR",
   "senales": [
    "cruce_muerte",
@@ -12383,7 +12423,7 @@
   "fecha": "2026-12-04",
   "yahoo": "BNB-USD",
   "nombre": "BNB",
-  "precio": 506.05999755859375,
+  "precio": 507.2099914550781,
   "tecnico": "ESPERAR",
   "senales": [
    "cruce_muerte",
@@ -12398,7 +12438,7 @@
   "fecha": "2026-12-04",
   "yahoo": "XRP-USD",
   "nombre": "XRP",
-  "precio": 0.8256000280380249,
+  "precio": 0.8230000138282776,
   "tecnico": "ESPERAR",
   "senales": [
    "tendencia_bajista",
@@ -12413,7 +12453,7 @@
   "fecha": "2026-12-04",
   "yahoo": "ADA-USD",
   "nombre": "Cardano",
-  "precio": 0.13993999361991882,
+  "precio": 0.13923999667167664,
   "tecnico": "ESPERAR",
   "senales": [
    "tendencia_bajista",
