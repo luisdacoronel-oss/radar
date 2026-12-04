@@ -1,19 +1,28 @@
 {
- "fecha": "2026-12-04T14:11:50.536Z",
+ "fecha": "2026-12-04T15:20:01.510Z",
  "fuentes": {
   "pagina articulo.mercadolibre.com.ar": {
-   "200": 178,
-   "404": 4
+   "200": 138,
+   "404": 3
   },
   "foto en articulo.mercadolibre.com.ar": {
-   "sin foto": 178
+   "sin foto": 138
   },
   "api mercadolibre": {
-   "401": 244,
-   "403": 244
+   "401": 195,
+   "403": 195
   },
   "lector jina": {
-   "200": 25
+   "200": 23,
+   "error": 2
+  },
+  "imagenes duckduckgo": {
+   "200": 6,
+   "202": 201,
+   "403": 6
+  },
+  "imagenes bing": {
+   "200": 213
   },
   "pagina alibaba.com": {
    "200": 71
@@ -21,68 +30,50 @@
   "foto en alibaba.com": {
    "sin foto": 71
   },
-  "pagina detail.1688.com": {
-   "200": 17
-  },
-  "foto en detail.1688.com": {
-   "sin foto": 17
-  },
   "listado mercadolibre": {
-   "200": 88
+   "200": 82
   },
   "listado por jina": {
-   "200": 87,
-   "error": 1
+   "200": 82
   },
-  "pagina mercadolibre.com.ar": {
-   "200": 4,
-   "404": 8
+  "pagina detail.1688.com": {
+   "200": 28
   },
-  "foto en mercadolibre.com.ar": {
-   "sin foto": 4
+  "foto en detail.1688.com": {
+   "sin foto": 28
   },
-  "imagenes duckduckgo": {
-   "200": 7,
-   "202": 243,
-   "403": 6
-  },
-  "imagenes bing": {
-   "200": 256
-  },
-  "pagina mestek.en.made-in-china.com": {
+  "pagina vicamtech.en.made-in-china.com": {
    "404": 1
-  },
-  "pagina mayoristaelectronica.com.ar": {
-   "404": 1
-  },
-  "pagina es.aliexpress.com": {
-   "200": 20
-  },
-  "foto en es.aliexpress.com": {
-   "sin foto": 20
   },
   "pagina made-in-china.com": {
    "404": 3
   },
-  "pagina spanish.alibaba.com": {
-   "200": 1
-  },
-  "foto en spanish.alibaba.com": {
-   "sin foto": 1
-  },
   "pagina aliexpress.com": {
-   "200": 2
+   "200": 8
   },
   "foto en aliexpress.com": {
-   "sin foto": 2
+   "sin foto": 8
   },
-  "pagina vevor.com": {
-   "202": 1
+  "pagina es.aliexpress.com": {
+   "200": 15
   },
-  "foto en vevor.com": {
-   "sin foto": 1
+  "foto en es.aliexpress.com": {
+   "sin foto": 15
+  },
+  "pagina amazon.com": {
+   "404": 4
+  },
+  "pagina globalsources.com": {
+   "429": 1
+  },
+  "pagina mercadolibre.com.ar": {
+   "200": 3,
+   "404": 1
+  },
+  "foto en mercadolibre.com.ar": {
+   "sin foto": 3
   }
  },
- "con_foto": 450,
- "aprobados_sin_foto": 213
+ "con_foto": 457,
+ "aprobados_sin_foto": 210
 }
