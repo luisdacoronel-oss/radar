@@ -1,81 +1,75 @@
 {
- "fecha": "2026-12-04T21:32:31.482Z",
+ "fecha": "2026-12-04T22:35:57.911Z",
  "fuentes": {
   "pagina articulo.mercadolibre.com.ar": {
-   "200": 133,
-   "404": 3
+   "200": 151
   },
   "foto en articulo.mercadolibre.com.ar": {
-   "sin foto": 133
+   "sin foto": 151
   },
   "api mercadolibre": {
-   "401": 189,
-   "403": 189
+   "401": 207,
+   "403": 207
   },
   "lector jina": {
-   "401": 25
-  },
-  "imagenes duckduckgo": {
-   "200": 6,
-   "202": 210,
-   "403": 6
-  },
-  "imagenes bing": {
-   "200": 221
-  },
-  "pagina es.aliexpress.com": {
-   "200": 18
-  },
-  "foto en es.aliexpress.com": {
-   "sin foto": 18
+   "200": 24,
+   "error": 1
   },
   "pagina alibaba.com": {
-   "200": 82
+   "200": 56
   },
   "foto en alibaba.com": {
-   "sin foto": 82
-  },
-  "listado mercadolibre": {
-   "200": 85
-  },
-  "listado por jina": {
-   "401": 85
-  },
-  "pagina vicamtech.en.made-in-china.com": {
-   "404": 1
+   "sin foto": 56
   },
   "pagina detail.1688.com": {
-   "200": 29
+   "200": 10
   },
   "foto en detail.1688.com": {
-   "sin foto": 29
+   "sin foto": 10
   },
-  "pagina aliexpress.com": {
-   "200": 12
+  "listado mercadolibre": {
+   "200": 72
   },
-  "foto en aliexpress.com": {
-   "sin foto": 12
-  },
-  "pagina made-in-china.com": {
-   "404": 3
-  },
-  "pagina mercadolibre.com.ar": {
-   "200": 3,
-   "404": 2
-  },
-  "pagina amazon.com": {
-   "404": 4
+  "listado por jina": {
+   "200": 72
   },
   "pagina globalsources.com": {
    "429": 1
   },
-  "pagina mayoristaonce.com.ar": {
+  "imagenes duckduckgo": {
+   "200": 6,
+   "202": 211,
+   "403": 6
+  },
+  "imagenes bing": {
+   "200": 223
+  },
+  "pagina mercadolibre.com.ar": {
+   "200": 3,
+   "404": 13
+  },
+  "pagina bazarmayorista.com.ar": {
    "404": 1
+  },
+  "pagina made-in-china.com": {
+   "404": 1
+  },
+  "pagina aliexpress.com": {
+   "200": 6
+  },
+  "foto en aliexpress.com": {
+   "sin foto": 6
+  },
+  "pagina es.aliexpress.com": {
+   "200": 19
+  },
+  "foto en es.aliexpress.com": {
+   "sin foto": 19
   },
   "foto en mercadolibre.com.ar": {
    "sin foto": 3
   }
  },
- "con_foto": 458,
+ "con_foto": 463,
  "aprobados_sin_foto": 209
 }
