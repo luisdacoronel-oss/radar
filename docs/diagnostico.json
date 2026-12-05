@@ -1,19 +1,21 @@
 {
- "fecha": "2026-12-05T13:53:17.093Z",
+ "fecha": "2026-12-05T15:00:52.837Z",
  "fuentes": {
   "pagina articulo.mercadolibre.com.ar": {
-   "200": 176
+   "200": 158,
+   "404": 1,
+   "504": 1
   },
   "foto en articulo.mercadolibre.com.ar": {
-   "sin foto": 176
+   "sin foto": 158
   },
   "api mercadolibre": {
-   "401": 241,
-   "403": 241
+   "401": 218,
+   "403": 218
   },
   "lector jina": {
-   "200": 22,
-   "error": 3
+   "200": 23,
+   "error": 2
   },
   "pagina alibaba.com": {
    "200": 73
@@ -21,54 +23,54 @@
   "foto en alibaba.com": {
    "sin foto": 73
   },
-  "pagina detail.1688.com": {
-   "200": 44
-  },
-  "foto en detail.1688.com": {
-   "sin foto": 44
-  },
   "listado mercadolibre": {
-   "200": 71
+   "200": 79,
+   "504": 1
   },
   "listado por jina": {
-   "200": 71
+   "200": 80
   },
   "imagenes duckduckgo": {
    "200": 6,
-   "202": 230,
+   "202": 223,
    "403": 6
   },
   "imagenes bing": {
-   "200": 242
+   "200": 235
+  },
+  "pagina detail.1688.com": {
+   "200": 26
+  },
+  "foto en detail.1688.com": {
+   "sin foto": 26
+  },
+  "pagina aliexpress.com": {
+   "200": 14
+  },
+  "foto en aliexpress.com": {
+   "sin foto": 14
+  },
+  "pagina nexastech.en.made-in-china.com": {
+   "404": 1
   },
   "pagina made-in-china.com": {
    "404": 3
   },
-  "pagina hongsenmachinery.en.made-in-china.com": {
-   "404": 1
-  },
-  "pagina globalsources.com": {
-   "429": 1
-  },
-  "pagina spanish.alibaba.com": {
-   "200": 1
-  },
-  "foto en spanish.alibaba.com": {
-   "sin foto": 1
-  },
-  "pagina aliexpress.com": {
-   "200": 6
-  },
-  "foto en aliexpress.com": {
-   "sin foto": 6
-  },
   "pagina es.aliexpress.com": {
-   "200": 3
+   "200": 12
   },
   "foto en es.aliexpress.com": {
-   "sin foto": 3
+   "sin foto": 12
+  },
+  "pagina mercadolibre.com.ar": {
+   "200": 2,
+   "404": 1,
+   "504": 1
+  },
+  "foto en mercadolibre.com.ar": {
+   "sin foto": 2
   }
  },
- "con_foto": 470,
- "aprobados_sin_foto": 233
+ "con_foto": 476,
+ "aprobados_sin_foto": 231
 }
