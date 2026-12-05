@@ -1,70 +1,79 @@
 {
- "fecha": "2026-12-05T16:53:49.644Z",
+ "fecha": "2026-12-05T17:54:29.626Z",
  "fuentes": {
   "pagina articulo.mercadolibre.com.ar": {
-   "200": 131,
-   "404": 3
+   "200": 160
   },
   "foto en articulo.mercadolibre.com.ar": {
-   "sin foto": 131
+   "sin foto": 160
   },
   "api mercadolibre": {
-   "401": 183,
-   "403": 183
+   "401": 220,
+   "403": 220
   },
   "lector jina": {
-   "200": 24,
-   "error": 1
+   "200": 22,
+   "error": 3
+  },
+  "pagina alibaba.com": {
+   "200": 68
+  },
+  "foto en alibaba.com": {
+   "sin foto": 68
+  },
+  "pagina detail.1688.com": {
+   "200": 15
+  },
+  "foto en detail.1688.com": {
+   "sin foto": 15
+  },
+  "listado mercadolibre": {
+   "200": 75
+  },
+  "listado por jina": {
+   "200": 75
   },
   "imagenes duckduckgo": {
    "200": 6,
-   "202": 192,
+   "202": 228,
    "403": 6
   },
   "imagenes bing": {
-   "200": 204
-  },
-  "pagina alibaba.com": {
-   "200": 71
-  },
-  "foto en alibaba.com": {
-   "sin foto": 71
-  },
-  "listado mercadolibre": {
-   "200": 88
-  },
-  "listado por jina": {
-   "200": 88
-  },
-  "pagina vicamtech.en.made-in-china.com": {
-   "404": 1
-  },
-  "pagina detail.1688.com": {
-   "200": 25
-  },
-  "foto en detail.1688.com": {
-   "sin foto": 25
+   "200": 240
   },
   "pagina made-in-china.com": {
-   "404": 4
+   "404": 2
+  },
+  "pagina mercadolibre.com.ar": {
+   "200": 3,
+   "404": 10
+  },
+  "pagina spanish.alibaba.com": {
+   "200": 1
+  },
+  "foto en spanish.alibaba.com": {
+   "sin foto": 1
+  },
+  "pagina es.aliexpress.com": {
+   "200": 21
+  },
+  "foto en es.aliexpress.com": {
+   "sin foto": 21
+  },
+  "pagina globalsources.com": {
+   "429": 3
+  },
+  "foto en mercadolibre.com.ar": {
+   "sin foto": 3
+  },
+  "pagina bazarmayorista.com.ar": {
+   "404": 1
   },
   "pagina aliexpress.com": {
    "200": 8
   },
   "foto en aliexpress.com": {
    "sin foto": 8
-  },
-  "pagina es.aliexpress.com": {
-   "200": 20
-  },
-  "foto en es.aliexpress.com": {
-   "sin foto": 20
-  },
-  "pagina amazon.com": {
-   "404": 4
-  },
-  "pagina globalsources.com": {
-   "429": 1
   }
  },
  "con_foto": 476,
