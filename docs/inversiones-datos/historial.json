@@ -12869,7 +12869,7 @@
    "sobre_m20"
   ],
   "votos": {
-   "groq": "ESPERAR"
+   "groq": "COMPRAR"
   },
   "evaluado": {}
  },
@@ -12912,9 +12912,7 @@
    "tendencia_alcista",
    "bajo_m20"
   ],
-  "votos": {
-   "groq": "COMPRAR"
-  },
+  "votos": {},
   "evaluado": {}
  },
  {
@@ -12931,8 +12929,7 @@
    "fib_soporte"
   ],
   "votos": {
-   "gemini": "COMPRAR",
-   "groq": "COMPRAR"
+   "gemini": "COMPRAR"
   },
   "evaluado": {}
  },
@@ -12990,7 +12987,9 @@
    "cruce_dorado",
    "sobre_m20"
   ],
-  "votos": {},
+  "votos": {
+   "groq": "ESPERAR"
+  },
   "evaluado": {}
  },
  {
@@ -13005,9 +13004,7 @@
    "bajo_m20",
    "fib_soporte"
   ],
-  "votos": {
-   "gemini": "COMPRAR"
-  },
+  "votos": {},
   "evaluado": {}
  },
  {
@@ -13101,7 +13098,7 @@
   "fecha": "2026-12-05",
   "yahoo": "BTC-USD",
   "nombre": "Bitcoin",
-  "precio": 44745.6484375,
+  "precio": 43772.25,
   "tecnico": "ESPERAR",
   "senales": [
    "cruce_muerte",
@@ -13118,7 +13115,7 @@
   "fecha": "2026-12-05",
   "yahoo": "ETH-USD",
   "nombre": "Ethereum",
-  "precio": 1409.18994140625,
+  "precio": 1395.4200439453125,
   "tecnico": "ESPERAR",
   "senales": [
    "cruce_muerte",
@@ -13133,7 +13130,7 @@
   "fecha": "2026-12-05",
   "yahoo": "SOL-USD",
   "nombre": "Solana",
-  "precio": 57.2400016784668,
+  "precio": 56.470001220703125,
   "tecnico": "ESPERAR",
   "senales": [
    "cruce_muerte",
@@ -13148,7 +13145,7 @@
   "fecha": "2026-12-05",
   "yahoo": "BNB-USD",
   "nombre": "BNB",
-  "precio": 444.3999938964844,
+  "precio": 434.20001220703125,
   "tecnico": "ESPERAR",
   "senales": [
    "cruce_muerte",
@@ -13163,7 +13160,7 @@
   "fecha": "2026-12-05",
   "yahoo": "XRP-USD",
   "nombre": "XRP",
-  "precio": 0.7591000199317932,
+  "precio": 0.7407000064849854,
   "tecnico": "ESPERAR",
   "senales": [
    "tendencia_bajista",
@@ -13178,7 +13175,7 @@
   "fecha": "2026-12-05",
   "yahoo": "ADA-USD",
   "nombre": "Cardano",
-  "precio": 0.12262000143527985,
+  "precio": 0.12014000117778778,
   "tecnico": "ESPERAR",
   "senales": [
    "tendencia_bajista",
