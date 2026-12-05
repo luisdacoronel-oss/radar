@@ -1,76 +1,76 @@
 {
- "fecha": "2026-12-05T07:13:26.372Z",
+ "fecha": "2026-12-05T08:37:35.786Z",
  "fuentes": {
   "pagina articulo.mercadolibre.com.ar": {
-   "200": 177
+   "200": 166,
+   "404": 4
   },
   "foto en articulo.mercadolibre.com.ar": {
-   "sin foto": 177
+   "sin foto": 166
   },
   "api mercadolibre": {
-   "401": 242,
-   "403": 242
+   "401": 227,
+   "403": 227
   },
   "lector jina": {
-   "200": 25
+   "200": 24,
+   "error": 1
   },
   "pagina alibaba.com": {
-   "200": 80
+   "200": 71
   },
   "foto en alibaba.com": {
-   "sin foto": 80
-  },
-  "pagina detail.1688.com": {
-   "200": 45
-  },
-  "foto en detail.1688.com": {
-   "sin foto": 45
+   "sin foto": 71
   },
   "listado mercadolibre": {
-   "200": 72
+   "200": 98
   },
   "listado por jina": {
-   "200": 72
-  },
-  "pagina made-in-china.com": {
-   "404": 3
+   "200": 98
   },
   "imagenes duckduckgo": {
    "200": 6,
-   "202": 228,
+   "202": 226,
    "403": 6
   },
   "imagenes bing": {
-   "200": 240
+   "200": 238
   },
-  "pagina hongsenmachinery.en.made-in-china.com": {
-   "404": 1
+  "pagina detail.1688.com": {
+   "200": 20
   },
-  "pagina globalsources.com": {
-   "429": 2
-  },
-  "pagina spanish.alibaba.com": {
-   "200": 1
-  },
-  "foto en spanish.alibaba.com": {
-   "sin foto": 1
+  "foto en detail.1688.com": {
+   "sin foto": 20
   },
   "pagina aliexpress.com": {
-   "200": 4
+   "200": 7
   },
   "foto en aliexpress.com": {
-   "sin foto": 4
+   "sin foto": 7
+  },
+  "pagina nexastech.en.made-in-china.com": {
+   "404": 1
+  },
+  "pagina made-in-china.com": {
+   "404": 7
   },
   "pagina es.aliexpress.com": {
-   "200": 3
+   "200": 13
   },
   "foto en es.aliexpress.com": {
-   "sin foto": 3
+   "sin foto": 13
   },
   "pagina mercadolibre.com.ar": {
+   "200": 1,
+   "404": 8
+  },
+  "foto en mercadolibre.com.ar": {
+   "sin foto": 1
+  },
+  "pagina wellele.en.made-in-china.com": {
    "404": 1
   }
  },
  "con_foto": 468,
- "aprobados_sin_foto": 210
+ "aprobados_sin_foto": 213
 }
