@@ -1,64 +1,63 @@
 {
- "fecha": "2026-12-05T04:07:47.672Z",
+ "fecha": "2026-12-05T05:07:43.408Z",
  "fuentes": {
   "pagina articulo.mercadolibre.com.ar": {
-   "200": 146,
-   "404": 3
+   "200": 170
   },
   "foto en articulo.mercadolibre.com.ar": {
-   "sin foto": 146
+   "sin foto": 170
   },
   "api mercadolibre": {
-   "401": 203,
-   "403": 203
+   "401": 239,
+   "403": 239
   },
   "lector jina": {
-   "200": 24,
-   "error": 1
+   "200": 25
   },
   "pagina alibaba.com": {
-   "200": 75
+   "200": 74
   },
   "foto en alibaba.com": {
-   "sin foto": 75
-  },
-  "imagenes duckduckgo": {
-   "200": 6,
-   "202": 210,
-   "403": 6
-  },
-  "imagenes bing": {
-   "200": 222
-  },
-  "listado mercadolibre": {
-   "200": 87
-  },
-  "listado por jina": {
-   "200": 87
-  },
-  "pagina vicamtech.en.made-in-china.com": {
-   "404": 1
+   "sin foto": 74
   },
   "pagina detail.1688.com": {
-   "200": 28
+   "200": 15
   },
   "foto en detail.1688.com": {
-   "sin foto": 28
+   "sin foto": 15
   },
-  "pagina made-in-china.com": {
-   "404": 4
+  "listado mercadolibre": {
+   "200": 90
   },
-  "pagina es.aliexpress.com": {
-   "200": 16
-  },
-  "foto en es.aliexpress.com": {
-   "sin foto": 16
-  },
-  "pagina amazon.com": {
-   "404": 4
+  "listado por jina": {
+   "200": 90
   },
   "pagina globalsources.com": {
    "429": 1
+  },
+  "imagenes duckduckgo": {
+   "200": 6,
+   "202": 250,
+   "403": 6
+  },
+  "imagenes bing": {
+   "200": 262
+  },
+  "pagina mercadolibre.com.ar": {
+   "200": 8,
+   "404": 14
+  },
+  "pagina bazarmayorista.com.ar": {
+   "404": 1
+  },
+  "pagina es.aliexpress.com": {
+   "200": 23
+  },
+  "foto en es.aliexpress.com": {
+   "sin foto": 23
+  },
+  "pagina made-in-china.com": {
+   "404": 1
   },
   "pagina aliexpress.com": {
    "200": 9
@@ -66,16 +65,13 @@
   "foto en aliexpress.com": {
    "sin foto": 9
   },
-  "pagina mayoristaonce.com.ar": {
-   "404": 1
-  },
-  "pagina mercadolibre.com.ar": {
-   "200": 1
-  },
   "foto en mercadolibre.com.ar": {
-   "sin foto": 1
+   "sin foto": 8
+  },
+  "pagina vital.com.ar": {
+   "404": 1
   }
  },
- "con_foto": 466,
+ "con_foto": 467,
  "aprobados_sin_foto": 209
 }
