@@ -1,71 +1,70 @@
 {
- "fecha": "2026-12-05T15:52:47.289Z",
+ "fecha": "2026-12-05T16:53:49.644Z",
  "fuentes": {
   "pagina articulo.mercadolibre.com.ar": {
-   "200": 164,
-   "404": 7
+   "200": 131,
+   "404": 3
   },
   "foto en articulo.mercadolibre.com.ar": {
-   "sin foto": 164
+   "sin foto": 131
   },
   "api mercadolibre": {
-   "401": 221,
-   "403": 221
+   "401": 183,
+   "403": 183
   },
   "lector jina": {
-   "200": 25
-  },
-  "pagina alibaba.com": {
-   "200": 62
-  },
-  "foto en alibaba.com": {
-   "sin foto": 62
-  },
-  "pagina detail.1688.com": {
-   "200": 10
-  },
-  "foto en detail.1688.com": {
-   "sin foto": 10
-  },
-  "listado mercadolibre": {
-   "200": 87
-  },
-  "listado por jina": {
-   "200": 87
-  },
-  "pagina mercadolibre.com.ar": {
-   "200": 2,
-   "404": 13
-  },
-  "foto en mercadolibre.com.ar": {
-   "sin foto": 2
+   "200": 24,
+   "error": 1
   },
   "imagenes duckduckgo": {
    "200": 6,
-   "202": 212,
+   "202": 192,
    "403": 6
   },
   "imagenes bing": {
-   "200": 223,
-   "error": 1
+   "200": 204
   },
-  "pagina mestek.en.made-in-china.com": {
+  "pagina alibaba.com": {
+   "200": 71
+  },
+  "foto en alibaba.com": {
+   "sin foto": 71
+  },
+  "listado mercadolibre": {
+   "200": 88
+  },
+  "listado por jina": {
+   "200": 88
+  },
+  "pagina vicamtech.en.made-in-china.com": {
    "404": 1
   },
-  "pagina mayoristaelectronica.com.ar": {
-   "404": 1
+  "pagina detail.1688.com": {
+   "200": 25
   },
-  "pagina es.aliexpress.com": {
-   "200": 13
-  },
-  "foto en es.aliexpress.com": {
-   "sin foto": 13
+  "foto en detail.1688.com": {
+   "sin foto": 25
   },
   "pagina made-in-china.com": {
    "404": 4
   },
-  "pagina wellele.en.made-in-china.com": {
-   "404": 1
+  "pagina aliexpress.com": {
+   "200": 8
+  },
+  "foto en aliexpress.com": {
+   "sin foto": 8
+  },
+  "pagina es.aliexpress.com": {
+   "200": 20
+  },
+  "foto en es.aliexpress.com": {
+   "sin foto": 20
+  },
+  "pagina amazon.com": {
+   "404": 4
+  },
+  "pagina globalsources.com": {
+   "429": 1
   }
  },
  "con_foto": 476,
