@@ -12838,7 +12838,9 @@
    "tendencia_bajista",
    "sobre_m20"
   ],
-  "votos": {},
+  "votos": {
+   "groq": "COMPRAR"
+  },
   "evaluado": {}
  },
  {
@@ -12866,7 +12868,9 @@
    "tendencia_bajista",
    "sobre_m20"
   ],
-  "votos": {},
+  "votos": {
+   "groq": "ESPERAR"
+  },
   "evaluado": {}
  },
  {
@@ -12908,7 +12912,9 @@
    "tendencia_alcista",
    "bajo_m20"
   ],
-  "votos": {},
+  "votos": {
+   "groq": "ESPERAR"
+  },
   "evaluado": {}
  },
  {
@@ -12925,7 +12931,8 @@
    "fib_soporte"
   ],
   "votos": {
-   "gemini": "ESPERAR"
+   "gemini": "COMPRAR",
+   "groq": "COMPRAR"
   },
   "evaluado": {}
  },
@@ -13092,7 +13099,7 @@
   "fecha": "2026-12-05",
   "yahoo": "BTC-USD",
   "nombre": "Bitcoin",
-  "precio": 42452.91015625,
+  "precio": 44212.1484375,
   "tecnico": "ESPERAR",
   "senales": [
    "cruce_muerte",
@@ -13109,7 +13116,7 @@
   "fecha": "2026-12-05",
   "yahoo": "ETH-USD",
   "nombre": "Ethereum",
-  "precio": 1287.239990234375,
+  "precio": 1350.9000244140625,
   "tecnico": "ESPERAR",
   "senales": [
    "cruce_muerte",
@@ -13124,7 +13131,7 @@
   "fecha": "2026-12-05",
   "yahoo": "SOL-USD",
   "nombre": "Solana",
-  "precio": 54.22999954223633,
+  "precio": 56.459999084472656,
   "tecnico": "ESPERAR",
   "senales": [
    "cruce_muerte",
@@ -13139,7 +13146,7 @@
   "fecha": "2026-12-05",
   "yahoo": "BNB-USD",
   "nombre": "BNB",
-  "precio": 412.9200134277344,
+  "precio": 428.760009765625,
   "tecnico": "ESPERAR",
   "senales": [
    "cruce_muerte",
@@ -13154,7 +13161,7 @@
   "fecha": "2026-12-05",
   "yahoo": "XRP-USD",
   "nombre": "XRP",
-  "precio": 0.7117000222206116,
+  "precio": 0.7416999936103821,
   "tecnico": "ESPERAR",
   "senales": [
    "tendencia_bajista",
@@ -13169,7 +13176,7 @@
   "fecha": "2026-12-05",
   "yahoo": "ADA-USD",
   "nombre": "Cardano",
-  "precio": 0.1165200024843216,
+  "precio": 0.12196999788284302,
   "tecnico": "ESPERAR",
   "senales": [
    "tendencia_bajista",
