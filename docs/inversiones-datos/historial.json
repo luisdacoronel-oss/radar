@@ -12809,9 +12809,7 @@
    "tendencia_bajista",
    "sobre_m20"
   ],
-  "votos": {
-   "groq": "COMPRAR"
-  },
+  "votos": {},
   "evaluado": {}
  },
  {
@@ -12868,9 +12866,7 @@
    "tendencia_bajista",
    "sobre_m20"
   ],
-  "votos": {
-   "groq": "COMPRAR"
-  },
+  "votos": {},
   "evaluado": {}
  },
  {
@@ -12912,9 +12908,7 @@
    "tendencia_alcista",
    "bajo_m20"
   ],
-  "votos": {
-   "groq": "ESPERAR"
-  },
+  "votos": {},
   "evaluado": {}
  },
  {
@@ -12931,7 +12925,7 @@
    "fib_soporte"
   ],
   "votos": {
-   "gemini": "COMPRAR"
+   "gemini": "ESPERAR"
   },
   "evaluado": {}
  },
@@ -12989,9 +12983,7 @@
    "cruce_dorado",
    "sobre_m20"
   ],
-  "votos": {
-   "groq": "COMPRAR"
-  },
+  "votos": {},
   "evaluado": {}
  },
  {
@@ -13100,7 +13092,7 @@
   "fecha": "2026-12-05",
   "yahoo": "BTC-USD",
   "nombre": "Bitcoin",
-  "precio": 43281.01953125,
+  "precio": 42920.51953125,
   "tecnico": "ESPERAR",
   "senales": [
    "cruce_muerte",
@@ -13108,7 +13100,7 @@
    "rsi_sobreventa"
   ],
   "votos": {
-   "gemini": "ESPERAR"
+   "gemini": "VENDER"
   },
   "evaluado": {}
  },
@@ -13117,7 +13109,7 @@
   "fecha": "2026-12-05",
   "yahoo": "ETH-USD",
   "nombre": "Ethereum",
-  "precio": 1326.52001953125,
+  "precio": 1311.5999755859375,
   "tecnico": "ESPERAR",
   "senales": [
    "cruce_muerte",
@@ -13132,7 +13124,7 @@
   "fecha": "2026-12-05",
   "yahoo": "SOL-USD",
   "nombre": "Solana",
-  "precio": 55.95000076293945,
+  "precio": 55.41999816894531,
   "tecnico": "ESPERAR",
   "senales": [
    "cruce_muerte",
@@ -13147,7 +13139,7 @@
   "fecha": "2026-12-05",
   "yahoo": "BNB-USD",
   "nombre": "BNB",
-  "precio": 425.8900146484375,
+  "precio": 419.7799987792969,
   "tecnico": "ESPERAR",
   "senales": [
    "cruce_muerte",
@@ -13162,7 +13154,7 @@
   "fecha": "2026-12-05",
   "yahoo": "XRP-USD",
   "nombre": "XRP",
-  "precio": 0.7382000088691711,
+  "precio": 0.7199000120162964,
   "tecnico": "ESPERAR",
   "senales": [
    "tendencia_bajista",
@@ -13177,7 +13169,7 @@
   "fecha": "2026-12-05",
   "yahoo": "ADA-USD",
   "nombre": "Cardano",
-  "precio": 0.12009000033140182,
+  "precio": 0.11890999972820282,
   "tecnico": "ESPERAR",
   "senales": [
    "tendencia_bajista",
