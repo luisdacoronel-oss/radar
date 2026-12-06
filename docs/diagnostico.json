@@ -1,84 +1,72 @@
 {
- "fecha": "2026-12-06T14:56:04.699Z",
+ "fecha": "2026-12-06T15:55:32.904Z",
  "fuentes": {
   "pagina articulo.mercadolibre.com.ar": {
-   "200": 158,
-   "404": 4
+   "200": 163
   },
   "foto en articulo.mercadolibre.com.ar": {
-   "sin foto": 158
+   "sin foto": 163
   },
   "api mercadolibre": {
-   "401": 217,
-   "403": 217
+   "401": 223,
+   "403": 223
   },
   "lector jina": {
-   "200": 22,
-   "422": 2,
+   "200": 24,
    "error": 1
   },
   "pagina alibaba.com": {
-   "200": 66
+   "200": 80
   },
   "foto en alibaba.com": {
-   "sin foto": 66
+   "sin foto": 80
+  },
+  "pagina detail.1688.com": {
+   "200": 39
+  },
+  "foto en detail.1688.com": {
+   "sin foto": 39
+  },
+  "listado mercadolibre": {
+   "200": 66
+  },
+  "listado por jina": {
+   "200": 66
+  },
+  "pagina made-in-china.com": {
+   "404": 3
   },
   "imagenes duckduckgo": {
    "200": 6,
-   "202": 217,
+   "202": 210,
    "403": 6
   },
   "imagenes bing": {
-   "200": 229
+   "200": 222
   },
-  "listado mercadolibre": {
-   "200": 95
-  },
-  "listado por jina": {
-   "200": 95
-  },
-  "pagina detail.1688.com": {
-   "200": 18
-  },
-  "foto en detail.1688.com": {
-   "sin foto": 18
-  },
-  "pagina mercadolibre.com.ar": {
-   "200": 3,
-   "404": 16
-  },
-  "pagina es.aliexpress.com": {
-   "200": 13
-  },
-  "foto en es.aliexpress.com": {
-   "sin foto": 13
-  },
-  "pagina aliexpress.com": {
-   "200": 7
-  },
-  "foto en aliexpress.com": {
-   "sin foto": 7
-  },
-  "pagina mayoristaonce.com.ar": {
-   "404": 2
-  },
-  "pagina cjdropshipping.com": {
-   "200": 1
-  },
-  "pagina de otro producto": {
-   "1": 1
+  "pagina hongsenmachinery.en.made-in-china.com": {
+   "404": 1
   },
   "pagina globalsources.com": {
-   "429": 2
+   "429": 1
   },
-  "pagina aobang.en.made-in-china.com": {
-   "404": 1
+  "pagina spanish.alibaba.com": {
+   "200": 1
   },
-  "foto en mercadolibre.com.ar": {
-   "sin foto": 3
+  "foto en spanish.alibaba.com": {
+   "sin foto": 1
   },
-  "pagina mayoristas.com.ar": {
-   "404": 1
+  "pagina aliexpress.com": {
+   "200": 5
+  },
+  "foto en aliexpress.com": {
+   "sin foto": 5
+  },
+  "pagina es.aliexpress.com": {
+   "200": 2
+  },
+  "foto en es.aliexpress.com": {
+   "sin foto": 2
   }
  },
  "con_foto": 518,
