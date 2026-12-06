@@ -13488,7 +13488,9 @@
    "tendencia_alcista",
    "bajo_m20"
   ],
-  "votos": {},
+  "votos": {
+   "groq": "COMPRAR"
+  },
   "evaluado": {}
  },
  {
@@ -13564,7 +13566,7 @@
    "sobre_m20"
   ],
   "votos": {
-   "groq": "COMPRAR"
+   "gemini": "COMPRAR"
   },
   "evaluado": {}
  },
@@ -13609,7 +13611,9 @@
    "bajo_m20",
    "fib_resistencia"
   ],
-  "votos": {},
+  "votos": {
+   "groq": "COMPRAR"
+  },
   "evaluado": {}
  },
  {
@@ -13623,7 +13627,9 @@
    "tendencia_alcista",
    "bajo_m20"
   ],
-  "votos": {},
+  "votos": {
+   "groq": "COMPRAR"
+  },
   "evaluado": {}
  },
  {
@@ -13674,7 +13680,7 @@
   "fecha": "2026-12-06",
   "yahoo": "BTC-USD",
   "nombre": "Bitcoin",
-  "precio": 43870.69140625,
+  "precio": 44302.05859375,
   "tecnico": "ESPERAR",
   "senales": [
    "cruce_muerte",
@@ -13682,8 +13688,7 @@
    "rsi_sobreventa"
   ],
   "votos": {
-   "gemini": "ESPERAR",
-   "groq": "VENDER"
+   "gemini": "ESPERAR"
   },
   "evaluado": {}
  },
@@ -13692,7 +13697,7 @@
   "fecha": "2026-12-06",
   "yahoo": "ETH-USD",
   "nombre": "Ethereum",
-  "precio": 1393.800048828125,
+  "precio": 1401.5699462890625,
   "tecnico": "ESPERAR",
   "senales": [
    "tendencia_bajista",
@@ -13707,7 +13712,7 @@
   "fecha": "2026-12-06",
   "yahoo": "SOL-USD",
   "nombre": "Solana",
-  "precio": 59.0099983215332,
+  "precio": 59.15999984741211,
   "tecnico": "ESPERAR",
   "senales": [
    "cruce_muerte",
@@ -13722,7 +13727,7 @@
   "fecha": "2026-12-06",
   "yahoo": "BNB-USD",
   "nombre": "BNB",
-  "precio": 438.010009765625,
+  "precio": 439.67999267578125,
   "tecnico": "ESPERAR",
   "senales": [
    "cruce_muerte",
@@ -13737,7 +13742,7 @@
   "fecha": "2026-12-06",
   "yahoo": "XRP-USD",
   "nombre": "XRP",
-  "precio": 0.7433000206947327,
+  "precio": 0.7441999912261963,
   "tecnico": "ESPERAR",
   "senales": [
    "tendencia_bajista",
@@ -13752,7 +13757,7 @@
   "fecha": "2026-12-06",
   "yahoo": "ADA-USD",
   "nombre": "Cardano",
-  "precio": 0.12272000312805176,
+  "precio": 0.12307000160217285,
   "tecnico": "ESPERAR",
   "senales": [
    "tendencia_bajista",
@@ -13803,9 +13808,7 @@
    "bajo_m20",
    "fib_soporte"
   ],
-  "votos": {
-   "gemini": "COMPRAR"
-  },
+  "votos": {},
   "evaluado": {}
  },
  {
