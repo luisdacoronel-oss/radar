@@ -1,68 +1,79 @@
 {
- "fecha": "2026-12-06T04:45:16.263Z",
+ "fecha": "2026-12-06T05:39:40.580Z",
  "fuentes": {
   "pagina articulo.mercadolibre.com.ar": {
-   "200": 166,
-   "404": 1
+   "200": 179,
+   "404": 7
   },
   "foto en articulo.mercadolibre.com.ar": {
-   "sin foto": 166
+   "sin foto": 179
   },
   "api mercadolibre": {
-   "401": 228,
-   "403": 228
+   "401": 241,
+   "403": 241
   },
   "lector jina": {
-   "200": 25
+   "200": 24,
+   "error": 1
+  },
+  "pagina mercadolibre.com.ar": {
+   "200": 2,
+   "404": 13
+  },
+  "foto en mercadolibre.com.ar": {
+   "sin foto": 2
   },
   "pagina alibaba.com": {
-   "200": 71
+   "200": 76
   },
   "foto en alibaba.com": {
-   "sin foto": 71
+   "sin foto": 76
   },
   "pagina detail.1688.com": {
-   "200": 27
+   "200": 14
   },
   "foto en detail.1688.com": {
-   "sin foto": 27
+   "sin foto": 14
   },
   "listado mercadolibre": {
-   "200": 86
+   "200": 94
   },
   "listado por jina": {
-   "200": 86
+   "200": 94
+  },
+  "pagina mestek.en.made-in-china.com": {
+   "404": 1
   },
   "imagenes duckduckgo": {
    "200": 6,
-   "202": 230,
+   "202": 233,
    "403": 6
   },
   "imagenes bing": {
-   "200": 242
+   "200": 245
   },
-  "pagina aliexpress.com": {
-   "200": 11
+  "pagina mayoristaelectronica.com.ar": {
+   "200": 1
   },
-  "foto en aliexpress.com": {
-   "sin foto": 11
-  },
-  "pagina nexastech.en.made-in-china.com": {
-   "404": 1
-  },
-  "pagina made-in-china.com": {
-   "404": 3
+  "pagina de otro producto": {
+   "1": 1
   },
   "pagina es.aliexpress.com": {
-   "200": 12
+   "200": 14
   },
   "foto en es.aliexpress.com": {
-   "sin foto": 12
+   "sin foto": 14
   },
-  "pagina mercadolibre.com.ar": {
-   "404": 2
+  "pagina made-in-china.com": {
+   "404": 4
   },
   "pagina ruijietech.en.made-in-china.com": {
+   "404": 1
+  },
+  "pagina wellele.en.made-in-china.com": {
+   "404": 1
+  },
+  "pagina mayoristaonce.com.ar": {
    "404": 1
   }
  },
