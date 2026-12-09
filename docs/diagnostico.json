@@ -1,49 +1,38 @@
 {
- "fecha": "2026-12-09T02:27:19.377Z",
+ "fecha": "2026-12-09T15:04:41.325Z",
  "fuentes": {
   "pagina articulo.mercadolibre.com.ar": {
-   "200": 179,
-   "404": 9,
-   "429": 3
-  },
-  "api mercadolibre": {
-   "401": 257,
-   "403": 257
-  },
-  "lector jina": {
-   "401": 25
-  },
-  "imagenes duckduckgo": {
-   "200": 12,
-   "202": 291,
-   "403": 12
-  },
-  "imagenes bing": {
-   "200": 315
-  },
-  "pagina alibaba.com": {
-   "200": 110
-  },
-  "foto en alibaba.com": {
-   "sin foto": 110
+   "200": 149,
+   "404": 3
   },
   "foto en articulo.mercadolibre.com.ar": {
-   "sin foto": 178
+   "sin foto": 149
+  },
+  "api mercadolibre": {
+   "401": 209,
+   "403": 209
+  },
+  "lector jina": {
+   "200": 22,
+   "error": 3
+  },
+  "pagina alibaba.com": {
+   "200": 92
+  },
+  "foto en alibaba.com": {
+   "sin foto": 92
   },
   "pagina detail.1688.com": {
-   "200": 34
+   "200": 38
   },
   "foto en detail.1688.com": {
-   "sin foto": 34
-  },
-  "pagina dhgate.com": {
-   "403": 1
+   "sin foto": 38
   },
   "listado mercadolibre": {
-   "200": 128
+   "200": 96
   },
   "listado por jina": {
-   "401": 128
+   "200": 96
   },
   "pagina mercadolibre.com.ar": {
    "200": 1,
@@ -53,10 +42,18 @@
    "sin foto": 1
   },
   "pagina es.aliexpress.com": {
-   "200": 28
+   "200": 21
   },
   "foto en es.aliexpress.com": {
-   "sin foto": 28
+   "sin foto": 21
+  },
+  "imagenes duckduckgo": {
+   "200": 7,
+   "202": 216,
+   "403": 6
+  },
+  "imagenes bing": {
+   "200": 229
   },
   "pagina mestek.en.made-in-china.com": {
    "404": 1
@@ -68,48 +65,24 @@
    "404": 1
   },
   "pagina aliexpress.com": {
-   "200": 25
+   "200": 12
   },
   "foto en aliexpress.com": {
-   "sin foto": 25
+   "sin foto": 12
   },
   "pagina made-in-china.com": {
-   "404": 3
+   "404": 4
   },
   "pagina amazon.com": {
-   "404": 5
+   "404": 4
   },
   "pagina globalsources.com": {
    "429": 1
   },
-  "pagina de otro producto": {
-   "1": 2
-  },
-  "pagina cjdropshipping.com": {
-   "200": 1
-  },
-  "pagina pce-instruments.com": {
-   "403": 1
-  },
-  "pagina landtek.en.made-in-china.com": {
-   "404": 1
-  },
-  "pagina flustech.en.alibaba.com": {
-   "200": 1
-  },
-  "pagina winsunny.en.made-in-china.com": {
-   "404": 1
-  },
-  "foto en flustech.en.alibaba.com": {
-   "sin foto": 1
-  },
-  "pagina xintest.en.made-in-china.com": {
-   "404": 1
-  },
-  "pagina flustech.en.made-in-china.com": {
+  "pagina maxiconsumo.com": {
    "404": 1
   }
  },
  "con_foto": 522,
- "aprobados_sin_foto": 266
+ "aprobados_sin_foto": 270
 }
