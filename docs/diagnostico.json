@@ -1,19 +1,45 @@
 {
- "fecha": "2026-12-10T05:47:11.618Z",
+ "fecha": "2026-12-10T21:32:19.137Z",
  "fuentes": {
   "pagina articulo.mercadolibre.com.ar": {
-   "200": 149,
+   "200": 155,
    "404": 3
   },
   "foto en articulo.mercadolibre.com.ar": {
-   "sin foto": 149
+   "sin foto": 155
   },
   "api mercadolibre": {
-   "401": 213,
-   "403": 213
+   "401": 225,
+   "403": 225
   },
   "lector jina": {
-   "401": 25
+   "200": 20,
+   "403": 4,
+   "error": 1
+  },
+  "pagina alibaba.com": {
+   "200": 93
+  },
+  "foto en alibaba.com": {
+   "sin foto": 93
+  },
+  "pagina detail.1688.com": {
+   "200": 36
+  },
+  "foto en detail.1688.com": {
+   "sin foto": 36
+  },
+  "listado mercadolibre": {
+   "200": 99
+  },
+  "listado por jina": {
+   "200": 99
+  },
+  "pagina mercadolibre.com.ar": {
+   "200": 7
+  },
+  "foto en mercadolibre.com.ar": {
+   "sin foto": 7
   },
   "imagenes duckduckgo": {
    "200": 6,
@@ -22,37 +48,6 @@
   },
   "imagenes bing": {
    "200": 250
-  },
-  "pagina alibaba.com": {
-   "200": 101
-  },
-  "foto en alibaba.com": {
-   "sin foto": 101
-  },
-  "pagina detail.1688.com": {
-   "200": 34
-  },
-  "foto en detail.1688.com": {
-   "sin foto": 34
-  },
-  "listado mercadolibre": {
-   "200": 97
-  },
-  "listado por jina": {
-   "401": 97
-  },
-  "pagina mercadolibre.com.ar": {
-   "200": 4,
-   "404": 1
-  },
-  "foto en mercadolibre.com.ar": {
-   "sin foto": 4
-  },
-  "pagina es.aliexpress.com": {
-   "200": 21
-  },
-  "foto en es.aliexpress.com": {
-   "sin foto": 21
   },
   "pagina mestek.en.made-in-china.com": {
    "404": 1
@@ -63,14 +58,20 @@
   "pagina vicamtech.en.made-in-china.com": {
    "404": 1
   },
+  "pagina made-in-china.com": {
+   "404": 3
+  },
   "pagina aliexpress.com": {
-   "200": 12
+   "200": 11
   },
   "foto en aliexpress.com": {
-   "sin foto": 12
+   "sin foto": 11
   },
-  "pagina made-in-china.com": {
-   "404": 4
+  "pagina es.aliexpress.com": {
+   "200": 20
+  },
+  "foto en es.aliexpress.com": {
+   "sin foto": 20
   },
   "pagina amazon.com": {
    "404": 4
@@ -80,5 +81,5 @@
   }
  },
  "con_foto": 522,
- "aprobados_sin_foto": 268
+ "aprobados_sin_foto": 274
 }
