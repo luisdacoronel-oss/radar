@@ -1,16 +1,16 @@
 {
- "fecha": "2026-12-12T04:21:05.478Z",
+ "fecha": "2026-12-12T19:50:16.018Z",
  "fuentes": {
   "pagina articulo.mercadolibre.com.ar": {
-   "200": 144,
+   "200": 146,
    "404": 3
   },
   "foto en articulo.mercadolibre.com.ar": {
-   "sin foto": 144
+   "sin foto": 146
   },
   "api mercadolibre": {
-   "401": 204,
-   "403": 204
+   "401": 205,
+   "403": 205
   },
   "lector jina": {
    "200": 20,
@@ -18,36 +18,43 @@
    "error": 1
   },
   "pagina alibaba.com": {
-   "200": 92
+   "200": 88
   },
   "foto en alibaba.com": {
-   "sin foto": 92
+   "sin foto": 88
   },
   "pagina detail.1688.com": {
-   "200": 33
+   "200": 29
   },
   "foto en detail.1688.com": {
-   "sin foto": 33
+   "sin foto": 29
   },
   "listado mercadolibre": {
-   "200": 90
+   "200": 93
   },
   "listado por jina": {
-   "200": 90
+   "200": 93
   },
   "pagina mercadolibre.com.ar": {
-   "200": 2
+   "200": 1,
+   "404": 1
   },
   "foto en mercadolibre.com.ar": {
-   "sin foto": 2
+   "sin foto": 1
+  },
+  "pagina es.aliexpress.com": {
+   "200": 27
+  },
+  "foto en es.aliexpress.com": {
+   "sin foto": 27
   },
   "imagenes duckduckgo": {
-   "200": 6,
+   "200": 7,
    "202": 217,
    "403": 6
   },
   "imagenes bing": {
-   "200": 229
+   "200": 230
   },
   "pagina mestek.en.made-in-china.com": {
    "404": 1
@@ -58,28 +65,41 @@
   "pagina vicamtech.en.made-in-china.com": {
    "404": 1
   },
-  "pagina made-in-china.com": {
-   "404": 3
-  },
   "pagina aliexpress.com": {
    "200": 11
   },
   "foto en aliexpress.com": {
    "sin foto": 11
   },
-  "pagina es.aliexpress.com": {
-   "200": 21
-  },
-  "foto en es.aliexpress.com": {
-   "sin foto": 21
+  "pagina made-in-china.com": {
+   "404": 3
   },
   "pagina amazon.com": {
    "404": 4
   },
   "pagina globalsources.com": {
    "429": 1
+  },
+  "pagina maxiconsumo.com": {
+   "404": 1
+  },
+  "pagina diarco.com.ar": {
+   "404": 1
+  },
+  "pagina spanish.alibaba.com": {
+   "200": 4
+  },
+  "foto en spanish.alibaba.com": {
+   "sin foto": 4
+  },
+  "pagina es.made-in-china.com": {
+   "200": 1,
+   "404": 1
+  },
+  "foto en es.made-in-china.com": {
+   "sin foto": 1
   }
  },
- "con_foto": 525,
+ "con_foto": 530,
  "aprobados_sin_foto": 280
 }
