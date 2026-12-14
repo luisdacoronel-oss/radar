@@ -1,59 +1,51 @@
 {
- "fecha": "2026-12-14T00:01:06.165Z",
+ "fecha": "2026-12-14T14:10:31.518Z",
  "fuentes": {
   "pagina articulo.mercadolibre.com.ar": {
-   "200": 170,
+   "200": 146,
    "404": 3
   },
   "foto en articulo.mercadolibre.com.ar": {
-   "sin foto": 170
+   "sin foto": 146
   },
   "api mercadolibre": {
-   "401": 243,
-   "403": 243
+   "401": 210,
+   "403": 210
   },
   "lector jina": {
-   "200": 24,
-   "error": 1
+   "200": 25
   },
   "pagina alibaba.com": {
-   "200": 119
+   "200": 86
   },
   "foto en alibaba.com": {
-   "sin foto": 119
+   "sin foto": 86
   },
   "pagina detail.1688.com": {
-   "200": 38
+   "200": 32
   },
   "foto en detail.1688.com": {
-   "sin foto": 38
+   "sin foto": 32
   },
   "listado mercadolibre": {
-   "200": 105
+   "200": 97
   },
   "listado por jina": {
-   "200": 105
+   "200": 97
   },
   "pagina mercadolibre.com.ar": {
-   "200": 4,
-   "404": 1
+   "200": 6
   },
   "foto en mercadolibre.com.ar": {
-   "sin foto": 4
-  },
-  "pagina es.aliexpress.com": {
-   "200": 26
-  },
-  "foto en es.aliexpress.com": {
-   "sin foto": 26
+   "sin foto": 6
   },
   "imagenes duckduckgo": {
-   "200": 6,
-   "202": 261,
-   "403": 6
+   "200": 12,
+   "202": 208,
+   "403": 12
   },
   "imagenes bing": {
-   "200": 273
+   "200": 232
   },
   "pagina mestek.en.made-in-china.com": {
    "404": 1
@@ -64,28 +56,37 @@
   "pagina vicamtech.en.made-in-china.com": {
    "404": 1
   },
-  "pagina aliexpress.com": {
-   "200": 17
-  },
-  "foto en aliexpress.com": {
-   "sin foto": 17
-  },
   "pagina made-in-china.com": {
    "404": 3
   },
+  "pagina aliexpress.com": {
+   "200": 9
+  },
+  "foto en aliexpress.com": {
+   "sin foto": 9
+  },
+  "pagina es.aliexpress.com": {
+   "200": 18
+  },
+  "foto en es.aliexpress.com": {
+   "sin foto": 18
+  },
   "pagina amazon.com": {
-   "404": 4
+   "404": 5
   },
   "pagina globalsources.com": {
-   "429": 1
+   "429": 2
   },
-  "pagina spanish.alibaba.com": {
+  "pagina aliexpress.us": {
    "200": 1
   },
-  "foto en spanish.alibaba.com": {
+  "foto en aliexpress.us": {
    "sin foto": 1
+  },
+  "pagina maxiconsumo.com": {
+   "404": 2
   }
  },
- "con_foto": 535,
- "aprobados_sin_foto": 292
+ "con_foto": 536,
+ "aprobados_sin_foto": 295
 }
