@@ -1,51 +1,53 @@
 {
- "fecha": "2026-12-16T05:32:42.807Z",
+ "fecha": "2026-12-16T16:48:09.407Z",
  "fuentes": {
   "pagina articulo.mercadolibre.com.ar": {
-   "200": 143,
+   "200": 149,
    "404": 3
   },
   "foto en articulo.mercadolibre.com.ar": {
-   "sin foto": 143
+   "sin foto": 149
   },
   "api mercadolibre": {
-   "401": 203,
-   "403": 203
+   "401": 210,
+   "403": 210
   },
   "lector jina": {
-   "200": 25
+   "200": 23,
+   "error": 2
   },
   "pagina alibaba.com": {
-   "200": 110
+   "200": 91
   },
   "foto en alibaba.com": {
-   "sin foto": 110
+   "sin foto": 91
   },
   "pagina detail.1688.com": {
-   "200": 31
+   "200": 33
   },
   "foto en detail.1688.com": {
-   "sin foto": 31
+   "sin foto": 33
   },
   "listado mercadolibre": {
-   "200": 90
+   "200": 97,
+   "error": 1
   },
   "listado por jina": {
-   "200": 90
+   "200": 98
   },
   "pagina mercadolibre.com.ar": {
-   "200": 3
+   "200": 1
   },
   "foto en mercadolibre.com.ar": {
-   "sin foto": 3
+   "sin foto": 1
   },
   "imagenes duckduckgo": {
-   "200": 8,
-   "202": 211,
-   "403": 6
+   "200": 12,
+   "202": 209,
+   "403": 8
   },
   "imagenes bing": {
-   "200": 223
+   "200": 229
   },
   "pagina mestek.en.made-in-china.com": {
    "404": 1
@@ -57,31 +59,33 @@
    "404": 1
   },
   "pagina made-in-china.com": {
-   "404": 3
+   "404": 6
   },
   "pagina aliexpress.com": {
-   "200": 11
+   "200": 9
   },
   "foto en aliexpress.com": {
-   "sin foto": 11
+   "sin foto": 9
   },
   "pagina es.aliexpress.com": {
-   "200": 17
+   "200": 16
   },
   "foto en es.aliexpress.com": {
-   "sin foto": 17
+   "sin foto": 16
   },
   "pagina amazon.com": {
-   "200": 1,
-   "404": 3
-  },
-  "foto en amazon.com": {
-   "sin foto": 1
+   "404": 5
   },
   "pagina globalsources.com": {
    "429": 1
+  },
+  "pagina distribuidorapop.com.ar": {
+   "404": 1
+  },
+  "pagina nuomeng.en.made-in-china.com": {
+   "404": 1
   }
  },
- "con_foto": 540,
- "aprobados_sin_foto": 302
+ "con_foto": 541,
+ "aprobados_sin_foto": 307
 }
