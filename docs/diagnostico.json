@@ -1,87 +1,96 @@
 {
- "fecha": "2026-12-17T10:35:14.940Z",
+ "fecha": "2026-12-17T17:08:23.238Z",
  "fuentes": {
   "pagina articulo.mercadolibre.com.ar": {
-   "200": 147,
+   "200": 150,
    "404": 3
   },
   "foto en articulo.mercadolibre.com.ar": {
-   "sin foto": 147
+   "sin foto": 150
   },
   "api mercadolibre": {
-   "401": 211,
-   "403": 211
+   "401": 214,
+   "403": 214
   },
   "lector jina": {
-   "401": 25
-  },
-  "imagenes duckduckgo": {
-   "200": 6,
-   "202": 243,
-   "403": 6
-  },
-  "imagenes bing": {
-   "200": 255
+   "200": 24,
+   "error": 1
   },
   "pagina alibaba.com": {
-   "200": 97
+   "200": 88
   },
   "foto en alibaba.com": {
-   "sin foto": 97
+   "sin foto": 88
   },
   "pagina detail.1688.com": {
-   "200": 33
+   "200": 32
   },
   "foto en detail.1688.com": {
-   "sin foto": 33
+   "sin foto": 32
   },
   "listado mercadolibre": {
    "200": 97
   },
   "listado por jina": {
-   "401": 97
+   "200": 97
   },
   "pagina mercadolibre.com.ar": {
-   "200": 4,
-   "404": 1
+   "200": 4
   },
   "foto en mercadolibre.com.ar": {
    "sin foto": 4
   },
-  "pagina es.aliexpress.com": {
-   "200": 24
+  "imagenes duckduckgo": {
+   "200": 6,
+   "202": 225,
+   "403": 6
   },
-  "foto en es.aliexpress.com": {
-   "sin foto": 24
+  "imagenes bing": {
+   "200": 237
   },
   "pagina mestek.en.made-in-china.com": {
    "404": 1
   },
   "pagina mayoristaelectronica.com.ar": {
-   "200": 1
-  },
-  "pagina de otro producto": {
-   "1": 1
+   "404": 1
   },
   "pagina vicamtech.en.made-in-china.com": {
    "404": 1
   },
+  "pagina made-in-china.com": {
+   "404": 3
+  },
+  "pagina es.aliexpress.com": {
+   "200": 17
+  },
+  "foto en es.aliexpress.com": {
+   "sin foto": 17
+  },
   "pagina aliexpress.com": {
-   "200": 16
+   "200": 13
   },
   "foto en aliexpress.com": {
-   "sin foto": 16
-  },
-  "pagina made-in-china.com": {
-   "404": 4
+   "sin foto": 13
   },
   "pagina amazon.com": {
    "404": 4
   },
   "pagina globalsources.com": {
-   "429": 1
+   "429": 3
+  },
+  "pagina farmacity.com": {
+   "404": 1
+  },
+  "pagina liliana.com.ar": {
+   "200": 1
+  },
+  "foto en liliana.com.ar": {
+   "sin foto": 1
+  },
+  "pagina electroimport.com.ar": {
+   "404": 1
   }
  },
  "con_foto": 541,
- "aprobados_sin_foto": 320
+ "aprobados_sin_foto": 324
 }
