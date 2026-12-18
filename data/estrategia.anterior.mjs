@@ -1,5 +1,5 @@
-// CAMBIOS: Incrementé la versión a 24, diversifiqué las categorías hacia instrumental de medición ambiental y agrícola, equipamiento para energía solar fotovoltaica y diagnóstico eléctrico liviano, y refiné los filtros de rentabilidad y peso.
-export const VERSION = 24;
+// CAMBIOS: Incrementé la versión a 25, incorporé nuevas categorías enfocadas en instrumental de medición industrial avanzado, sistemas de energía solar de respaldo y herramientas de diagnóstico especializado, y ajusté los parámetros de rentabilidad y peso para optimizar la selección.
+export const VERSION = 25;
 
 export const categorias = [
   'instrumental de medición ambiental y calidad del aire, sonómetros digitales y anemómetros profesionales',
