@@ -23074,7 +23074,9 @@
    "bajo_m20",
    "fib_soporte"
   ],
-  "votos": {},
+  "votos": {
+   "groq": "COMPRAR"
+  },
   "evaluado": {}
  },
  {
@@ -23132,7 +23134,8 @@
    "fib_soporte"
   ],
   "votos": {
-   "gemini": "COMPRAR"
+   "gemini": "COMPRAR",
+   "groq": "COMPRAR"
   },
   "evaluado": {}
  },
@@ -23147,7 +23150,9 @@
    "tendencia_alcista",
    "sobre_m20"
   ],
-  "votos": {},
+  "votos": {
+   "groq": "COMPRAR"
+  },
   "evaluado": {}
  },
  {
@@ -23259,15 +23264,13 @@
   "fecha": "2026-12-19",
   "yahoo": "BTC-USD",
   "nombre": "Bitcoin",
-  "precio": 46995.1015625,
+  "precio": 47092.26953125,
   "tecnico": "ESPERAR",
   "senales": [
    "tendencia_bajista",
    "bajo_m20"
   ],
-  "votos": {
-   "gemini": "VENDER"
-  },
+  "votos": {},
   "evaluado": {}
  },
  {
@@ -23275,7 +23278,7 @@
   "fecha": "2026-12-19",
   "yahoo": "ETH-USD",
   "nombre": "Ethereum",
-  "precio": 1546.030029296875,
+  "precio": 1563.3800048828125,
   "tecnico": "ESPERAR",
   "senales": [
    "tendencia_bajista",
@@ -23289,7 +23292,7 @@
   "fecha": "2026-12-19",
   "yahoo": "SOL-USD",
   "nombre": "Solana",
-  "precio": 59.86000061035156,
+  "precio": 60.34000015258789,
   "tecnico": "ESPERAR",
   "senales": [
    "tendencia_bajista",
@@ -23303,7 +23306,7 @@
   "fecha": "2026-12-19",
   "yahoo": "BNB-USD",
   "nombre": "BNB",
-  "precio": 452.5,
+  "precio": 453.5899963378906,
   "tecnico": "ESPERAR",
   "senales": [
    "tendencia_bajista",
@@ -23317,7 +23320,7 @@
   "fecha": "2026-12-19",
   "yahoo": "XRP-USD",
   "nombre": "XRP",
-  "precio": 0.789900004863739,
+  "precio": 0.7935000061988831,
   "tecnico": "ESPERAR",
   "senales": [
    "tendencia_bajista",
@@ -23331,7 +23334,7 @@
   "fecha": "2026-12-19",
   "yahoo": "ADA-USD",
   "nombre": "Cardano",
-  "precio": 0.133310005068779,
+  "precio": 0.1339700073003769,
   "tecnico": "ESPERAR",
   "senales": [
    "tendencia_bajista",
@@ -23380,9 +23383,7 @@
    "sobre_m20",
    "fib_soporte"
   ],
-  "votos": {
-   "gemini": "COMPRAR"
-  },
+  "votos": {},
   "evaluado": {}
  },
  {
