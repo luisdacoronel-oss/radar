@@ -1,82 +1,63 @@
 {
- "fecha": "2026-12-19T01:23:58.584Z",
+ "fecha": "2026-12-19T07:00:32.309Z",
  "fuentes": {
   "pagina articulo.mercadolibre.com.ar": {
-   "200": 179,
+   "200": 147,
    "404": 3
   },
   "foto en articulo.mercadolibre.com.ar": {
-   "sin foto": 179
+   "sin foto": 147
   },
   "api mercadolibre": {
-   "401": 247,
-   "403": 247
+   "401": 206,
+   "403": 206
   },
   "lector jina": {
-   "200": 23,
-   "422": 1,
-   "error": 1
-  },
-  "pagina detail.1688.com": {
-   "200": 32
-  },
-  "foto en detail.1688.com": {
-   "sin foto": 32
+   "200": 25
   },
   "pagina alibaba.com": {
-   "200": 93
+   "200": 82
   },
   "foto en alibaba.com": {
-   "sin foto": 93
+   "sin foto": 82
+  },
+  "pagina detail.1688.com": {
+   "200": 29
+  },
+  "foto en detail.1688.com": {
+   "sin foto": 29
   },
   "listado mercadolibre": {
-   "200": 95
+   "200": 92
   },
   "listado por jina": {
-   "200": 95
+   "200": 92
   },
-  "pagina dhgate.com": {
-   "403": 1
+  "pagina mercadolibre.com.ar": {
+   "200": 1
+  },
+  "foto en mercadolibre.com.ar": {
+   "sin foto": 1
   },
   "imagenes duckduckgo": {
    "200": 6,
-   "202": 248,
+   "202": 215,
    "403": 6
   },
   "imagenes bing": {
-   "200": 260
+   "200": 227
   },
-  "pagina globalsources.com": {
-   "429": 1
-  },
-  "pagina spanish.alibaba.com": {
-   "200": 1
-  },
-  "foto en spanish.alibaba.com": {
-   "sin foto": 1
-  },
-  "pagina es.aliexpress.com": {
-   "200": 7,
+  "pagina mestek.en.made-in-china.com": {
    "404": 1
   },
-  "foto en es.aliexpress.com": {
-   "sin foto": 7
-  },
-  "pagina sanhetools.en.made-in-china.com": {
+  "pagina mayoristaelectronica.com.ar": {
    "404": 1
   },
-  "pagina amazon.com": {
-   "404": 3
+  "pagina vicamtech.en.made-in-china.com": {
+   "404": 1
   },
   "pagina made-in-china.com": {
-   "404": 5
-  },
-  "pagina maxiconsumo.com": {
-   "404": 1
-  },
-  "pagina mercadolibre.com.ar": {
-   "200": 2,
-   "404": 1
+   "404": 3
   },
   "pagina aliexpress.com": {
    "200": 12
@@ -84,17 +65,17 @@
   "foto en aliexpress.com": {
    "sin foto": 12
   },
-  "pagina sinoage.en.made-in-china.com": {
-   "404": 1
+  "pagina es.aliexpress.com": {
+   "200": 16
   },
-  "pagina unitweld.en.made-in-china.com": {
-   "404": 1
+  "foto en es.aliexpress.com": {
+   "sin foto": 16
   },
-  "pagina visbella.en.made-in-china.com": {
-   "404": 1
+  "pagina amazon.com": {
+   "404": 4
   },
-  "foto en mercadolibre.com.ar": {
-   "sin foto": 1
+  "pagina globalsources.com": {
+   "429": 2
   }
  },
  "con_foto": 544,
