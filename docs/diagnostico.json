@@ -1,105 +1,77 @@
 {
- "fecha": "2026-12-19T20:45:22.365Z",
+ "fecha": "2026-12-19T23:34:39.715Z",
  "fuentes": {
   "pagina articulo.mercadolibre.com.ar": {
-   "200": 151,
-   "404": 3
+   "200": 180
   },
   "foto en articulo.mercadolibre.com.ar": {
-   "sin foto": 151
+   "sin foto": 180
   },
   "api mercadolibre": {
-   "401": 213,
-   "403": 213
+   "401": 247,
+   "403": 247
   },
   "lector jina": {
-   "200": 23,
-   "error": 2
+   "200": 24,
+   "422": 1
   },
   "pagina alibaba.com": {
-   "200": 90
+   "200": 81
   },
   "foto en alibaba.com": {
-   "sin foto": 90
+   "sin foto": 81
   },
   "pagina detail.1688.com": {
-   "200": 30
+   "200": 41
   },
   "foto en detail.1688.com": {
-   "sin foto": 30
+   "sin foto": 41
   },
   "listado mercadolibre": {
-   "200": 103
+   "200": 76
   },
   "listado por jina": {
-   "200": 103
-  },
-  "pagina mercadolibre.com.ar": {
-   "200": 1
-  },
-  "foto en mercadolibre.com.ar": {
-   "sin foto": 1
+   "200": 76
   },
   "imagenes duckduckgo": {
    "200": 6,
-   "202": 223,
+   "202": 240,
    "403": 6
   },
   "imagenes bing": {
-   "200": 235
-  },
-  "pagina mestek.en.made-in-china.com": {
-   "404": 1
-  },
-  "pagina mayoristaelectronica.com.ar": {
-   "404": 1
-  },
-  "pagina vicamtech.en.made-in-china.com": {
-   "404": 1
-  },
-  "pagina made-in-china.com": {
-   "404": 3
-  },
-  "pagina aliexpress.com": {
-   "200": 11
-  },
-  "foto en aliexpress.com": {
-   "sin foto": 11
-  },
-  "pagina es.aliexpress.com": {
-   "200": 17
-  },
-  "foto en es.aliexpress.com": {
-   "sin foto": 17
-  },
-  "pagina amazon.com": {
-   "404": 11
+   "200": 252
   },
   "pagina globalsources.com": {
    "429": 1
   },
-  "pagina ebay.com": {
-   "403": 3
-  },
-  "pagina maxiconsumo.com": {
-   "404": 2
-  },
-  "pagina molinos.com.ar": {
+  "pagina spanish.alibaba.com": {
    "200": 1
   },
-  "foto en molinos.com.ar": {
-   "encontrada": 1
+  "foto en spanish.alibaba.com": {
+   "sin foto": 1
   },
-  "pagina vital.com.ar": {
+  "pagina made-in-china.com": {
+   "404": 3
+  },
+  "pagina es.aliexpress.com": {
+   "200": 9
+  },
+  "foto en es.aliexpress.com": {
+   "sin foto": 9
+  },
+  "pagina aliexpress.com": {
+   "200": 4
+  },
+  "foto en aliexpress.com": {
+   "sin foto": 4
+  },
+  "pagina nexastech.en.made-in-china.com": {
    "404": 1
   },
-  "pagina spanish.alibaba.com": {
-   "200": 5
-  },
-  "foto en spanish.alibaba.com": {
-   "sin foto": 5
+  "pagina hsmachinery.en.made-in-china.com": {
+   "404": 1
   }
  },
  "con_foto": 545,
- "aprobados_sin_foto": 350
+ "aprobados_sin_foto": 353
 }
