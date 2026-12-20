@@ -23468,7 +23468,7 @@
    "sobre_m20"
   ],
   "votos": {
-   "gemini": "COMPRAR"
+   "gemini": "ESPERAR"
   },
   "evaluado": {}
  },
@@ -23513,7 +23513,9 @@
    "tendencia_bajista",
    "sobre_m20"
   ],
-  "votos": {},
+  "votos": {
+   "groq": "COMPRAR"
+  },
   "evaluado": {}
  },
  {
@@ -23603,7 +23605,9 @@
    "sobre_m20",
    "fib_resistencia"
   ],
-  "votos": {},
+  "votos": {
+   "groq": "COMPRAR"
+  },
   "evaluado": {}
  },
  {
@@ -23703,7 +23707,9 @@
    "sobre_m20",
    "fib_soporte"
   ],
-  "votos": {},
+  "votos": {
+   "gemini": "COMPRAR"
+  },
   "evaluado": {}
  },
  {
@@ -23829,7 +23835,7 @@
   "fecha": "2026-12-20",
   "yahoo": "BTC-USD",
   "nombre": "Bitcoin",
-  "precio": 46065.94140625,
+  "precio": 46840.87109375,
   "tecnico": "ESPERAR",
   "senales": [
    "tendencia_bajista",
@@ -23845,7 +23851,7 @@
   "fecha": "2026-12-20",
   "yahoo": "ETH-USD",
   "nombre": "Ethereum",
-  "precio": 1522.800048828125,
+  "precio": 1551.75,
   "tecnico": "ESPERAR",
   "senales": [
    "tendencia_bajista",
@@ -23859,11 +23865,11 @@
   "fecha": "2026-12-20",
   "yahoo": "SOL-USD",
   "nombre": "Solana",
-  "precio": 59.779998779296875,
+  "precio": 60.369998931884766,
   "tecnico": "ESPERAR",
   "senales": [
    "tendencia_bajista",
-   "bajo_m20"
+   "sobre_m20"
   ],
   "votos": {},
   "evaluado": {}
@@ -23873,7 +23879,7 @@
   "fecha": "2026-12-20",
   "yahoo": "BNB-USD",
   "nombre": "BNB",
-  "precio": 446.3800048828125,
+  "precio": 452.82000732421875,
   "tecnico": "ESPERAR",
   "senales": [
    "tendencia_bajista",
@@ -23887,7 +23893,7 @@
   "fecha": "2026-12-20",
   "yahoo": "XRP-USD",
   "nombre": "XRP",
-  "precio": 0.7785999774932861,
+  "precio": 0.7885000109672546,
   "tecnico": "ESPERAR",
   "senales": [
    "tendencia_bajista",
@@ -23901,7 +23907,7 @@
   "fecha": "2026-12-20",
   "yahoo": "ADA-USD",
   "nombre": "Cardano",
-  "precio": 0.13196000456809998,
+  "precio": 0.133760005235672,
   "tecnico": "ESPERAR",
   "senales": [
    "tendencia_bajista",
@@ -23950,7 +23956,9 @@
    "sobre_m20",
    "fib_soporte"
   ],
-  "votos": {},
+  "votos": {
+   "gemini": "COMPRAR"
+  },
   "evaluado": {}
  },
  {
