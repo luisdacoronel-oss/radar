@@ -23468,7 +23468,7 @@
    "sobre_m20"
   ],
   "votos": {
-   "gemini": "VENDER"
+   "gemini": "COMPRAR"
   },
   "evaluado": {}
  },
@@ -23484,9 +23484,7 @@
    "sobre_m20",
    "fib_resistencia"
   ],
-  "votos": {
-   "gemini": "ESPERAR"
-  },
+  "votos": {},
   "evaluado": {}
  },
  {
@@ -23561,9 +23559,7 @@
    "tendencia_bajista",
    "sobre_m20"
   ],
-  "votos": {
-   "groq": "COMPRAR"
-  },
+  "votos": {},
   "evaluado": {}
  },
  {
@@ -23607,9 +23603,7 @@
    "sobre_m20",
    "fib_resistencia"
   ],
-  "votos": {
-   "groq": "COMPRAR"
-  },
+  "votos": {},
   "evaluado": {}
  },
  {
@@ -23652,10 +23646,7 @@
    "bajo_m20",
    "fib_soporte"
   ],
-  "votos": {
-   "gemini": "ESPERAR",
-   "groq": "COMPRAR"
-  },
+  "votos": {},
   "evaluado": {}
  },
  {
@@ -23712,9 +23703,7 @@
    "sobre_m20",
    "fib_soporte"
   ],
-  "votos": {
-   "gemini": "COMPRAR"
-  },
+  "votos": {},
   "evaluado": {}
  },
  {
@@ -23840,15 +23829,14 @@
   "fecha": "2026-12-20",
   "yahoo": "BTC-USD",
   "nombre": "Bitcoin",
-  "precio": 46546.078125,
+  "precio": 46065.94140625,
   "tecnico": "ESPERAR",
   "senales": [
    "tendencia_bajista",
    "bajo_m20"
   ],
   "votos": {
-   "gemini": "ESPERAR",
-   "groq": "VENDER"
+   "gemini": "ESPERAR"
   },
   "evaluado": {}
  },
@@ -23857,7 +23845,7 @@
   "fecha": "2026-12-20",
   "yahoo": "ETH-USD",
   "nombre": "Ethereum",
-  "precio": 1551.0400390625,
+  "precio": 1522.800048828125,
   "tecnico": "ESPERAR",
   "senales": [
    "tendencia_bajista",
@@ -23871,7 +23859,7 @@
   "fecha": "2026-12-20",
   "yahoo": "SOL-USD",
   "nombre": "Solana",
-  "precio": 59.709999084472656,
+  "precio": 59.779998779296875,
   "tecnico": "ESPERAR",
   "senales": [
    "tendencia_bajista",
@@ -23885,7 +23873,7 @@
   "fecha": "2026-12-20",
   "yahoo": "BNB-USD",
   "nombre": "BNB",
-  "precio": 450.8699951171875,
+  "precio": 446.3800048828125,
   "tecnico": "ESPERAR",
   "senales": [
    "tendencia_bajista",
@@ -23899,7 +23887,7 @@
   "fecha": "2026-12-20",
   "yahoo": "XRP-USD",
   "nombre": "XRP",
-  "precio": 0.7821999788284302,
+  "precio": 0.7785999774932861,
   "tecnico": "ESPERAR",
   "senales": [
    "tendencia_bajista",
@@ -23913,7 +23901,7 @@
   "fecha": "2026-12-20",
   "yahoo": "ADA-USD",
   "nombre": "Cardano",
-  "precio": 0.1321599930524826,
+  "precio": 0.13196000456809998,
   "tecnico": "ESPERAR",
   "senales": [
    "tendencia_bajista",
@@ -23962,9 +23950,7 @@
    "sobre_m20",
    "fib_soporte"
   ],
-  "votos": {
-   "gemini": "COMPRAR"
-  },
+  "votos": {},
   "evaluado": {}
  },
  {
