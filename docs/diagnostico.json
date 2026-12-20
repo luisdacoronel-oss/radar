@@ -1,45 +1,49 @@
 {
- "fecha": "2026-12-19T23:34:39.715Z",
+ "fecha": "2026-12-20T02:28:39.684Z",
  "fuentes": {
   "pagina articulo.mercadolibre.com.ar": {
-   "200": 180
+   "200": 231,
+   "404": 5
   },
   "foto en articulo.mercadolibre.com.ar": {
-   "sin foto": 180
+   "sin foto": 231
   },
   "api mercadolibre": {
-   "401": 247,
-   "403": 247
+   "401": 316,
+   "403": 316
   },
   "lector jina": {
    "200": 24,
    "422": 1
   },
   "pagina alibaba.com": {
-   "200": 81
+   "200": 109
   },
   "foto en alibaba.com": {
-   "sin foto": 81
+   "sin foto": 109
   },
   "pagina detail.1688.com": {
-   "200": 41
+   "200": 31
   },
   "foto en detail.1688.com": {
-   "sin foto": 41
+   "sin foto": 31
   },
   "listado mercadolibre": {
-   "200": 76
+   "200": 110
   },
   "listado por jina": {
-   "200": 76
+   "200": 110
+  },
+  "pagina dhgate.com": {
+   "403": 1
   },
   "imagenes duckduckgo": {
    "200": 6,
-   "202": 240,
+   "202": 324,
    "403": 6
   },
   "imagenes bing": {
-   "200": 252
+   "200": 336
   },
   "pagina globalsources.com": {
    "429": 1
@@ -50,28 +54,46 @@
   "foto en spanish.alibaba.com": {
    "sin foto": 1
   },
-  "pagina made-in-china.com": {
-   "404": 3
+  "pagina sanhetools.en.made-in-china.com": {
+   "404": 1
   },
   "pagina es.aliexpress.com": {
-   "200": 9
+   "200": 14
   },
   "foto en es.aliexpress.com": {
-   "sin foto": 9
+   "sin foto": 14
+  },
+  "pagina amazon.com": {
+   "404": 3
+  },
+  "pagina made-in-china.com": {
+   "404": 5
+  },
+  "pagina maxiconsumo.com": {
+   "404": 1
+  },
+  "pagina mercadolibre.com.ar": {
+   "200": 3
   },
   "pagina aliexpress.com": {
-   "200": 4
+   "200": 12
   },
   "foto en aliexpress.com": {
-   "sin foto": 4
+   "sin foto": 12
   },
-  "pagina nexastech.en.made-in-china.com": {
+  "pagina sinoage.en.made-in-china.com": {
    "404": 1
   },
-  "pagina hsmachinery.en.made-in-china.com": {
+  "pagina unitweld.en.made-in-china.com": {
    "404": 1
+  },
+  "pagina visbella.en.made-in-china.com": {
+   "404": 1
+  },
+  "foto en mercadolibre.com.ar": {
+   "sin foto": 2
   }
  },
  "con_foto": 545,
- "aprobados_sin_foto": 353
+ "aprobados_sin_foto": 354
 }
