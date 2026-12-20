@@ -23484,7 +23484,9 @@
    "sobre_m20",
    "fib_resistencia"
   ],
-  "votos": {},
+  "votos": {
+   "gemini": "ESPERAR"
+  },
   "evaluado": {}
  },
  {
@@ -23499,7 +23501,9 @@
    "sobre_m20",
    "fib_resistencia"
   ],
-  "votos": {},
+  "votos": {
+   "gemini": "ESPERAR"
+  },
   "evaluado": {}
  },
  {
@@ -23513,9 +23517,7 @@
    "tendencia_bajista",
    "sobre_m20"
   ],
-  "votos": {
-   "groq": "COMPRAR"
-  },
+  "votos": {},
   "evaluado": {}
  },
  {
@@ -23606,7 +23608,7 @@
    "fib_resistencia"
   ],
   "votos": {
-   "groq": "COMPRAR"
+   "gemini": "VENDER"
   },
   "evaluado": {}
  },
@@ -23650,7 +23652,9 @@
    "bajo_m20",
    "fib_soporte"
   ],
-  "votos": {},
+  "votos": {
+   "gemini": "COMPRAR"
+  },
   "evaluado": {}
  },
  {
@@ -23835,7 +23839,7 @@
   "fecha": "2026-12-20",
   "yahoo": "BTC-USD",
   "nombre": "Bitcoin",
-  "precio": 46840.87109375,
+  "precio": 45992.328125,
   "tecnico": "ESPERAR",
   "senales": [
    "tendencia_bajista",
@@ -23851,7 +23855,7 @@
   "fecha": "2026-12-20",
   "yahoo": "ETH-USD",
   "nombre": "Ethereum",
-  "precio": 1551.75,
+  "precio": 1521.93994140625,
   "tecnico": "ESPERAR",
   "senales": [
    "tendencia_bajista",
@@ -23865,11 +23869,11 @@
   "fecha": "2026-12-20",
   "yahoo": "SOL-USD",
   "nombre": "Solana",
-  "precio": 60.369998931884766,
+  "precio": 58.68000030517578,
   "tecnico": "ESPERAR",
   "senales": [
    "tendencia_bajista",
-   "sobre_m20"
+   "bajo_m20"
   ],
   "votos": {},
   "evaluado": {}
@@ -23879,7 +23883,7 @@
   "fecha": "2026-12-20",
   "yahoo": "BNB-USD",
   "nombre": "BNB",
-  "precio": 452.82000732421875,
+  "precio": 446.69000244140625,
   "tecnico": "ESPERAR",
   "senales": [
    "tendencia_bajista",
@@ -23893,7 +23897,7 @@
   "fecha": "2026-12-20",
   "yahoo": "XRP-USD",
   "nombre": "XRP",
-  "precio": 0.7885000109672546,
+  "precio": 0.7712000012397766,
   "tecnico": "ESPERAR",
   "senales": [
    "tendencia_bajista",
@@ -23907,7 +23911,7 @@
   "fecha": "2026-12-20",
   "yahoo": "ADA-USD",
   "nombre": "Cardano",
-  "precio": 0.133760005235672,
+  "precio": 0.13087999820709229,
   "tecnico": "ESPERAR",
   "senales": [
    "tendencia_bajista",
