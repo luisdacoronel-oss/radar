@@ -23992,5 +23992,535 @@
   ],
   "votos": {},
   "evaluado": {}
+ },
+ {
+  "id": "2026-12-21|GGAL.BA",
+  "fecha": "2026-12-21",
+  "yahoo": "GGAL.BA",
+  "nombre": "Grupo Galicia",
+  "precio": 5590,
+  "tecnico": "ESPERAR",
+  "senales": [
+   "tendencia_bajista",
+   "sobre_m20"
+  ],
+  "votos": {
+   "gemini": "ESPERAR"
+  },
+  "evaluado": {}
+ },
+ {
+  "id": "2026-12-21|YPFD.BA",
+  "fecha": "2026-12-21",
+  "yahoo": "YPFD.BA",
+  "nombre": "YPF",
+  "precio": 6330,
+  "tecnico": "ESPERAR",
+  "senales": [
+   "tendencia_bajista",
+   "sobre_m20",
+   "fib_resistencia"
+  ],
+  "votos": {},
+  "evaluado": {}
+ },
+ {
+  "id": "2026-12-21|PAMP.BA",
+  "fecha": "2026-12-21",
+  "yahoo": "PAMP.BA",
+  "nombre": "Pampa Energía",
+  "precio": 4912.5,
+  "tecnico": "ESPERAR",
+  "senales": [
+   "tendencia_bajista",
+   "sobre_m20",
+   "fib_resistencia"
+  ],
+  "votos": {},
+  "evaluado": {}
+ },
+ {
+  "id": "2026-12-21|BMA.BA",
+  "fecha": "2026-12-21",
+  "yahoo": "BMA.BA",
+  "nombre": "Banco Macro",
+  "precio": 10650,
+  "tecnico": "ESPERAR",
+  "senales": [
+   "tendencia_bajista",
+   "sobre_m20"
+  ],
+  "votos": {},
+  "evaluado": {}
+ },
+ {
+  "id": "2026-12-21|TXAR.BA",
+  "fecha": "2026-12-21",
+  "yahoo": "TXAR.BA",
+  "nombre": "Ternium Argentina",
+  "precio": 691,
+  "tecnico": "ESPERAR",
+  "senales": [
+   "tendencia_alcista",
+   "bajo_m20",
+   "fib_soporte"
+  ],
+  "votos": {
+   "gemini": "COMPRAR",
+   "groq": "ESPERAR"
+  },
+  "evaluado": {}
+ },
+ {
+  "id": "2026-12-21|CEPU.BA",
+  "fecha": "2026-12-21",
+  "yahoo": "CEPU.BA",
+  "nombre": "Central Puerto",
+  "precio": 2047,
+  "tecnico": "ESPERAR",
+  "senales": [
+   "tendencia_bajista",
+   "sobre_m20",
+   "fib_resistencia"
+  ],
+  "votos": {},
+  "evaluado": {}
+ },
+ {
+  "id": "2026-12-21|TGSU2.BA",
+  "fecha": "2026-12-21",
+  "yahoo": "TGSU2.BA",
+  "nombre": "TGS",
+  "precio": 8150,
+  "tecnico": "ESPERAR",
+  "senales": [
+   "tendencia_bajista",
+   "sobre_m20"
+  ],
+  "votos": {},
+  "evaluado": {}
+ },
+ {
+  "id": "2026-12-21|ALUA.BA",
+  "fecha": "2026-12-21",
+  "yahoo": "ALUA.BA",
+  "nombre": "Aluar",
+  "precio": 908,
+  "tecnico": "ESPERAR",
+  "senales": [
+   "tendencia_bajista",
+   "sobre_m20",
+   "fib_resistencia"
+  ],
+  "votos": {},
+  "evaluado": {}
+ },
+ {
+  "id": "2026-12-21|BBAR.BA",
+  "fecha": "2026-12-21",
+  "yahoo": "BBAR.BA",
+  "nombre": "BBVA Argentina",
+  "precio": 5760,
+  "tecnico": "ESPERAR",
+  "senales": [
+   "tendencia_bajista",
+   "sobre_m20"
+  ],
+  "votos": {},
+  "evaluado": {}
+ },
+ {
+  "id": "2026-12-21|LOMA.BA",
+  "fecha": "2026-12-21",
+  "yahoo": "LOMA.BA",
+  "nombre": "Loma Negra",
+  "precio": 3392.5,
+  "tecnico": "ESPERAR",
+  "senales": [
+   "tendencia_bajista",
+   "sobre_m20",
+   "fib_resistencia"
+  ],
+  "votos": {},
+  "evaluado": {}
+ },
+ {
+  "id": "2026-12-21|VIST",
+  "fecha": "2026-12-21",
+  "yahoo": "VIST",
+  "nombre": "Vista Energy",
+  "precio": 50.380001068115234,
+  "tecnico": "ESPERAR",
+  "senales": [
+   "tendencia_bajista",
+   "bajo_m20"
+  ],
+  "votos": {},
+  "evaluado": {}
+ },
+ {
+  "id": "2026-12-21|MELI",
+  "fecha": "2026-12-21",
+  "yahoo": "MELI",
+  "nombre": "Mercado Libre",
+  "precio": 1456.6400146484375,
+  "tecnico": "ESPERAR",
+  "senales": [
+   "tendencia_bajista",
+   "bajo_m20"
+  ],
+  "votos": {},
+  "evaluado": {}
+ },
+ {
+  "id": "2026-12-21|AAPL",
+  "fecha": "2026-12-21",
+  "yahoo": "AAPL",
+  "nombre": "Apple",
+  "precio": 337.760009765625,
+  "tecnico": "ESPERAR",
+  "senales": [
+   "tendencia_alcista",
+   "bajo_m20",
+   "fib_soporte"
+  ],
+  "votos": {
+   "groq": "COMPRAR"
+  },
+  "evaluado": {}
+ },
+ {
+  "id": "2026-12-21|MSFT",
+  "fecha": "2026-12-21",
+  "yahoo": "MSFT",
+  "nombre": "Microsoft",
+  "precio": 452.1499938964844,
+  "tecnico": "ESPERAR",
+  "senales": [
+   "tendencia_alcista",
+   "bajo_m20"
+  ],
+  "votos": {},
+  "evaluado": {}
+ },
+ {
+  "id": "2026-12-21|NVDA",
+  "fecha": "2026-12-21",
+  "yahoo": "NVDA",
+  "nombre": "Nvidia",
+  "precio": 141.22000122070312,
+  "tecnico": "ESPERAR",
+  "senales": [
+   "tendencia_bajista",
+   "sobre_m20"
+  ],
+  "votos": {},
+  "evaluado": {}
+ },
+ {
+  "id": "2026-12-21|GOOGL",
+  "fecha": "2026-12-21",
+  "yahoo": "GOOGL",
+  "nombre": "Alphabet (Google)",
+  "precio": 282.489990234375,
+  "tecnico": "ESPERAR",
+  "senales": [
+   "tendencia_bajista",
+   "sobre_m20"
+  ],
+  "votos": {},
+  "evaluado": {}
+ },
+ {
+  "id": "2026-12-21|AMZN",
+  "fecha": "2026-12-21",
+  "yahoo": "AMZN",
+  "nombre": "Amazon",
+  "precio": 264.3800048828125,
+  "tecnico": "ESPERAR",
+  "senales": [
+   "tendencia_alcista",
+   "sobre_m20",
+   "fib_soporte"
+  ],
+  "votos": {
+   "groq": "COMPRAR"
+  },
+  "evaluado": {}
+ },
+ {
+  "id": "2026-12-21|TSLA",
+  "fecha": "2026-12-21",
+  "yahoo": "TSLA",
+  "nombre": "Tesla",
+  "precio": 393.3299865722656,
+  "tecnico": "ESPERAR",
+  "senales": [
+   "tendencia_alcista",
+   "sobre_m20"
+  ],
+  "votos": {},
+  "evaluado": {}
+ },
+ {
+  "id": "2026-12-21|KO",
+  "fecha": "2026-12-21",
+  "yahoo": "KO",
+  "nombre": "Coca-Cola",
+  "precio": 93.37999725341797,
+  "tecnico": "ESPERAR",
+  "senales": [
+   "tendencia_alcista",
+   "bajo_m20",
+   "fib_soporte"
+  ],
+  "votos": {},
+  "evaluado": {}
+ },
+ {
+  "id": "2026-12-21|ARGT",
+  "fecha": "2026-12-21",
+  "yahoo": "ARGT",
+  "nombre": "Argentina (ETF ARGT)",
+  "precio": 72.04000091552734,
+  "tecnico": "ESPERAR",
+  "senales": [
+   "tendencia_bajista",
+   "sobre_m20",
+   "fib_resistencia"
+  ],
+  "votos": {},
+  "evaluado": {}
+ },
+ {
+  "id": "2026-12-21|SPY",
+  "fecha": "2026-12-21",
+  "yahoo": "SPY",
+  "nombre": "S&P 500 (SPY)",
+  "precio": 727.3900146484375,
+  "tecnico": "ESPERAR",
+  "senales": [
+   "tendencia_alcista",
+   "sobre_m20",
+   "fib_resistencia"
+  ],
+  "votos": {},
+  "evaluado": {}
+ },
+ {
+  "id": "2026-12-21|QQQ",
+  "fecha": "2026-12-21",
+  "yahoo": "QQQ",
+  "nombre": "Nasdaq 100 (QQQ)",
+  "precio": 677.9000244140625,
+  "tecnico": "VENDER",
+  "senales": [
+   "cruce_muerte",
+   "sobre_m20",
+   "fib_resistencia"
+  ],
+  "votos": {},
+  "evaluado": {}
+ },
+ {
+  "id": "2026-12-21|DIA",
+  "fecha": "2026-12-21",
+  "yahoo": "DIA",
+  "nombre": "Dow Jones (DIA)",
+  "precio": 495.3399963378906,
+  "tecnico": "ESPERAR",
+  "senales": [
+   "tendencia_alcista",
+   "bajo_m20",
+   "fib_resistencia"
+  ],
+  "votos": {},
+  "evaluado": {}
+ },
+ {
+  "id": "2026-12-21|EWZ",
+  "fecha": "2026-12-21",
+  "yahoo": "EWZ",
+  "nombre": "Brasil (EWZ)",
+  "precio": 29.68000030517578,
+  "tecnico": "ESPERAR",
+  "senales": [
+   "tendencia_bajista",
+   "bajo_m20"
+  ],
+  "votos": {},
+  "evaluado": {}
+ },
+ {
+  "id": "2026-12-21|EEM",
+  "fecha": "2026-12-21",
+  "yahoo": "EEM",
+  "nombre": "Emergentes (EEM)",
+  "precio": 57.04999923706055,
+  "tecnico": "VENDER",
+  "senales": [
+   "tendencia_bajista",
+   "bajo_m20",
+   "fib_resistencia"
+  ],
+  "votos": {},
+  "evaluado": {}
+ },
+ {
+  "id": "2026-12-21|BTC-USD",
+  "fecha": "2026-12-21",
+  "yahoo": "BTC-USD",
+  "nombre": "Bitcoin",
+  "precio": 45898.23046875,
+  "tecnico": "ESPERAR",
+  "senales": [
+   "tendencia_bajista",
+   "bajo_m20"
+  ],
+  "votos": {
+   "gemini": "VENDER"
+  },
+  "evaluado": {}
+ },
+ {
+  "id": "2026-12-21|ETH-USD",
+  "fecha": "2026-12-21",
+  "yahoo": "ETH-USD",
+  "nombre": "Ethereum",
+  "precio": 1516.0799560546875,
+  "tecnico": "ESPERAR",
+  "senales": [
+   "tendencia_bajista",
+   "sobre_m20"
+  ],
+  "votos": {},
+  "evaluado": {}
+ },
+ {
+  "id": "2026-12-21|SOL-USD",
+  "fecha": "2026-12-21",
+  "yahoo": "SOL-USD",
+  "nombre": "Solana",
+  "precio": 58.79999923706055,
+  "tecnico": "ESPERAR",
+  "senales": [
+   "tendencia_bajista",
+   "bajo_m20"
+  ],
+  "votos": {},
+  "evaluado": {}
+ },
+ {
+  "id": "2026-12-21|BNB-USD",
+  "fecha": "2026-12-21",
+  "yahoo": "BNB-USD",
+  "nombre": "BNB",
+  "precio": 447.0799865722656,
+  "tecnico": "ESPERAR",
+  "senales": [
+   "tendencia_bajista",
+   "bajo_m20"
+  ],
+  "votos": {},
+  "evaluado": {}
+ },
+ {
+  "id": "2026-12-21|XRP-USD",
+  "fecha": "2026-12-21",
+  "yahoo": "XRP-USD",
+  "nombre": "XRP",
+  "precio": 0.7684999704360962,
+  "tecnico": "ESPERAR",
+  "senales": [
+   "tendencia_bajista",
+   "bajo_m20"
+  ],
+  "votos": {},
+  "evaluado": {}
+ },
+ {
+  "id": "2026-12-21|ADA-USD",
+  "fecha": "2026-12-21",
+  "yahoo": "ADA-USD",
+  "nombre": "Cardano",
+  "precio": 0.130840003490448,
+  "tecnico": "ESPERAR",
+  "senales": [
+   "tendencia_bajista",
+   "sobre_m20"
+  ],
+  "votos": {},
+  "evaluado": {}
+ },
+ {
+  "id": "2026-12-21|GLD",
+  "fecha": "2026-12-21",
+  "yahoo": "GLD",
+  "nombre": "Oro (GLD)",
+  "precio": 333.989990234375,
+  "tecnico": "ESPERAR",
+  "senales": [
+   "tendencia_bajista",
+   "bajo_m20"
+  ],
+  "votos": {},
+  "evaluado": {}
+ },
+ {
+  "id": "2026-12-21|SLV",
+  "fecha": "2026-12-21",
+  "yahoo": "SLV",
+  "nombre": "Plata (SLV)",
+  "precio": 38.5099983215332,
+  "tecnico": "ESPERAR",
+  "senales": [
+   "tendencia_bajista",
+   "bajo_m20"
+  ],
+  "votos": {},
+  "evaluado": {}
+ },
+ {
+  "id": "2026-12-21|USO",
+  "fecha": "2026-12-21",
+  "yahoo": "USO",
+  "nombre": "Petróleo (USO)",
+  "precio": 136.6199951171875,
+  "tecnico": "ESPERAR",
+  "senales": [
+   "tendencia_alcista",
+   "sobre_m20",
+   "fib_soporte"
+  ],
+  "votos": {},
+  "evaluado": {}
+ },
+ {
+  "id": "2026-12-21|CPER",
+  "fecha": "2026-12-21",
+  "yahoo": "CPER",
+  "nombre": "Cobre (CPER)",
+  "precio": 32.369998931884766,
+  "tecnico": "ESPERAR",
+  "senales": [
+   "tendencia_bajista",
+   "bajo_m20"
+  ],
+  "votos": {},
+  "evaluado": {}
+ },
+ {
+  "id": "2026-12-21|DBA",
+  "fecha": "2026-12-21",
+  "yahoo": "DBA",
+  "nombre": "Agro: soja, maíz, trigo (DBA)",
+  "precio": 26.239999771118164,
+  "tecnico": "ESPERAR",
+  "senales": [
+   "tendencia_bajista",
+   "bajo_m20"
+  ],
+  "votos": {},
+  "evaluado": {}
  }
 ]
