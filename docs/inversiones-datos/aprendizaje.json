@@ -1,50 +1,50 @@
 {
  "proveedores": {
   "gemini": {
-   "aciertos": 38,
-   "total": 152
+   "aciertos": 41,
+   "total": 169
   },
   "groq": {
-   "aciertos": 27,
-   "total": 126
+   "aciertos": 31,
+   "total": 140
   }
  },
  "senales": {
   "tendencia_alcista": {
-   "aciertos": 167,
-   "total": 568
+   "aciertos": 197,
+   "total": 611
   },
   "bajo_m20": {
-   "aciertos": 567,
-   "total": 1005
+   "aciertos": 584,
+   "total": 1093
   },
   "rsi_sobreventa": {
-   "aciertos": 146,
-   "total": 345
+   "aciertos": 162,
+   "total": 362
   },
   "fib_soporte": {
-   "aciertos": 41,
-   "total": 125
+   "aciertos": 51,
+   "total": 142
   },
   "tendencia_bajista": {
-   "aciertos": 264,
-   "total": 555
+   "aciertos": 275,
+   "total": 625
   },
   "cruce_muerte": {
    "aciertos": 60,
-   "total": 114
+   "total": 121
   },
   "sobre_m20": {
-   "aciertos": 74,
-   "total": 239
+   "aciertos": 99,
+   "total": 271
   },
   "rsi_sobrecompra": {
    "aciertos": 2,
    "total": 2
   },
   "fib_resistencia": {
-   "aciertos": 106,
-   "total": 175
+   "aciertos": 108,
+   "total": 200
   },
   "cruce_dorado": {
    "aciertos": 2,
@@ -52,8 +52,8 @@
   }
  },
  "tecnico": {
-  "aciertos": 460,
-  "total": 1244
+  "aciertos": 494,
+  "total": 1364
  },
- "actualizado": "2026-12-21T07:56:46.745Z"
+ "actualizado": "2026-12-21T17:57:22.369Z"
 }
