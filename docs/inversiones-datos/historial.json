@@ -13819,6 +13819,9 @@
   "evaluado": {
    "5": {
     "rendimiento": -0.13462622397320123
+   },
+   "20": {
+    "rendimiento": -0.11821765086682412
    }
   }
  },
@@ -13838,6 +13841,9 @@
   "evaluado": {
    "5": {
     "rendimiento": -0.13745795977505348
+   },
+   "20": {
+    "rendimiento": -0.06775435678754205
    }
   }
  },
@@ -13856,6 +13862,9 @@
   "evaluado": {
    "5": {
     "rendimiento": -0.15109775039608475
+   },
+   "20": {
+    "rendimiento": -0.1523891860315414
    }
   }
  },
@@ -13875,6 +13884,9 @@
   "evaluado": {
    "5": {
     "rendimiento": -0.15991974670410747
+   },
+   "20": {
+    "rendimiento": -0.1387614763181383
    }
   }
  },
@@ -13894,6 +13906,9 @@
   "evaluado": {
    "5": {
     "rendimiento": -0.09130787715677235
+   },
+   "20": {
+    "rendimiento": -0.10654507584988737
    }
   }
  },
@@ -13912,6 +13927,9 @@
   "evaluado": {
    "5": {
     "rendimiento": -0.09379858888382642
+   },
+   "20": {
+    "rendimiento": -0.1027687553025789
    }
   }
  },
@@ -23645,7 +23663,11 @@
   "votos": {
    "gemini": "ESPERAR"
   },
-  "evaluado": {}
+  "evaluado": {
+   "5": {
+    "rendimiento": 0.028780947501948262
+   }
+  }
  },
  {
   "id": "2026-12-18|ETH-USD",
@@ -23659,7 +23681,11 @@
    "sobre_m20"
   ],
   "votos": {},
-  "evaluado": {}
+  "evaluado": {
+   "5": {
+    "rendimiento": -0.000681251253858095
+   }
+  }
  },
  {
   "id": "2026-12-18|SOL-USD",
@@ -23673,7 +23699,11 @@
    "bajo_m20"
   ],
   "votos": {},
-  "evaluado": {}
+  "evaluado": {
+   "5": {
+    "rendimiento": 0.013033755850352602
+   }
+  }
  },
  {
   "id": "2026-12-18|BNB-USD",
@@ -23687,7 +23717,11 @@
    "bajo_m20"
   ],
   "votos": {},
-  "evaluado": {}
+  "evaluado": {
+   "5": {
+    "rendimiento": 0.011288907908105328
+   }
+  }
  },
  {
   "id": "2026-12-18|XRP-USD",
@@ -23701,7 +23735,11 @@
    "bajo_m20"
   ],
   "votos": {},
-  "evaluado": {}
+  "evaluado": {
+   "5": {
+    "rendimiento": -0.004757641630391274
+   }
+  }
  },
  {
   "id": "2026-12-18|ADA-USD",
@@ -23715,7 +23753,11 @@
    "sobre_m20"
   ],
   "votos": {},
-  "evaluado": {}
+  "evaluado": {
+   "5": {
+    "rendimiento": -0.03244728043317213
+   }
+  }
  },
  {
   "id": "2026-12-18|GLD",
@@ -25932,7 +25974,7 @@
   "fecha": "2026-12-23",
   "yahoo": "GGAL.BA",
   "nombre": "Grupo Galicia",
-  "precio": 5695,
+  "precio": 5675,
   "tecnico": "ESPERAR",
   "senales": [
    "tendencia_bajista",
@@ -25940,7 +25982,7 @@
   ],
   "votos": {
    "gemini": "ESPERAR",
-   "groq": "ESPERAR"
+   "groq": "VENDER"
   },
   "evaluado": {}
  },
@@ -25949,14 +25991,15 @@
   "fecha": "2026-12-23",
   "yahoo": "YPFD.BA",
   "nombre": "YPF",
-  "precio": 6790,
+  "precio": 6575,
   "tecnico": "ESPERAR",
   "senales": [
    "tendencia_bajista",
-   "sobre_m20",
-   "fib_resistencia"
+   "sobre_m20"
   ],
-  "votos": {},
+  "votos": {
+   "gemini": "ESPERAR"
+  },
   "evaluado": {}
  },
  {
@@ -25964,14 +26007,16 @@
   "fecha": "2026-12-23",
   "yahoo": "PAMP.BA",
   "nombre": "Pampa Energía",
-  "precio": 5120,
+  "precio": 5090,
   "tecnico": "ESPERAR",
   "senales": [
    "tendencia_bajista",
    "sobre_m20",
    "fib_resistencia"
   ],
-  "votos": {},
+  "votos": {
+   "gemini": "ESPERAR"
+  },
   "evaluado": {}
  },
  {
@@ -25979,15 +26024,13 @@
   "fecha": "2026-12-23",
   "yahoo": "BMA.BA",
   "nombre": "Banco Macro",
-  "precio": 10700,
+  "precio": 10780,
   "tecnico": "ESPERAR",
   "senales": [
    "tendencia_bajista",
    "sobre_m20"
   ],
-  "votos": {
-   "groq": "ESPERAR"
-  },
+  "votos": {},
   "evaluado": {}
  },
  {
@@ -25995,11 +26038,11 @@
   "fecha": "2026-12-23",
   "yahoo": "TXAR.BA",
   "nombre": "Ternium Argentina",
-  "precio": 697.5,
+  "precio": 702.5,
   "tecnico": "ESPERAR",
   "senales": [
    "tendencia_alcista",
-   "bajo_m20",
+   "sobre_m20",
    "fib_soporte"
   ],
   "votos": {
@@ -26012,7 +26055,21 @@
   "fecha": "2026-12-23",
   "yahoo": "CEPU.BA",
   "nombre": "Central Puerto",
-  "precio": 2158,
+  "precio": 2095,
+  "tecnico": "ESPERAR",
+  "senales": [
+   "tendencia_bajista",
+   "sobre_m20"
+  ],
+  "votos": {},
+  "evaluado": {}
+ },
+ {
+  "id": "2026-12-23|TGSU2.BA",
+  "fecha": "2026-12-23",
+  "yahoo": "TGSU2.BA",
+  "nombre": "TGS",
+  "precio": 8400,
   "tecnico": "ESPERAR",
   "senales": [
    "tendencia_bajista",
@@ -26023,26 +26080,11 @@
   "evaluado": {}
  },
  {
-  "id": "2026-12-23|TGSU2.BA",
-  "fecha": "2026-12-23",
-  "yahoo": "TGSU2.BA",
-  "nombre": "TGS",
-  "precio": 8635,
-  "tecnico": "VENDER",
-  "senales": [
-   "tendencia_bajista",
-   "sobre_m20",
-   "rsi_sobrecompra"
-  ],
-  "votos": {},
-  "evaluado": {}
- },
- {
   "id": "2026-12-23|ALUA.BA",
   "fecha": "2026-12-23",
   "yahoo": "ALUA.BA",
   "nombre": "Aluar",
-  "precio": 911.5,
+  "precio": 918.5,
   "tecnico": "ESPERAR",
   "senales": [
    "tendencia_bajista",
@@ -26057,12 +26099,11 @@
   "fecha": "2026-12-23",
   "yahoo": "BBAR.BA",
   "nombre": "BBVA Argentina",
-  "precio": 6145,
+  "precio": 5985,
   "tecnico": "ESPERAR",
   "senales": [
    "tendencia_bajista",
-   "sobre_m20",
-   "fib_resistencia"
+   "sobre_m20"
   ],
   "votos": {},
   "evaluado": {}
@@ -26072,12 +26113,11 @@
   "fecha": "2026-12-23",
   "yahoo": "LOMA.BA",
   "nombre": "Loma Negra",
-  "precio": 3425,
+  "precio": 3497.5,
   "tecnico": "ESPERAR",
   "senales": [
    "tendencia_bajista",
-   "sobre_m20",
-   "fib_resistencia"
+   "sobre_m20"
   ],
   "votos": {},
   "evaluado": {}
@@ -26123,9 +26163,7 @@
    "bajo_m20",
    "fib_soporte"
   ],
-  "votos": {
-   "groq": "COMPRAR"
-  },
+  "votos": {},
   "evaluado": {}
  },
  {
@@ -26139,9 +26177,7 @@
    "tendencia_alcista",
    "bajo_m20"
   ],
-  "votos": {
-   "groq": "COMPRAR"
-  },
+  "votos": {},
   "evaluado": {}
  },
  {
@@ -26186,6 +26222,7 @@
    "fib_soporte"
   ],
   "votos": {
+   "gemini": "COMPRAR",
    "groq": "COMPRAR"
   },
   "evaluado": {}
@@ -26216,7 +26253,9 @@
    "bajo_m20",
    "fib_soporte"
   ],
-  "votos": {},
+  "votos": {
+   "gemini": "COMPRAR"
+  },
   "evaluado": {}
  },
  {
@@ -26313,13 +26352,16 @@
   "fecha": "2026-12-23",
   "yahoo": "BTC-USD",
   "nombre": "Bitcoin",
-  "precio": 47384.859375,
+  "precio": 47317.71875,
   "tecnico": "ESPERAR",
   "senales": [
    "tendencia_bajista",
    "sobre_m20"
   ],
-  "votos": {},
+  "votos": {
+   "gemini": "ESPERAR",
+   "groq": "ESPERAR"
+  },
   "evaluado": {}
  },
  {
@@ -26327,7 +26369,7 @@
   "fecha": "2026-12-23",
   "yahoo": "ETH-USD",
   "nombre": "Ethereum",
-  "precio": 1523.5,
+  "precio": 1525.6199951171875,
   "tecnico": "ESPERAR",
   "senales": [
    "tendencia_bajista",
@@ -26341,7 +26383,7 @@
   "fecha": "2026-12-23",
   "yahoo": "SOL-USD",
   "nombre": "Solana",
-  "precio": 59.16999816894531,
+  "precio": 59.06999969482422,
   "tecnico": "ESPERAR",
   "senales": [
    "tendencia_bajista",
@@ -26355,7 +26397,7 @@
   "fecha": "2026-12-23",
   "yahoo": "BNB-USD",
   "nombre": "BNB",
-  "precio": 454.80999755859375,
+  "precio": 450.6000061035156,
   "tecnico": "ESPERAR",
   "senales": [
    "tendencia_bajista",
@@ -26369,11 +26411,11 @@
   "fecha": "2026-12-23",
   "yahoo": "XRP-USD",
   "nombre": "XRP",
-  "precio": 0.7706000208854675,
+  "precio": 0.7739999890327454,
   "tecnico": "ESPERAR",
   "senales": [
    "tendencia_bajista",
-   "bajo_m20"
+   "sobre_m20"
   ],
   "votos": {},
   "evaluado": {}
@@ -26383,7 +26425,7 @@
   "fecha": "2026-12-23",
   "yahoo": "ADA-USD",
   "nombre": "Cardano",
-  "precio": 0.1272599995136261,
+  "precio": 0.12703000009059906,
   "tecnico": "ESPERAR",
   "senales": [
    "tendencia_bajista",
