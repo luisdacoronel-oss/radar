@@ -1,52 +1,59 @@
 {
- "fecha": "2026-12-23T08:54:01.366Z",
+ "fecha": "2026-12-23T16:45:37.726Z",
  "fuentes": {
   "pagina articulo.mercadolibre.com.ar": {
-   "200": 148,
+   "200": 140,
    "404": 3
   },
   "foto en articulo.mercadolibre.com.ar": {
-   "sin foto": 148
+   "sin foto": 140
   },
   "api mercadolibre": {
-   "401": 210,
-   "403": 210
+   "401": 201,
+   "403": 201
   },
   "lector jina": {
    "200": 19,
    "error": 6
   },
   "pagina alibaba.com": {
-   "200": 109
+   "200": 82
   },
   "foto en alibaba.com": {
-   "sin foto": 109
+   "sin foto": 82
   },
   "pagina detail.1688.com": {
-   "200": 32
+   "200": 33
   },
   "foto en detail.1688.com": {
-   "sin foto": 32
+   "sin foto": 33
   },
   "listado mercadolibre": {
-   "200": 92
+   "200": 89
   },
   "listado por jina": {
-   "200": 92
+   "200": 89
   },
   "pagina mercadolibre.com.ar": {
-   "200": 2
+   "200": 6,
+   "404": 1
   },
   "foto en mercadolibre.com.ar": {
-   "sin foto": 2
+   "sin foto": 6
+  },
+  "pagina es.aliexpress.com": {
+   "200": 20
+  },
+  "foto en es.aliexpress.com": {
+   "sin foto": 20
   },
   "imagenes duckduckgo": {
-   "200": 6,
-   "202": 227,
+   "200": 8,
+   "202": 207,
    "403": 6
   },
   "imagenes bing": {
-   "200": 239
+   "200": 219
   },
   "pagina mestek.en.made-in-china.com": {
    "404": 1
@@ -57,35 +64,22 @@
   "pagina vicamtech.en.made-in-china.com": {
    "404": 1
   },
-  "pagina made-in-china.com": {
-   "404": 4
-  },
   "pagina aliexpress.com": {
-   "200": 12
+   "200": 13
   },
   "foto en aliexpress.com": {
-   "sin foto": 12
+   "sin foto": 13
   },
-  "pagina es.aliexpress.com": {
-   "200": 20
-  },
-  "foto en es.aliexpress.com": {
-   "sin foto": 20
+  "pagina made-in-china.com": {
+   "404": 3
   },
   "pagina amazon.com": {
-   "200": 3,
-   "404": 1
-  },
-  "foto en amazon.com": {
-   "sin foto": 3
+   "404": 4
   },
   "pagina globalsources.com": {
    "429": 1
-  },
-  "pagina boutiquedeluz.com": {
-   "404": 1
   }
  },
- "con_foto": 562,
- "aprobados_sin_foto": 384
+ "con_foto": 567,
+ "aprobados_sin_foto": 386
 }
