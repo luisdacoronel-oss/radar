@@ -1,20 +1,20 @@
 {
- "fecha": "2026-12-24T08:55:19.661Z",
+ "fecha": "2026-12-24T16:36:14.281Z",
  "fuentes": {
   "pagina articulo.mercadolibre.com.ar": {
-   "200": 151,
+   "200": 147,
    "404": 3
   },
   "foto en articulo.mercadolibre.com.ar": {
-   "sin foto": 151
+   "sin foto": 147
   },
   "api mercadolibre": {
-   "401": 216,
-   "403": 216
+   "401": 212,
+   "403": 212
   },
   "lector jina": {
-   "200": 23,
-   "error": 2
+   "200": 22,
+   "error": 3
   },
   "pagina alibaba.com": {
    "200": 96
@@ -23,30 +23,37 @@
    "sin foto": 96
   },
   "pagina detail.1688.com": {
-   "200": 36
+   "200": 35
   },
   "foto en detail.1688.com": {
-   "sin foto": 36
+   "sin foto": 35
   },
   "listado mercadolibre": {
-   "200": 99
+   "200": 98
   },
   "listado por jina": {
-   "200": 99
+   "200": 98
   },
   "pagina mercadolibre.com.ar": {
-   "200": 4
+   "200": 4,
+   "404": 1
   },
   "foto en mercadolibre.com.ar": {
    "sin foto": 4
   },
+  "pagina es.aliexpress.com": {
+   "200": 25
+  },
+  "foto en es.aliexpress.com": {
+   "sin foto": 25
+  },
   "imagenes duckduckgo": {
    "200": 6,
-   "202": 227,
+   "202": 225,
    "403": 6
   },
   "imagenes bing": {
-   "200": 239
+   "200": 237
   },
   "pagina mestek.en.made-in-china.com": {
    "404": 1
@@ -57,20 +64,14 @@
   "pagina vicamtech.en.made-in-china.com": {
    "404": 1
   },
-  "pagina made-in-china.com": {
-   "404": 3
-  },
   "pagina aliexpress.com": {
-   "200": 11
+   "200": 13
   },
   "foto en aliexpress.com": {
-   "sin foto": 11
+   "sin foto": 13
   },
-  "pagina es.aliexpress.com": {
-   "200": 18
-  },
-  "foto en es.aliexpress.com": {
-   "sin foto": 18
+  "pagina made-in-china.com": {
+   "404": 4
   },
   "pagina amazon.com": {
    "404": 4
@@ -78,22 +79,13 @@
   "pagina globalsources.com": {
    "429": 1
   },
-  "pagina spanish.alibaba.com": {
-   "200": 1
-  },
-  "foto en spanish.alibaba.com": {
-   "sin foto": 1
-  },
-  "pagina arcorencasa.com": {
-   "200": 1
-  },
-  "pagina de otro producto": {
-   "1": 1
-  },
   "pagina maxiconsumo.com": {
+   "404": 1
+  },
+  "pagina electrotuc.com.ar": {
    "404": 1
   }
  },
  "con_foto": 569,
- "aprobados_sin_foto": 397
+ "aprobados_sin_foto": 401
 }
