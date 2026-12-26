@@ -1,5 +1,5 @@
-// CAMBIOS: Ajusté el enfoque hacia instrumental de diagnóstico industrial y equipos de precisión con alta rotación, priorizando márgenes netos superiores al 40% y optimizando la selección para evitar productos de consumo masivo.
-export const VERSION = 29;
+// CAMBIOS: Incrementé la exigencia de margen neto operativo y ajusté los rangos de precio para priorizar instrumental de diagnóstico y metrología de alta rotación en Argentina.
+export const VERSION = 30;
 
 export const categorias = [
   'instrumental de metrología dimensional, calibres digitales y micrómetros de precisión con certificación',
@@ -41,12 +41,12 @@ export function instruccionesBusqueda(ctx) {
   return `Concentrate en la categoría "${categoriaObjetivo}".
 Buscá productos que cumplan estrictamente las siguientes condiciones:
 1. Formato: Kit completo en maletín rígido, valija de transporte o set profesional listo para uso inmediato.
-2. Peso: Neto menor a 2.5 kg para optimizar el flete aéreo.
-3. Precio: Venta en Argentina entre $90.000 y $3.500.000 ARS. Descartá productos de consumo masivo (alimentos, limpieza, bazar).
-4. Rentabilidad: Costo de adquisición internacional (FOB + flete) menor al 25% del precio final en Argentina.
-5. Regulación: Sin restricciones ANMAT, ENACOM o licencias de importación complejas.
-6. Validación: Ventas comprobadas con registros reales (ej. "+100 vendidos", reseñas recientes) en Mercado Libre, Amazon o AliExpress. Mes evaluado: ${ctx.mes}. Cantidad acumulada de aprobados: ${cantidadAprobados}.
-7. Priorizá artículos con alta demanda en el sector industrial, automotriz y de mantenimiento HVAC.
+2. Peso: Neto menor a 2.0 kg para optimizar el flete aéreo internacional.
+3. Precio: Venta estimada en Argentina entre $120.000 y $3.000.000 ARS. Excluí tajantemente productos de consumo masivo, alimentos y artículos sin perfil técnico.
+4. Rentabilidad: Costo de adquisición internacional (FOB + flete) menor al 22% del precio final en Argentina, garantizando margen neto superior al 40%.
+5. Regulación: Sin restricciones ANMAT, ENACOM o licencias de importación no automáticas complejas.
+6. Validación: Ventas comprobadas con registros reales (ej. "+50 vendidos", reseñas recientes) en Mercado Libre, Amazon o AliExpress. Mes evaluado: ${ctx.mes}. Cantidad acumulada de aprobados: ${cantidadAprobados}.
+7. Priorizá artículos con alta demanda demostrada en el sector industrial, automotriz pesado y de mantenimiento HVAC.
 8. Evitá productos con márgenes negativos o muy ajustados detectados en rondas anteriores.
-9. Buscá herramientas que permitan venta cruzada entre sí.`;
+9. Buscá herramientas que permitan venta cruzada y paquetes complementarios entre sí.`;
 }
