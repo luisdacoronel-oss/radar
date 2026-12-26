@@ -28221,7 +28221,7 @@
    "sobre_m20"
   ],
   "votos": {
-   "groq": "VENDER"
+   "gemini": "ESPERAR"
   },
   "evaluado": {}
  },
@@ -28236,7 +28236,9 @@
    "tendencia_bajista",
    "sobre_m20"
   ],
-  "votos": {},
+  "votos": {
+   "gemini": "ESPERAR"
+  },
   "evaluado": {}
  },
  {
@@ -28460,7 +28462,10 @@
    "sobre_m20",
    "fib_soporte"
   ],
-  "votos": {},
+  "votos": {
+   "gemini": "COMPRAR",
+   "groq": "COMPRAR"
+  },
   "evaluado": {}
  },
  {
@@ -28475,7 +28480,9 @@
    "sobre_m20",
    "fib_soporte"
   ],
-  "votos": {},
+  "votos": {
+   "gemini": "COMPRAR"
+  },
   "evaluado": {}
  },
  {
@@ -28586,13 +28593,15 @@
   "fecha": "2026-12-26",
   "yahoo": "BTC-USD",
   "nombre": "Bitcoin",
-  "precio": 48992.37890625,
+  "precio": 49362.03125,
   "tecnico": "ESPERAR",
   "senales": [
    "tendencia_bajista",
    "sobre_m20"
   ],
-  "votos": {},
+  "votos": {
+   "gemini": "VENDER"
+  },
   "evaluado": {}
  },
  {
@@ -28600,7 +28609,7 @@
   "fecha": "2026-12-26",
   "yahoo": "ETH-USD",
   "nombre": "Ethereum",
-  "precio": 1559.4100341796875,
+  "precio": 1575.9300537109375,
   "tecnico": "ESPERAR",
   "senales": [
    "tendencia_bajista",
@@ -28614,7 +28623,7 @@
   "fecha": "2026-12-26",
   "yahoo": "SOL-USD",
   "nombre": "Solana",
-  "precio": 59.79999923706055,
+  "precio": 60.189998626708984,
   "tecnico": "ESPERAR",
   "senales": [
    "tendencia_bajista",
@@ -28628,7 +28637,7 @@
   "fecha": "2026-12-26",
   "yahoo": "BNB-USD",
   "nombre": "BNB",
-  "precio": 463.32000732421875,
+  "precio": 466.04998779296875,
   "tecnico": "ESPERAR",
   "senales": [
    "tendencia_bajista",
@@ -28642,7 +28651,7 @@
   "fecha": "2026-12-26",
   "yahoo": "XRP-USD",
   "nombre": "XRP",
-  "precio": 0.8032000064849854,
+  "precio": 0.8047000169754028,
   "tecnico": "ESPERAR",
   "senales": [
    "tendencia_bajista",
@@ -28656,11 +28665,11 @@
   "fecha": "2026-12-26",
   "yahoo": "ADA-USD",
   "nombre": "Cardano",
-  "precio": 0.12770000100135803,
+  "precio": 0.12687000632286072,
   "tecnico": "ESPERAR",
   "senales": [
    "tendencia_bajista",
-   "sobre_m20"
+   "bajo_m20"
   ],
   "votos": {},
   "evaluado": {}
