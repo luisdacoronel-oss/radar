@@ -375,6 +375,59 @@ SOLO JSON: {"diagnostico":"2 oraciones","plan":["5 a 8 instrucciones de búsqued
   registrar('aprendizaje', 'Diagnóstico: ' + (datos.diagnostico || '') + ' Cambio de plan: ' + (datos.plan || []).slice(0, 3).join('; '));
 }
 
+
+// ------------------------------------------------------------ ChatGPT gratis (GitHub Models) como segundo cerebro
+// Usa el modelo de OpenAI que GitHub ofrece sin costo dentro de GitHub Actions. Si no responde, usa Gemini/Groq.
+async function chatgpt(prompt, json = true) {
+  const tk = env.GITHUB_TOKEN;
+  if (tk && !env.MOCK) for (const modelo of ['openai/gpt-4.1-mini', 'openai/gpt-4o-mini']) {
+    try {
+      const r = await fetch('https://models.github.ai/inference/chat/completions', { method: 'POST', headers: { 'Content-Type': 'application/json', Authorization: 'Bearer ' + tk },
+        body: JSON.stringify({ model: modelo, temperature: 0.4, messages: [{ role: 'system', content: 'Sos el socio de e-commerce de un vendedor argentino. Respondé en español rioplatense neutro, formal y sencillo, sin modismos. Nunca inventes datos, reseñas, certificaciones, cantidad de clientes ni precios sin fuente: si falta un dato escribí [CONFIRMAR: qué falta].' + (json ? ' Respondé SOLO con JSON válido.' : '') }, { role: 'user', content: prompt }] }),
+        signal: AbortSignal.timeout(90000) });
+      const t = await r.text(); if (!r.ok) { log(`ChatGPT (${modelo}): HTTP ${r.status}`); continue }
+      const c = JSON.parse(t).choices?.[0]?.message?.content || '';
+      if (!json) return { datos: c, motor: 'ChatGPT' };
+      const m = c.match(/\{[\s\S]*\}/); if (m) return { datos: JSON.parse(m[0]), motor: 'ChatGPT' };
+    } catch (e) { log('ChatGPT: ' + e.message) }
+  }
+  const r = await ia.json(prompt, false); return { datos: r.datos, motor: 'Gemini/Groq' };
+}
+
+// ------------------------------------------------------------ Plan de lanzamiento DTC de un producto (a pedido)
+// 1) investigación real con links (Gemini con búsqueda web); 2) ficha, ángulos de venta, texto de la página, preguntas
+// frecuentes y prompts de fotos (ChatGPT). Los números de ofertas se calculan en la página, con la calculadora.
+async function lanzar(k) {
+  const p = E.productos[k]; if (!p) return false;
+  const ev = evaluar(p), hoy = new Date().toLocaleDateString('es-AR');
+  const base = { nombre: p.nombre, categoria: p.categoria, descripcion: p.resumen || p.descripcion || '', caracteristicas: p.caracteristicas || p.especificaciones || null, peso_kg: p.peso_kg,
+    proveedores: (p.proveedores || []).slice(0, 5).map(x => ({ proveedor: x.proveedor, plataforma: x.plataforma, precio_usd: x.precio_usd, precio_ars: x.precio_ars, url: x.url })),
+    precio_ml: Math.round(ev.precio || 0), precio_web: ev.w ? Math.round(ev.w.precio) : null, costo_puesto: ev.r?.cp?.unit ? Math.round(ev.r.cp.unit) : null, demanda: p.demanda, competencia: p.competencia };
+  let inv = {}, fuentes = [];
+  try { ({ datos: inv, fuentes } = await ia.json(`Investigá en internet HOY (${hoy}) en Argentina el producto "${p.nombre}". Probá también con los nombres alternativos que usaría un comprador.
+Armá 3 listas cortas (5 a 8 filas si hay resultados suficientes; si no, menos):
+1) productos similares en los marketplaces más usados (Mercado Libre, Tiendanube, Falabella, etc.): nombre, precio en ARS, link exacto, diferencial y si es equivalente o solo parecido;
+2) tiendas online o marcas que lo venden: nombre, link, precio, oferta o cuotas y puntos débiles de su página;
+3) proveedores, importadores o mayoristas en Argentina: nombre, web o contacto, si venden por bulto o por unidad y compra mínima.
+Reglas: cada dato tiene que salir de una página consultada, con su link. Si no encontrás un dato escribí "no encontrado". No estimes ni completes filas de relleno.
+Cerrá con el rango de precios (mínimo, máximo y más habitual), un precio sugerido de venta individual con el motivo, y las 3 objeciones principales de un comprador argentino.
+SOLO JSON: {"marketplaces":[{"nombre","precio","link","diferencial","equivalente":true/false}],"tiendas":[{"nombre","link","precio","oferta","puntos_debiles"}],"proveedores":[{"nombre","contacto","modalidad","compra_minima"}],"rango":{"minimo","maximo","habitual"},"precio_sugerido":{"precio","motivo"},"objeciones":["..."]}`, true)); } catch (e) { log('investigación de lanzamiento: ' + e.message) }
+  const { datos: dtc, motor } = await chatgpt(`Datos del producto (salen de RADAR, son reales): ${JSON.stringify(base)}
+Investigación de mercado (con links): ${JSON.stringify(inv).slice(0, 6000)}
+País: Argentina. Moneda: pesos argentinos ($). Tono: claro, directo, formal y sin palabras infladas (nada de "revolucionario" ni "increíble").
+Armá el plan de lanzamiento de una tienda propia para este producto. No inventes reseñas, certificaciones, cantidad de ventas, urgencia ni propiedades de salud o seguridad. No menciones marcas de terceros. Si falta un dato, escribí [CONFIRMAR: qué falta].
+JSON con esta forma exacta:
+{"resumen":["5 líneas que resuman el producto y la propuesta"],"faltantes":["datos importantes que faltan en la ficha"],
+"angulos":[{"nombre","a_quien","problema","frase"}] (3 ángulos, los más fuertes para Argentina),
+"respuestas_objeciones":[{"objecion","respuesta"}] (para las 3 objeciones de la investigación, solo con datos reales),
+"pagina":{"titular":"máx 8 palabras, enfocado en el resultado","subtitulo":"una frase: qué es y para quién","anuncio":"barra de anuncio corta","problema":"2 o 3 líneas","beneficios":[{"titulo":"3 a 5 palabras","texto":"una línea"}] (4 a 6),"pasos":["3 pasos de uso"],"materiales":[{"caracteristica","por_que_importa"}],"comparativa":[{"punto","nosotros":true/false,"genericos":true/false}] (5 a 7 hechos reales),"usos":["3 o 4 usos reales"],"garantia":"texto simple o [CONFIRMAR]","historia":"80 a 120 palabras, sin inventar fundadores ni fechas","faq":[{"pregunta","respuesta"}] (6 a 8, con las objeciones reales),"botones":["3 textos de botón con el nombre del producto o el ahorro"],"cta_final":"una frase"},
+"fotos":{"principal":"prompt completo de foto de estudio 1:1, respetando la foto de referencia del producto","estilo_vida":["4 prompts: manos usándolo; beneficio en situación cotidiana; guardado u ordenado; primer plano del detalle diferencial"]},
+"seo":{"title":"máx 60 caracteres","description":"máx 155 caracteres"}}`);
+  p.lanzamiento = { fecha: ahora(), investigacion: { ...(inv || {}), fecha: hoy, fuentes: (fuentes || []).slice(0, 12) }, ...(dtc || {}), motor };
+  registrar('lanzamiento', `Armé el plan de lanzamiento de ${p.nombre} (investigación con Gemini y textos con ${motor})`);
+  return true;
+}
+
 // ------------------------------------------------------------ superventas: lo que más se vende → proveedores con margen o alternativas
 // Si un producto vende mucho y comprándolo a los proveedores encontrados no deja el margen pedido, RADAR busca cómo ganar igual:
 // proveedor más barato (fábrica por volumen, mayoristas argentinos), equivalente genérico o marca blanca, kits, accesorios y versión premium.
@@ -485,6 +538,15 @@ async function vuelta() {
 
   if (env.EVENTO === 'issues' && env.PEDIDO_TITULO) {
     const cuerpo = String(env.PEDIDO_TEXTO || ''), texto = env.PEDIDO_TITULO + (/^Pedido enviado desde/i.test(cuerpo) ? '' : ' ' + cuerpo);
+    if (/^\s*lanzar\s*:/i.test(env.PEDIDO_TITULO)) {
+      const nombre = env.PEDIDO_TITULO.replace(/^\s*lanzar\s*:\s*/i, '').trim();
+      let k = claveDe(nombre), ok = false;
+      if (!k) { try { k = (await analizar(nombre, 'pedido')).k } catch (e) { registrar('error', e.message) } }
+      try { ok = await lanzar(k) } catch (e) { registrar('error', 'lanzamiento: ' + e.message) }
+      await github(`/issues/${env.PEDIDO_NUM}/comments`, 'POST', { body: ok ? `✅ Listo: el plan de lanzamiento de "${E.productos[k]?.nombre}" ya está en RADAR. Abrí el producto y tocá "🚀 Plan de lanzamiento".` : `No pude armar el plan de "${nombre}". Probá de nuevo en un rato.` });
+      await github(`/issues/${env.PEDIDO_NUM}`, 'PATCH', { state: 'closed' });
+      publicar(); guardar(); return;
+    }
     if (/^\s*preferencias/i.test(env.PEDIDO_TITULO)) {
       let n = 0; try { n = await aplicarPreferencias(cuerpo) } catch (e) { registrar('error', 'preferencias: ' + e.message) }
       await github(`/issues/${env.PEDIDO_NUM}/comments`, 'POST', { body: `✅ Listo. Apliqué ${n} decisiones. Los productos descartados ya no se muestran y RADAR aprendió de tus gustos: ${E.pref?.aprendido?.resumen || ''}` });
