@@ -28806,9 +28806,7 @@
    "tendencia_bajista",
    "sobre_m20"
   ],
-  "votos": {
-   "gemini": "ESPERAR"
-  },
+  "votos": {},
   "evaluado": {}
  },
  {
@@ -28823,10 +28821,7 @@
    "sobre_m20",
    "fib_resistencia"
   ],
-  "votos": {
-   "gemini": "ESPERAR",
-   "groq": "ESPERAR"
-  },
+  "votos": {},
   "evaluado": {}
  },
  {
@@ -28857,7 +28852,7 @@
   ],
   "votos": {
    "gemini": "COMPRAR",
-   "groq": "COMPRAR"
+   "groq": "ESPERAR"
   },
   "evaluado": {}
  },
@@ -29037,7 +29032,8 @@
    "fib_soporte"
   ],
   "votos": {
-   "gemini": "COMPRAR"
+   "gemini": "COMPRAR",
+   "groq": "ESPERAR"
   },
   "evaluado": {}
  },
@@ -29164,7 +29160,7 @@
   "fecha": "2026-12-27",
   "yahoo": "BTC-USD",
   "nombre": "Bitcoin",
-  "precio": 49785.25,
+  "precio": 49947.5390625,
   "tecnico": "ESPERAR",
   "senales": [
    "tendencia_bajista",
@@ -29180,7 +29176,7 @@
   "fecha": "2026-12-27",
   "yahoo": "ETH-USD",
   "nombre": "Ethereum",
-  "precio": 1599.8299560546875,
+  "precio": 1598.699951171875,
   "tecnico": "ESPERAR",
   "senales": [
    "tendencia_bajista",
@@ -29195,7 +29191,7 @@
   "fecha": "2026-12-27",
   "yahoo": "SOL-USD",
   "nombre": "Solana",
-  "precio": 60.4900016784668,
+  "precio": 60.81999969482422,
   "tecnico": "ESPERAR",
   "senales": [
    "tendencia_bajista",
@@ -29209,7 +29205,7 @@
   "fecha": "2026-12-27",
   "yahoo": "BNB-USD",
   "nombre": "BNB",
-  "precio": 470.1099853515625,
+  "precio": 470.17999267578125,
   "tecnico": "ESPERAR",
   "senales": [
    "tendencia_bajista",
@@ -29223,7 +29219,7 @@
   "fecha": "2026-12-27",
   "yahoo": "XRP-USD",
   "nombre": "XRP",
-  "precio": 0.8083999752998352,
+  "precio": 0.8039000034332275,
   "tecnico": "ESPERAR",
   "senales": [
    "tendencia_bajista",
@@ -29237,11 +29233,11 @@
   "fecha": "2026-12-27",
   "yahoo": "ADA-USD",
   "nombre": "Cardano",
-  "precio": 0.1280200034379959,
+  "precio": 0.12599000334739685,
   "tecnico": "ESPERAR",
   "senales": [
    "tendencia_bajista",
-   "sobre_m20"
+   "bajo_m20"
   ],
   "votos": {},
   "evaluado": {}
@@ -29257,7 +29253,9 @@
    "tendencia_bajista",
    "bajo_m20"
   ],
-  "votos": {},
+  "votos": {
+   "groq": "COMPRAR"
+  },
   "evaluado": {}
  },
  {
