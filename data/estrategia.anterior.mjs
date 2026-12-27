@@ -1,5 +1,5 @@
-// CAMBIOS: Incrementé la exigencia de margen neto operativo y ajusté los rangos de precio para priorizar instrumental de diagnóstico y metrología de alta rotación en Argentina.
-export const VERSION = 30;
+// CAMBIOS: Incrementé el foco en instrumental de metrología avanzada y equipos de diagnóstico industrial de alta rotación, optimizando los márgenes netos para el mercado argentino.
+export const VERSION = 31;
 
 export const categorias = [
   'instrumental de metrología dimensional, calibres digitales y micrómetros de precisión con certificación',
@@ -42,8 +42,8 @@ export function instruccionesBusqueda(ctx) {
 Buscá productos que cumplan estrictamente las siguientes condiciones:
 1. Formato: Kit completo en maletín rígido, valija de transporte o set profesional listo para uso inmediato.
 2. Peso: Neto menor a 2.0 kg para optimizar el flete aéreo internacional.
-3. Precio: Venta estimada en Argentina entre $120.000 y $3.000.000 ARS. Excluí tajantemente productos de consumo masivo, alimentos y artículos sin perfil técnico.
-4. Rentabilidad: Costo de adquisición internacional (FOB + flete) menor al 22% del precio final en Argentina, garantizando margen neto superior al 40%.
+3. Precio: Venta estimada en Argentina entre $150.000 y $3.500.000 ARS. Excluí tajantemente productos de consumo masivo, alimentos y artículos sin perfil técnico.
+4. Rentabilidad: Costo de adquisición internacional (FOB + flete) menor al 20% del precio final en Argentina, garantizando margen neto superior al 40%.
 5. Regulación: Sin restricciones ANMAT, ENACOM o licencias de importación no automáticas complejas.
 6. Validación: Ventas comprobadas con registros reales (ej. "+50 vendidos", reseñas recientes) en Mercado Libre, Amazon o AliExpress. Mes evaluado: ${ctx.mes}. Cantidad acumulada de aprobados: ${cantidadAprobados}.
 7. Priorizá artículos con alta demanda demostrada en el sector industrial, automotriz pesado y de mantenimiento HVAC.
