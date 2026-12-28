@@ -1,91 +1,91 @@
 {
- "fecha": "2026-12-28T00:59:35.312Z",
+ "fecha": "2026-12-28T08:19:41.370Z",
  "fuentes": {
   "pagina articulo.mercadolibre.com.ar": {
-   "200": 173,
+   "200": 149,
    "404": 3
   },
   "foto en articulo.mercadolibre.com.ar": {
-   "sin foto": 173
+   "sin foto": 149
   },
   "api mercadolibre": {
-   "401": 240,
-   "403": 240
+   "401": 212,
+   "403": 212
   },
   "lector jina": {
-   "401": 25
-  },
-  "imagenes duckduckgo": {
-   "200": 6,
-   "202": 266,
-   "403": 6
-  },
-  "imagenes bing": {
-   "200": 278
+   "200": 18,
+   "error": 7
   },
   "pagina alibaba.com": {
-   "200": 88
+   "200": 103
   },
   "foto en alibaba.com": {
-   "sin foto": 88
+   "sin foto": 103
   },
   "pagina detail.1688.com": {
-   "200": 29
+   "200": 34
   },
   "foto en detail.1688.com": {
-   "sin foto": 29
+   "sin foto": 34
   },
   "listado mercadolibre": {
-   "200": 100
+   "200": 95
   },
   "listado por jina": {
-   "401": 100
+   "200": 95
   },
   "bing mercadolibre.com.ar": {
-   "200": 100,
-   "sin coincidencia": 100
+   "200": 95,
+   "sin coincidencia": 95
   },
   "pagina mercadolibre.com.ar": {
-   "200": 1,
-   "404": 1
+   "200": 3
   },
   "foto en mercadolibre.com.ar": {
-   "sin foto": 1
+   "sin foto": 3
   },
-  "pagina es.aliexpress.com": {
-   "200": 23
+  "imagenes duckduckgo": {
+   "200": 12,
+   "202": 215,
+   "403": 12
   },
-  "foto en es.aliexpress.com": {
-   "sin foto": 23
+  "imagenes bing": {
+   "200": 238
   },
   "pagina mestek.en.made-in-china.com": {
    "404": 1
   },
   "pagina mayoristaelectronica.com.ar": {
-   "200": 1
-  },
-  "pagina de otro producto": {
-   "1": 1
+   "404": 1
   },
   "pagina vicamtech.en.made-in-china.com": {
    "404": 1
   },
-  "pagina aliexpress.com": {
-   "200": 11
-  },
-  "foto en aliexpress.com": {
-   "sin foto": 11
-  },
   "pagina made-in-china.com": {
    "404": 3
+  },
+  "pagina aliexpress.com": {
+   "200": 13
+  },
+  "foto en aliexpress.com": {
+   "sin foto": 13
+  },
+  "pagina es.aliexpress.com": {
+   "200": 20
+  },
+  "foto en es.aliexpress.com": {
+   "sin foto": 20
   },
   "pagina amazon.com": {
    "404": 4
   },
   "pagina globalsources.com": {
-   "503": 1
+   "429": 1
+  },
+  "pagina maxiconsumo.com": {
+   "404": 1
   }
  },
- "con_foto": 596,
- "aprobados_sin_foto": 454
+ "con_foto": 597,
+ "aprobados_sin_foto": 458
 }
