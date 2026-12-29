@@ -1,26 +1,26 @@
 {
- "fecha": "2026-12-28T19:18:54.824Z",
+ "fecha": "2026-12-29T02:47:30.634Z",
  "fuentes": {
   "pagina articulo.mercadolibre.com.ar": {
-   "200": 150,
-   "404": 3
+   "200": 228,
+   "404": 6
   },
   "foto en articulo.mercadolibre.com.ar": {
-   "sin foto": 150
+   "sin foto": 228
   },
   "api mercadolibre": {
-   "401": 212,
-   "403": 212
+   "401": 316,
+   "403": 316
   },
   "lector jina": {
-   "200": 19,
-   "error": 6
+   "200": 21,
+   "error": 4
   },
   "pagina alibaba.com": {
-   "200": 87
+   "200": 118
   },
   "foto en alibaba.com": {
-   "sin foto": 87
+   "sin foto": 118
   },
   "pagina detail.1688.com": {
    "200": 33
@@ -29,35 +29,34 @@
    "sin foto": 33
   },
   "listado mercadolibre": {
-   "200": 92,
-   "error": 1
+   "200": 124
   },
   "listado por jina": {
-   "200": 93
+   "200": 124
   },
   "bing mercadolibre.com.ar": {
-   "200": 93,
-   "sin coincidencia": 93
+   "200": 124,
+   "sin coincidencia": 124
   },
   "pagina mercadolibre.com.ar": {
-   "200": 3
+   "200": 4
   },
   "foto en mercadolibre.com.ar": {
-   "sin foto": 3
+   "sin foto": 4
   },
   "imagenes duckduckgo": {
-   "200": 11,
-   "202": 219,
-   "403": 6
+   "200": 12,
+   "202": 338,
+   "403": 12
   },
   "imagenes bing": {
-   "200": 235
+   "200": 362
   },
   "pagina mestek.en.made-in-china.com": {
    "404": 1
   },
   "pagina mayoristaelectronica.com.ar": {
-   "404": 1
+   "404": 2
   },
   "pagina vicamtech.en.made-in-china.com": {
    "404": 1
@@ -66,27 +65,33 @@
    "404": 3
   },
   "pagina aliexpress.com": {
-   "200": 13
+   "200": 12
   },
   "foto en aliexpress.com": {
-   "sin foto": 13
+   "sin foto": 12
   },
   "pagina es.aliexpress.com": {
-   "200": 17
+   "200": 39
   },
   "foto en es.aliexpress.com": {
-   "sin foto": 17
+   "sin foto": 39
   },
   "pagina amazon.com": {
    "404": 4
   },
   "pagina globalsources.com": {
-   "429": 2
+   "429": 3
   },
-  "pagina senboelectric.en.made-in-china.com": {
+  "pagina mayoristaferretero.com.ar": {
+   "404": 1
+  },
+  "pagina samsung.com": {
+   "404": 1
+  },
+  "pagina distribuidoramayorista.com.ar": {
    "404": 1
   }
  },
- "con_foto": 599,
- "aprobados_sin_foto": 460
+ "con_foto": 613,
+ "aprobados_sin_foto": 464
 }
