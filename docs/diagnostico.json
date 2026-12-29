@@ -1,62 +1,65 @@
 {
- "fecha": "2026-12-29T02:47:30.634Z",
+ "fecha": "2026-12-29T10:12:23.823Z",
  "fuentes": {
   "pagina articulo.mercadolibre.com.ar": {
-   "200": 228,
-   "404": 6
+   "200": 149,
+   "404": 3
   },
   "foto en articulo.mercadolibre.com.ar": {
-   "sin foto": 228
+   "sin foto": 149
   },
   "api mercadolibre": {
-   "401": 316,
-   "403": 316
+   "401": 209,
+   "403": 209
   },
   "lector jina": {
    "200": 21,
    "error": 4
   },
   "pagina alibaba.com": {
-   "200": 118
+   "200": 90
   },
-  "foto en alibaba.com": {
-   "sin foto": 118
-  },
-  "pagina detail.1688.com": {
-   "200": 33
-  },
-  "foto en detail.1688.com": {
-   "sin foto": 33
+  "pagina no disponible": {
+   "1": 1
   },
   "listado mercadolibre": {
-   "200": 124
+   "200": 96
   },
   "listado por jina": {
-   "200": 124
+   "200": 96
   },
   "bing mercadolibre.com.ar": {
-   "200": 124,
-   "sin coincidencia": 124
+   "200": 96,
+   "sin coincidencia": 96
+  },
+  "pagina detail.1688.com": {
+   "200": 47
+  },
+  "foto en detail.1688.com": {
+   "sin foto": 47
   },
   "pagina mercadolibre.com.ar": {
-   "200": 4
+   "200": 2
   },
   "foto en mercadolibre.com.ar": {
-   "sin foto": 4
+   "sin foto": 2
+  },
+  "foto en alibaba.com": {
+   "sin foto": 89
   },
   "imagenes duckduckgo": {
-   "200": 12,
-   "202": 338,
-   "403": 12
+   "200": 6,
+   "202": 217,
+   "403": 6
   },
   "imagenes bing": {
-   "200": 362
+   "200": 229
   },
   "pagina mestek.en.made-in-china.com": {
    "404": 1
   },
   "pagina mayoristaelectronica.com.ar": {
-   "404": 2
+   "404": 1
   },
   "pagina vicamtech.en.made-in-china.com": {
    "404": 1
@@ -65,33 +68,27 @@
    "404": 3
   },
   "pagina aliexpress.com": {
-   "200": 12
+   "200": 10
   },
   "foto en aliexpress.com": {
-   "sin foto": 12
+   "sin foto": 10
   },
   "pagina es.aliexpress.com": {
-   "200": 39
+   "200": 17
   },
   "foto en es.aliexpress.com": {
-   "sin foto": 39
+   "sin foto": 17
   },
   "pagina amazon.com": {
    "404": 4
   },
   "pagina globalsources.com": {
-   "429": 3
+   "405": 2
   },
-  "pagina mayoristaferretero.com.ar": {
-   "404": 1
-  },
-  "pagina samsung.com": {
-   "404": 1
-  },
-  "pagina distribuidoramayorista.com.ar": {
-   "404": 1
+  "pagina dhgate.com": {
+   "403": 1
   }
  },
- "con_foto": 613,
- "aprobados_sin_foto": 464
+ "con_foto": 616,
+ "aprobados_sin_foto": 467
 }
