@@ -1,110 +1,89 @@
 {
- "fecha": "2026-12-29T23:58:26.660Z",
+ "fecha": "2026-12-30T03:45:47.547Z",
  "fuentes": {
   "pagina articulo.mercadolibre.com.ar": {
-   "200": 171,
+   "200": 132,
    "404": 3
   },
   "foto en articulo.mercadolibre.com.ar": {
-   "sin foto": 171
+   "sin foto": 132
   },
   "api mercadolibre": {
-   "401": 238,
-   "403": 238
+   "401": 187,
+   "403": 187
   },
   "lector jina": {
-   "200": 19,
-   "422": 1,
-   "error": 5
-  },
-  "pagina alibaba.com": {
-   "200": 89
-  },
-  "foto en alibaba.com": {
-   "sin foto": 89
-  },
-  "pagina detail.1688.com": {
-   "200": 30
-  },
-  "foto en detail.1688.com": {
-   "sin foto": 30
-  },
-  "listado mercadolibre": {
-   "200": 97
-  },
-  "listado por jina": {
-   "200": 97
-  },
-  "bing mercadolibre.com.ar": {
-   "200": 97,
-   "sin coincidencia": 97
-  },
-  "pagina dhgate.com": {
-   "403": 1
+   "401": 25
   },
   "imagenes duckduckgo": {
-   "200": 12,
-   "202": 227,
-   "403": 12
+   "200": 6,
+   "202": 211,
+   "403": 6
   },
   "imagenes bing": {
-   "200": 251
+   "200": 223
   },
-  "pagina globalsources.com": {
-   "405": 2
+  "pagina alibaba.com": {
+   "200": 78
   },
-  "pagina spanish.alibaba.com": {
-   "200": 1
+  "foto en alibaba.com": {
+   "sin foto": 78
   },
-  "foto en spanish.alibaba.com": {
-   "sin foto": 1
+  "pagina detail.1688.com": {
+   "200": 31
   },
-  "pagina sanhetools.en.made-in-china.com": {
-   "404": 1
+  "foto en detail.1688.com": {
+   "sin foto": 31
   },
-  "pagina es.aliexpress.com": {
-   "200": 6
+  "listado mercadolibre": {
+   "200": 90
   },
-  "foto en es.aliexpress.com": {
-   "sin foto": 6
+  "listado por jina": {
+   "401": 90
   },
-  "pagina amazon.com": {
-   "200": 1,
-   "404": 2
-  },
-  "pagina maxiconsumo.com": {
-   "404": 1
+  "bing mercadolibre.com.ar": {
+   "200": 90,
+   "sin coincidencia": 90
   },
   "pagina mercadolibre.com.ar": {
-   "200": 3,
-   "404": 4
-  },
-  "pagina aliexpress.com": {
-   "200": 10
-  },
-  "foto en aliexpress.com": {
-   "sin foto": 10
-  },
-  "pagina sinoage.en.made-in-china.com": {
-   "404": 1
-  },
-  "pagina made-in-china.com": {
-   "404": 5
-  },
-  "pagina unitweld.en.made-in-china.com": {
+   "200": 1,
    "404": 1
   },
   "foto en mercadolibre.com.ar": {
-   "sin foto": 2
-  },
-  "foto en amazon.com": {
    "sin foto": 1
   },
-  "pagina matear.com.ar": {
+  "pagina es.aliexpress.com": {
+   "200": 20
+  },
+  "foto en es.aliexpress.com": {
+   "sin foto": 20
+  },
+  "pagina mestek.en.made-in-china.com": {
    "404": 1
   },
-  "pagina refrigeracionsur.com.ar": {
+  "pagina mayoristaelectronica.com.ar": {
+   "200": 1
+  },
+  "pagina de otro producto": {
+   "1": 1
+  },
+  "pagina vicamtech.en.made-in-china.com": {
    "404": 1
+  },
+  "pagina aliexpress.com": {
+   "200": 12
+  },
+  "foto en aliexpress.com": {
+   "sin foto": 12
+  },
+  "pagina made-in-china.com": {
+   "404": 3
+  },
+  "pagina amazon.com": {
+   "404": 4
+  },
+  "pagina globalsources.com": {
+   "405": 1
   }
  },
  "con_foto": 618,
