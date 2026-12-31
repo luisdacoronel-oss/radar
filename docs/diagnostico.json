@@ -1,102 +1,106 @@
 {
- "fecha": "2026-12-31T00:52:32.916Z",
+ "fecha": "2026-12-31T07:26:14.567Z",
  "fuentes": {
   "pagina articulo.mercadolibre.com.ar": {
-   "200": 195,
-   "404": 3
+   "200": 140,
+   "404": 12
   },
   "foto en articulo.mercadolibre.com.ar": {
-   "sin foto": 195
+   "sin foto": 136
   },
   "api mercadolibre": {
-   "401": 269,
-   "403": 269
+   "401": 201,
+   "403": 201
   },
   "lector jina": {
-   "200": 18,
+   "200": 20,
    "422": 1,
-   "error": 6
+   "error": 4
   },
   "pagina alibaba.com": {
-   "200": 96
+   "200": 91
   },
   "foto en alibaba.com": {
-   "sin foto": 96
+   "sin foto": 91
   },
   "pagina detail.1688.com": {
-   "200": 36
+   "200": 32
   },
   "foto en detail.1688.com": {
-   "sin foto": 36
+   "sin foto": 32
   },
   "listado mercadolibre": {
-   "200": 106
+   "200": 112
   },
   "listado por jina": {
-   "200": 106
+   "200": 112
   },
   "bing mercadolibre.com.ar": {
-   "200": 106,
-   "sin coincidencia": 106
+   "200": 112,
+   "sin coincidencia": 112
+  },
+  "pagina mercadolibre.com.ar": {
+   "200": 5,
+   "404": 1
+  },
+  "foto en mercadolibre.com.ar": {
+   "sin foto": 5
+  },
+  "pagina es.aliexpress.com": {
+   "200": 23
+  },
+  "foto en es.aliexpress.com": {
+   "sin foto": 23
+  },
+  "imagenes duckduckgo": {
+   "200": 6,
+   "202": 217,
+   "403": 6
+  },
+  "imagenes bing": {
+   "200": 229
+  },
+  "pagina no disponible": {
+   "1": 4
+  },
+  "pagina mestek.en.made-in-china.com": {
+   "404": 1
+  },
+  "pagina mayoristaelectronica.com.ar": {
+   "404": 1
+  },
+  "pagina vicamtech.en.made-in-china.com": {
+   "404": 1
+  },
+  "pagina aliexpress.com": {
+   "200": 12
+  },
+  "foto en aliexpress.com": {
+   "sin foto": 12
+  },
+  "pagina made-in-china.com": {
+   "404": 4
+  },
+  "pagina cjdropshipping.com": {
+   "200": 1
+  },
+  "pagina de otro producto": {
+   "1": 1
+  },
+  "pagina amazon.com": {
+   "404": 4
+  },
+  "pagina globalsources.com": {
+   "405": 2
   },
   "pagina dhgate.com": {
    "403": 1
   },
-  "imagenes duckduckgo": {
-   "200": 6,
-   "202": 281,
-   "403": 6
-  },
-  "imagenes bing": {
-   "200": 293
-  },
-  "pagina es.aliexpress.com": {
-   "200": 20
-  },
-  "foto en es.aliexpress.com": {
-   "sin foto": 20
-  },
-  "pagina aliexpress.com": {
-   "200": 16
-  },
-  "foto en aliexpress.com": {
-   "sin foto": 16
-  },
-  "pagina globalsources.com": {
-   "405": 4
-  },
-  "pagina spanish.alibaba.com": {
-   "200": 1
-  },
-  "foto en spanish.alibaba.com": {
-   "sin foto": 1
-  },
-  "pagina sanhetools.en.made-in-china.com": {
-   "404": 1
-  },
-  "pagina amazon.com": {
-   "404": 1
-  },
-  "pagina maxiconsumo.com": {
-   "404": 1
-  },
-  "pagina mercadolibre.com.ar": {
-   "200": 1
-  },
-  "pagina sinoage.en.made-in-china.com": {
-   "404": 1
-  },
-  "pagina made-in-china.com": {
-   "404": 6
-  },
-  "pagina unitweld.en.made-in-china.com": {
-   "404": 1
-  },
-  "pagina distribuidorabsas.com.ar": {
-   "500": 1
-  },
   "pagina samsung.com": {
    "404": 1
+  },
+  "pagina adidas.com.ar": {
+   "403": 2
   }
  },
  "con_foto": 621,
