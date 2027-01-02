@@ -1,26 +1,27 @@
 {
- "fecha": "2027-01-02T13:45:50.257Z",
+ "fecha": "2027-01-02T19:18:51.495Z",
  "fuentes": {
   "pagina articulo.mercadolibre.com.ar": {
-   "200": 152,
+   "200": 170,
    "404": 3
   },
   "foto en articulo.mercadolibre.com.ar": {
-   "sin foto": 152
+   "sin foto": 170
   },
   "api mercadolibre": {
-   "401": 217,
-   "403": 217
+   "401": 236,
+   "403": 236
   },
   "lector jina": {
-   "200": 22,
-   "error": 3
+   "200": 19,
+   "422": 1,
+   "error": 5
   },
   "pagina alibaba.com": {
-   "200": 98
+   "200": 101
   },
   "foto en alibaba.com": {
-   "sin foto": 98
+   "sin foto": 101
   },
   "pagina detail.1688.com": {
    "200": 34
@@ -29,69 +30,75 @@
    "sin foto": 34
   },
   "listado mercadolibre": {
-   "200": 98
+   "200": 92
   },
   "listado por jina": {
-   "200": 98
+   "200": 92
   },
   "bing mercadolibre.com.ar": {
-   "200": 98,
-   "sin coincidencia": 98
+   "200": 92,
+   "sin coincidencia": 92
   },
-  "pagina mercadolibre.com.ar": {
-   "200": 5
-  },
-  "foto en mercadolibre.com.ar": {
-   "sin foto": 5
+  "pagina dhgate.com": {
+   "403": 1
   },
   "imagenes duckduckgo": {
    "200": 6,
-   "202": 226,
+   "202": 235,
    "403": 6
   },
   "imagenes bing": {
-   "200": 238
-  },
-  "pagina mestek.en.made-in-china.com": {
-   "404": 1
-  },
-  "pagina mayoristaelectronica.com.ar": {
-   "404": 1
-  },
-  "pagina vicamtech.en.made-in-china.com": {
-   "404": 1
-  },
-  "pagina made-in-china.com": {
-   "404": 3
-  },
-  "pagina aliexpress.com": {
-   "200": 10
-  },
-  "foto en aliexpress.com": {
-   "sin foto": 10
-  },
-  "pagina es.aliexpress.com": {
-   "200": 17
-  },
-  "foto en es.aliexpress.com": {
-   "sin foto": 17
-  },
-  "pagina amazon.com": {
-   "404": 4
+   "200": 247
   },
   "pagina globalsources.com": {
    "405": 1
   },
-  "pagina golomax.com.ar": {
+  "pagina spanish.alibaba.com": {
+   "200": 1
+  },
+  "foto en spanish.alibaba.com": {
+   "sin foto": 1
+  },
+  "pagina sanhetools.en.made-in-china.com": {
    "404": 1
   },
-  "pagina centraldeofertas.com.ar": {
+  "pagina es.aliexpress.com": {
+   "200": 4
+  },
+  "foto en es.aliexpress.com": {
+   "sin foto": 4
+  },
+  "pagina amazon.com": {
    "404": 1
   },
-  "pagina yerbamateargentina.org.ar": {
+  "pagina maxiconsumo.com": {
+   "404": 2
+  },
+  "pagina mercadolibre.com.ar": {
+   "200": 2
+  },
+  "pagina aliexpress.com": {
+   "200": 11
+  },
+  "foto en aliexpress.com": {
+   "sin foto": 11
+  },
+  "pagina sinoage.en.made-in-china.com": {
+   "404": 1
+  },
+  "pagina made-in-china.com": {
+   "404": 4
+  },
+  "pagina unitweld.en.made-in-china.com": {
+   "404": 1
+  },
+  "foto en mercadolibre.com.ar": {
+   "sin foto": 1
+  },
+  "pagina parodimayorista.com.ar": {
    "404": 1
   }
  },
  "con_foto": 635,
- "aprobados_sin_foto": 511
+ "aprobados_sin_foto": 517
 }
