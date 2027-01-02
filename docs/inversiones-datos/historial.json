@@ -33552,7 +33552,7 @@
    "sobre_m20"
   ],
   "votos": {
-   "groq": "COMPRAR"
+   "groq": "ESPERAR"
   },
   "evaluado": {}
  },
@@ -33689,7 +33689,9 @@
    "bajo_m20",
    "fib_soporte"
   ],
-  "votos": {},
+  "votos": {
+   "groq": "ESPERAR"
+  },
   "evaluado": {}
  },
  {
@@ -33807,7 +33809,7 @@
    "fib_resistencia"
   ],
   "votos": {
-   "gemini": "ESPERAR"
+   "groq": "ESPERAR"
   },
   "evaluado": {}
  },
@@ -33874,7 +33876,7 @@
   "fecha": "2027-01-02",
   "yahoo": "BTC-USD",
   "nombre": "Bitcoin",
-  "precio": 47106.640625,
+  "precio": 46944.30859375,
   "tecnico": "ESPERAR",
   "senales": [
    "tendencia_bajista",
@@ -33890,11 +33892,11 @@
   "fecha": "2027-01-02",
   "yahoo": "ETH-USD",
   "nombre": "Ethereum",
-  "precio": 1523.739990234375,
+  "precio": 1499.719970703125,
   "tecnico": "ESPERAR",
   "senales": [
    "tendencia_bajista",
-   "sobre_m20"
+   "bajo_m20"
   ],
   "votos": {},
   "evaluado": {}
@@ -33904,7 +33906,7 @@
   "fecha": "2027-01-02",
   "yahoo": "SOL-USD",
   "nombre": "Solana",
-  "precio": 57.5,
+  "precio": 57.16999816894531,
   "tecnico": "ESPERAR",
   "senales": [
    "tendencia_bajista",
@@ -33918,7 +33920,7 @@
   "fecha": "2027-01-02",
   "yahoo": "BNB-USD",
   "nombre": "BNB",
-  "precio": 448.69000244140625,
+  "precio": 446.9200134277344,
   "tecnico": "ESPERAR",
   "senales": [
    "tendencia_bajista",
@@ -33932,7 +33934,7 @@
   "fecha": "2027-01-02",
   "yahoo": "XRP-USD",
   "nombre": "XRP",
-  "precio": 0.7192999720573425,
+  "precio": 0.7134000062942505,
   "tecnico": "ESPERAR",
   "senales": [
    "tendencia_bajista",
@@ -33946,7 +33948,7 @@
   "fecha": "2027-01-02",
   "yahoo": "ADA-USD",
   "nombre": "Cardano",
-  "precio": 0.11754000186920166,
+  "precio": 0.11808999627828598,
   "tecnico": "ESPERAR",
   "senales": [
    "tendencia_bajista",
@@ -33995,7 +33997,9 @@
    "sobre_m20",
    "fib_soporte"
   ],
-  "votos": {},
+  "votos": {
+   "gemini": "COMPRAR"
+  },
   "evaluado": {}
  },
  {
@@ -34010,7 +34014,9 @@
    "sobre_m20",
    "fib_resistencia"
   ],
-  "votos": {},
+  "votos": {
+   "groq": "COMPRAR"
+  },
   "evaluado": {}
  },
  {
